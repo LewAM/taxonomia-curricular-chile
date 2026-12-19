@@ -15,20 +15,20 @@ grafo de aprendizaje al estilo [os-taxonomy](https://github.com/withmarbleapp/os
 
 ## Proceso por celda (ej: "Matemática 3° básico")
 
-### 1. VERIFICAR — nunca confiar en memoria
+### 1. FUENTE — el PDF oficial, no la memoria
 
-Buscar el texto oficial de CADA OA en curriculumnacional.cl (vía búsqueda web;
-el sitio bloquea fetch directo — usar snippets de búsqueda y fuentes que citan
-el texto oficial verbatim, como los textos escolares "Sumo Primero" o kimche).
-La numeración de OAs NO es predecible entre grados: en 2° básico, la
-multiplicación resultó ser OA 11 y no OA 10 como sugería el patrón de 1°.
-Confirmar número + texto exacto de cada OA antes de escribir nada.
+Los 791 OA de 1° a 6° básico ya están en `data/curriculum-standards.json`,
+extraídos verbatim de *Bases Curriculares 1° a 6° Básico* (Mineduc, ed. 2018;
+Decretos 433 y 439/2012) con `scripts/extract_oas.py`. Usar SIEMPRE ese texto.
+Si algo se ve raro (fracciones, superíndices), comparar con la imagen de la página
+del PDF y documentar la corrección en `FIXES` dentro del extractor.
 
-### 2. REGISTRAR — estándares verbatim
+### 2. CÓDIGOS E IDs
 
-Agregar cada OA a `curriculum-standards.json` con key `cl-bases-2012:MAxx.OA.yy`
-(o LExx para Lenguaje, CNxx Ciencias, HIxx Historia), texto oficial sin editar,
-y `grade` correcto. Actualizar `topicCount`.
+- OA: `cl-bases-2012:MA02.OA.12` (LE, MA, CN, HI, IN, AR, MU, EF, TE, OR + curso).
+- Micro-temas: prefijo asignatura + curso, p. ej. `ma3_`, `le1_`, `cn6_`, `in5_`.
+  `validate.py` exige que el prefijo coincida con el primer OA del tema.
+- `domain` = nombre del eje tal como aparece en el estándar.
 
 ### 3. DESCOMPONER — un OA → 1 a 3 micro-temas
 
@@ -37,7 +37,6 @@ Cada micro-tema es UNA idea enseñable, evaluable por sí sola. Criterios:
   material), evaluar si un niño puede dominar una sin la otra → separar.
 - Si un OA lista estrategias distintas (completar 10 / dobles / compensación),
   cada estrategia con lógica propia es un micro-tema.
-- `id`: prefijo por grado (`mt_cl_` 1°, `mt_cl2_` 2°, `mt_cl3_` 3°, …) + slug corto.
 - `type`: CONCEPTUAL (comprender qué/por qué) o PROCEDURAL (saber hacer).
 - 3 `evidence` observables, redactadas como conductas verificables.
 - `assessmentPrompt` en segunda persona para apoderados, con `{{name}}`,
@@ -60,16 +59,16 @@ Dos tipos, ambos obligatorios:
 
 ```bash
 python3 scripts/validate.py     # debe imprimir ✓
-python3 scripts/build_explorers.py
+python3 scripts/build_site.py
 ```
 
 Si la validación falla, corregir los datos, no el validador.
 
 ### 6. ENTREGAR PARA QA HUMANO
 
-Abrir `docs/explorer-3d.html`, revisar la celda nueva con las banderas 🚩,
-y pegar las notas QA de vuelta para correcciones. Ningún lote se considera
-terminado sin revisión humana.
+Publicar como borrador. La revisión es pública: cada ficha de tema tiene
+«Reportar un error», que abre un issue en GitHub con el ID del tema.
+Corregir los datos (no el sitio) y volver a validar.
 
 ## Advertencias conocidas
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Mapa 3D — Matemática 1° y 2° Básico (Chile)</title>
+<title>Cono 3D — Taxonomía Curricular Chile</title>
 <style>
   :root{
     --bg:#070B14; --ink:#EAF0FA; --ink-soft:#8FA0BC; --panel:#0E1524;
@@ -89,7 +89,7 @@
 <div id="labels"></div>
 
 <header>
-  <h1>Mapa 3D · Matemática 1° y 2° Básico</h1>
+  <h1><a href="index.html" style="color:inherit;text-decoration:none">←</a> Cono 3D · 1° a 6° básico</h1>
   <div class="sub">__SUBTITLE__</div>
   <div class="toolbar" id="chips"></div>
 </header>
@@ -112,13 +112,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 /* ============ DATA (generated from cl-taxonomy-pilot v0.2) ============ */
-const EJES = {
-  "Números y operaciones":{c:0x4D8DFF,css:"#4D8DFF",short:"Números"},
-  "Patrones y álgebra":{c:0xA46BFF,css:"#A46BFF",short:"Patrones"},
-  "Geometría":{c:0x22C4B4,css:"#22C4B4",short:"Geometría"},
-  "Medición":{c:0xFFA02E,css:"#FFA02E",short:"Medición"},
-  "Datos y probabilidades":{c:0xFF6B9E,css:"#FF6B9E",short:"Datos"}
-};
+const SUBJ = __SUBJECTS__;   // color por asignatura
 const TOPICS = __TOPICS__;
 const EDGES = __EDGES__;
 /* ====================================================================== */
@@ -171,8 +165,8 @@ const maxDepth=Math.max(...Object.values(depth));
 const layers=Array.from({length:maxDepth+1},()=>[]);
 TOPICS.forEach(t=>layers[depth[t.id]].push(t));
 // within each layer, order by eje so colours band together around the ring
-const ejeOrder=Object.keys(EJES);
-layers.forEach(l=>l.sort((a,b)=>ejeOrder.indexOf(a.domain)-ejeOrder.indexOf(b.domain)));
+const ejeOrder=Object.keys(SUBJ);
+layers.forEach(l=>l.sort((a,b)=>ejeOrder.indexOf(a.subject)-ejeOrder.indexOf(b.subject)));
 
 const LAYER_H=42, R_BASE=26, R_STEP=15, GOLDEN=2.39996; // radians, spiral twist per layer
 const coneH=maxDepth*LAYER_H;
@@ -185,12 +179,12 @@ function nodePos(li,i,count){
 
 /* ---------- nodes ---------- */
 const nodes={};
-const sphereGeo=new THREE.SphereGeometry(1,20,16);
+const sphereGeo=new THREE.SphereGeometry(1,12,8);
 layers.forEach((layer,li)=>{
   layer.forEach((t,i)=>{
     const deg=succs[t.id].length;
     const r=3.2+deg*0.85;                        // size = how much it unlocks
-    const col=EJES[t.domain].c;
+    const col=SUBJ[t.subject].c;
     const mat=new THREE.MeshPhongMaterial({color:col,emissive:col,emissiveIntensity:.45,shininess:60});
     const m=new THREE.Mesh(sphereGeo,mat);m.scale.setScalar(r);
     const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:GLOW,color:col,transparent:true,opacity:.55,blending:THREE.AdditiveBlending,depthWrite:false}));
@@ -285,7 +279,7 @@ let activeEje=null,selected=null,qaMode=false;
 function applyVisual(){
   TOPICS.forEach(t=>{
     const n=nodes[t.id];
-    const dimEje=activeEje&&t.domain!==activeEje;
+    const dimEje=activeEje&&t.subject!==activeEje;n.mesh.visible=!dimEje;
     let dimSel=false;
     if(selected){
       const rel=t.id===selected
@@ -301,7 +295,7 @@ function applyVisual(){
     n.dim=dim;
   });
   edgeObjs.forEach(({e,line,mat})=>{
-    const dimEje=activeEje&&(byId[e.p].domain!==activeEje||byId[e.t].domain!==activeEje);
+    const dimEje=activeEje&&(byId[e.p].subject!==activeEje||byId[e.t].subject!==activeEje);line.visible=!dimEje;
     const rel=selected&&(e.p===selected||e.t===selected);
     mat.opacity=(dimEje||(selected&&!rel))?.06:(rel?1:(e.s==='hard'?.7:.55));
     mat.color.set(rel?0xEAF0FA:(e.s==='hard'?0x5D7396:0x44557A));
@@ -317,7 +311,7 @@ function chip(label,color,onclick,cls){
 }
 const allChip=chip('Todo',null,()=>setEje(null));
 const ejeChips={};
-Object.entries(EJES).forEach(([k,v])=>{ejeChips[k]=chip(v.short,v.css,()=>setEje(k))});
+Object.entries(SUBJ).forEach(([k,v])=>{ejeChips[k]=chip(v.short,v.css,()=>setEje(k))});
 const qaChip=chip('🚩 QA (0)',null,()=>toggleQA(),'qa');
 function setEje(e){
   activeEje=e;qaMode=false;document.getElementById('qaPanel').classList.remove('show');
@@ -325,36 +319,38 @@ function setEje(e){
   Object.entries(ejeChips).forEach(([k,c])=>c.classList.toggle('active',k===e));
   applyVisual();
 }
-setEje(null);
+setEje(location.hash.length>1&&byId[location.hash.slice(1)]?byId[location.hash.slice(1)].subject:'Matemática');
+if(location.hash.length>1&&byId[location.hash.slice(1)])setTimeout(()=>openSheet(location.hash.slice(1)),300);
 
 /* ---------- sheet ---------- */
 const sheet=document.getElementById('sheet'),sheetBody=document.getElementById('sheetBody');
 document.getElementById('closeSheet').addEventListener('click',closeSheet);
 function openSheet(id){
   selected=id;applyVisual();
-  const t=byId[id],col=EJES[t.domain].css;
+  const t=byId[id],col=SUBJ[t.subject].css;
   const pr=preds[id].map(e=>{
     const s=byId[e.p];
-    return `<div class="prereq" data-go="${e.p}" style="border-color:${EJES[s.domain].css}">
+    return `<div class="prereq" data-go="${e.p}" style="border-color:${SUBJ[s.subject].css}">
       <b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span>
       <div class="why">${e.r}</div></div>`;
   }).join('')||'<div class="prereq" style="cursor:default"><b>Punto de partida</b><div class="why">Este tema no requiere aprendizajes previos del mapa.</div></div>';
   const un=succs[id].map(e=>{
     const s=byId[e.t];
-    return `<div class="prereq" data-go="${e.t}" style="border-color:${EJES[s.domain].css}"><b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span></div>`;
+    return `<div class="prereq" data-go="${e.t}" style="border-color:${SUBJ[s.subject].css}"><b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span></div>`;
   }).join('')||'<div class="prereq" style="cursor:default"><div class="why">Ningún tema del mapa depende de este (por ahora).</div></div>';
   const flagged=id in flags;
   sheetBody.innerHTML=`
-    <div class="eje" style="color:${col}">${t.domain}</div>
+    <div class="eje" style="color:${col}">${SUBJ[t.subject].short} · ${t.grade} · ${t.domain}</div>
     <h2>${t.name}</h2>
-    <div class="codes">${t.oas.map(o=>'MA01 OA '+o).join(' · ')} · ${t.type==='CONCEPTUAL'?'conceptual':'procedimental'} · desbloquea ${succs[id].length}</div>
+    <div class="codes">${t.oas.join(', ')} · ${t.type==='CONCEPTUAL'?'conceptual':'procedimental'} · desbloquea ${succs[id].length}</div>
     <p class="desc">${t.description}</p>
     <h3>Evidencias de logro</h3>
     <ul>${t.evidence.map(e=>`<li>${e}</li>`).join('')}</ul>
-    <h3>Pregunta para apoderados</h3>
+    <h3>Pregunta para la familia</h3>
     <div class="prompt">${t.assessmentPrompt.replace(/\{\{name\}\}/g,'tu hijo/a')}</div>
     <h3>Requiere antes</h3>${pr}
     <h3>Habilita después</h3>${un}
+    <p style="margin-top:14px"><a href="index.html#/tema/${id}" style="color:#9FC3FF">Ver la ficha completa y reportar un error</a></p>
     <div class="flagrow">
       <button class="flagbtn ${flagged?'on':''}" id="flagBtn">${flagged?'🚩 Marcado — quitar marca':'🚩 Marcar para revisión'}</button>
       <textarea class="flagnote ${flagged?'show':''}" id="flagNote" placeholder="Nota QA: ¿qué habría que revisar aquí?">${flagged?flags[id]:''}</textarea>
@@ -384,13 +380,13 @@ function renderQA(){
   const list=document.getElementById('qaList'),ids=Object.keys(flags);
   list.innerHTML=ids.length?ids.map(id=>{
     const t=byId[id];
-    return `<div class="qaitem"><b>${t.name}</b> <span style="color:${EJES[t.domain].css};font-size:.68rem">(${t.domain})</span>
+    return `<div class="qaitem"><b>${t.name}</b> <span style="color:${SUBJ[t.subject].css};font-size:.68rem">(${t.domain})</span>
       <div>${flags[id]||'<i>sin nota</i>'}</div></div>`;
   }).join(''):'<div class="empty">Aún no hay temas marcados. Explora el mapa y usa 🚩 en cualquier nodo.</div>';
 }
 document.getElementById('copyQA').addEventListener('click',()=>{
   const ids=Object.keys(flags);
-  const txt='NOTAS QA — Taxonomía Matemática 1° y 2° Básico\n'+new Date().toLocaleDateString('es-CL')+'\n\n'+
+  const txt='NOTAS QA — Taxonomía Curricular Chile\n'+new Date().toLocaleDateString('es-CL')+'\n\n'+
     (ids.length?ids.map(id=>`• ${byId[id].name} [${byId[id].oas.map(o=>'OA '+o).join(', ')}]\n  ${flags[id]||'(sin nota)'}`).join('\n\n'):'(sin marcas)');
   navigator.clipboard.writeText(txt).then(()=>{
     const b=document.getElementById('copyQA');b.textContent='✓ Copiado';setTimeout(()=>b.textContent='Copiar notas',1600);
@@ -438,8 +434,9 @@ function loop(){
     const behind=tmpV.z>1;
     const x=(tmpV.x*.5+.5)*innerWidth,y=(-tmpV.y*.5+.5)*innerHeight;
     const near=1-Math.min(Math.max((camera.position.distanceTo(n.mesh.position)-120)/420,0),1);
+    if(!n.mesh.visible){n.lbl.style.opacity=0;return}
     n.lbl.style.left=x+'px';n.lbl.style.top=y+'px';
-    n.lbl.style.opacity=(behind||n.dim)?0:(t.id===selected?1:.25+near*.7);
+    n.lbl.style.opacity=(behind||n.dim||(!activeEje&&!selected))?0:(t.id===selected?1:.25+near*.7);
     n.lbl.textContent=(t.id in flags?'🚩 ':'')+t.name;
   });
   renderer.render(scene,camera);
