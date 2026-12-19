@@ -11,7 +11,7 @@
   :root{--bg:#0A0F1E;--panel:#111930;--ink:#E9EEF8;--ink2:#9AA8C2;--line:#26324D;--f:"Atkinson Hyperlegible",system-ui,-apple-system,sans-serif}
   *{box-sizing:border-box}
   html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--f);overflow:hidden;-webkit-tap-highlight-color:transparent}
-  canvas{position:fixed;inset:0;display:block;touch-action:none}
+  canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
   header{position:fixed;top:0;left:0;right:0;z-index:5;padding:10px 12px 14px;background:linear-gradient(var(--bg) 75%,rgba(10,15,30,0))}
   .row{display:flex;align-items:center;gap:8px}
   a.back{color:var(--ink);text-decoration:none;font-size:1.3rem;line-height:1;padding:6px 4px}
@@ -150,17 +150,17 @@ const sun = new THREE.DirectionalLight(0xffffff, .55); sun.position.set(1, 2, 1.
 const geo = new THREE.SphereGeometry(1, 12, 9);
 const mat = new THREE.MeshLambertMaterial({color: 0xffffff});
 const mesh = new THREE.InstancedMesh(geo, mat, T.length);
-scene.add(mesh);
+mesh.frustumCulled = false; scene.add(mesh);
 const baseColor = T.map(t => new THREE.Color(SUBJ[t.subject].c));
 const BG = new THREE.Color(0x0A0F1E);
 const tmpM = new THREE.Matrix4(), tmpC = new THREE.Color(), tmpV = new THREE.Vector3();
 
 const baseGeo = new THREE.BufferGeometry();
 const baseLines = new THREE.LineSegments(baseGeo, new THREE.LineBasicMaterial({color: 0x7E92B8, transparent: true, opacity: .13}));
-scene.add(baseLines);
+baseLines.frustumCulled = false; scene.add(baseLines);
 const focusGeo = new THREE.BufferGeometry();
 const focusLines = new THREE.LineSegments(focusGeo, new THREE.LineBasicMaterial({vertexColors: true, transparent: true, opacity: .95}));
-scene.add(focusLines);
+focusLines.frustumCulled = false; scene.add(focusLines);
 
 /* ---------- estado ---------- */
 let filter = null, sel = null, chain = null;
@@ -243,52 +243,56 @@ const headerEl = document.querySelector('header');
 const headH = () => headerEl.offsetHeight;
 function fit() {
   const vf = camera.fov * Math.PI / 360, hf = Math.atan(Math.tan(vf) * camera.aspect);
-  const free = (innerHeight - headH() - 30) / innerHeight;          // alto libre bajo la cabecera
+  const free = (VH - headH() - 30) / VH;          // alto libre bajo la cabecera
   const dH = (3 * H + 18) / Math.tan(vf) / free, dW = (RMAX * 1.12) / Math.tan(hf);
   return Math.max(dH, dW) + RMAX * .2;
 }
+let VW = innerWidth, VH = innerHeight;   // tamaño real del lienzo en CSS px
 function resize() {
   camera._shift = -1;
-  renderer.setSize(innerWidth, innerHeight, false);
-  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+  VW = canvas.clientWidth || innerWidth; VH = canvas.clientHeight || innerHeight;
+  renderer.setSize(VW, VH, false);
+  camera.aspect = VW / VH; camera.updateProjectionMatrix();
   if (!sel) home();
 }
 addEventListener('resize', resize); resize();
 Object.assign(cam, goal);
 function home() { goal.dist = fit(); goal.tx = 0; goal.ty = 0; goal.tz = 0; goal.phi = 1.32; }
 
-let idleSince = performance.now();
+let idleSince = performance.now(), last = performance.now();
 function frame(now) {
   requestAnimationFrame(frame);
-  if (!REDUCED && !sel && !drag && now - idleSince > 2500) goal.theta += .0016;
-  const k = REDUCED ? 1 : .12;
+  if (canvas.clientWidth !== VW || canvas.clientHeight !== VH) resize();
+  const dt = Math.min(.1, (now - last) / 1000); last = now;
+  if (!REDUCED && !sel && !drag && now - idleSince > 2500) goal.theta += .1 * dt;
+  const k = REDUCED ? 1 : 1 - Math.exp(-dt * 7);   // igual de rápido en teléfonos lentos
   for (const key of ['theta', 'phi', 'dist', 'tx', 'ty', 'tz']) cam[key] += (goal[key] - cam[key]) * k;
   camera.position.set(cam.tx + Math.sin(cam.phi) * Math.cos(cam.theta) * cam.dist, cam.ty + Math.cos(cam.phi) * cam.dist, cam.tz + Math.sin(cam.phi) * Math.sin(cam.theta) * cam.dist);
   camera.lookAt(cam.tx, cam.ty, cam.tz);
-  const sx = (sel && innerWidth >= 800) ? 190 : 0, sy = -Math.round(headH() / 2), key = sx + ',' + sy + ',' + innerWidth + ',' + innerHeight;
-  if (key !== camera._shift) { camera._shift = key; camera.setViewOffset(innerWidth, innerHeight, sx, sy, innerWidth, innerHeight); }
+  const sx = (sel && VW >= 800) ? 190 : 0, sy = -Math.round(headH() / 2), key = sx + ',' + sy + ',' + VW + ',' + VH;
+  if (key !== camera._shift) { camera._shift = key; camera.setViewOffset(VW, VH, sx, sy, VW, VH); }
   if (moving) {
     let done = true;
-    pos.forEach((p, i) => { p.lerp(target[i], REDUCED ? 1 : .14); if (p.distanceToSquared(target[i]) > .01) done = false; else p.copy(target[i]); });
+    pos.forEach((p, i) => { p.lerp(target[i], REDUCED ? 1 : 1 - Math.exp(-dt * 8)); if (p.distanceToSquared(target[i]) > .01) done = false; else p.copy(target[i]); });
     writeInstances(); writeBaseLines();
     if (done) moving = 0;
   }
   renderer.render(scene, camera);
-  const placed = [], sheetTop = sheet.classList.contains('open') && innerWidth < 800 ? sheet.getBoundingClientRect().top : innerHeight;
+  const placed = [], sheetTop = sheet.classList.contains('open') && VW < 800 ? sheet.getBoundingClientRect().top : VH;
   labels.forEach(([id, d]) => {
     tmpV.copy(pos[idx[id]]).project(camera);
-    const x = (tmpV.x * .5 + .5) * innerWidth, y = (-tmpV.y * .5 + .5) * innerHeight;
+    const x = (tmpV.x * .5 + .5) * VW, y = (-tmpV.y * .5 + .5) * VH;
     const w = d._w || (d._w = d.offsetWidth), h = 22;
     const box = [x - w / 2, y - 30, x + w / 2, y - 30 + h];
-    const hit = tmpV.z > 1 || y > sheetTop - 4 || y < 110 || (innerWidth >= 800 && sel && x > innerWidth - 390) || placed.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]);
+    const hit = tmpV.z > 1 || y > sheetTop - 4 || y < 110 || (VW >= 800 && sel && x > VW - 390) || placed.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]);
     if (hit && placed.length) { d.style.opacity = 0; return; }
     placed.push(box); d.style.opacity = 1;
     d.style.transform = `translate(${x}px,${y}px) translate(-50%,-160%)`;
   });
   floors.forEach(([g, d]) => {
     tmpV.set(0, (g - 1) * H + .5 * H - 3 * H, 0).project(camera);
-    const y = (-tmpV.y * .5 + .5) * innerHeight;
-    d.style.top = y + 'px'; d.style.opacity = (y > 120 && y < innerHeight - 40) ? 1 : 0;
+    const y = (-tmpV.y * .5 + .5) * VH;
+    d.style.top = y + 'px'; d.style.opacity = (y > 120 && y < VH - 40) ? 1 : 0;
   });
 }
 requestAnimationFrame(frame);
@@ -297,9 +301,10 @@ requestAnimationFrame(frame);
 const pts = new Map(); let drag = false, downAt = 0, moved = 0, pinch0 = 0, dist0 = 0, mid0 = null, panMouse = false;
 const mid = () => { const v = [...pts.values()]; return [(v[0][0] + v[1][0]) / 2, (v[0][1] + v[1][1]) / 2]; };
 function pan(dx, dy) {                       // mover el cono en el plano de la pantalla
-  const e = camera.matrixWorld.elements, u = 2 * cam.dist * Math.tan(camera.fov * Math.PI / 360) / innerHeight;
+  const e = camera.matrixWorld.elements, u = 2 * cam.dist * Math.tan(camera.fov * Math.PI / 360) / VH;
   goal.tx += (-dx * e[0] + dy * e[4]) * u; goal.ty += (-dx * e[1] + dy * e[5]) * u; goal.tz += (-dx * e[2] + dy * e[6]) * u;
   goal.ty = Math.max(-4 * H, Math.min(4 * H, goal.ty));
+  const rr = Math.hypot(goal.tx, goal.tz); if (rr > RMAX) { goal.tx *= RMAX / rr; goal.tz *= RMAX / rr; }
 }
 canvas.addEventListener('contextmenu', e => e.preventDefault());
 canvas.addEventListener('pointerdown', e => {
@@ -314,7 +319,7 @@ canvas.addEventListener('pointermove', e => {
   pts.set(e.pointerId, [e.clientX, e.clientY]); moved += Math.abs(dx) + Math.abs(dy);
   if (pts.size === 2) {
     const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), m = mid();
-    goal.dist = Math.min(1400, Math.max(60, dist0 * pinch0 / d));
+    goal.dist = Math.min(1400, Math.max(160, dist0 * pinch0 / d));
     pan(m[0] - mid0[0], m[1] - mid0[1]); mid0 = m;
   } else if (panMouse) {
     pan(dx, dy);
@@ -327,7 +332,7 @@ function up(e) {
   if (!pts.size) { drag = false; idleSince = performance.now(); if (moved < 10 && performance.now() - downAt < 400) pick(e.clientX, e.clientY); }
 }
 canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
-canvas.addEventListener('wheel', e => { e.preventDefault(); goal.dist = Math.min(1400, Math.max(60, goal.dist * (1 + e.deltaY * .001))); }, {passive: false});
+canvas.addEventListener('wheel', e => { e.preventDefault(); goal.dist = Math.min(1400, Math.max(160, goal.dist * (1 + e.deltaY * .001))); }, {passive: false});
 
 /* tocar: el punto visible más cercano al dedo (tolerancia generosa en pantallas táctiles) */
 function pick(x, y) {
@@ -336,7 +341,7 @@ function pick(x, y) {
     tmpM.identity(); mesh.getMatrixAt(i, tmpM);
     if (tmpM.elements[0] === 0) return;
     tmpV.copy(pos[i]).project(camera); if (tmpV.z > 1) return;
-    const d = Math.hypot((tmpV.x * .5 + .5) * innerWidth - x, (-tmpV.y * .5 + .5) * innerHeight - y);
+    const d = Math.hypot((tmpV.x * .5 + .5) * VW - x, (-tmpV.y * .5 + .5) * VH - y);
     if (d < bd) { bd = d; best = t.id; }
   });
   if (best) select(best); else if (sel) clearSel();
@@ -354,11 +359,11 @@ function select(id) {
   const span = Math.max(30, Math.max(...ys) - Math.min(...ys) + 16), cy = (Math.max(...ys) + Math.min(...ys)) / 2;
   const tv = Math.tan(camera.fov * Math.PI / 360), th = tv * camera.aspect;
   goal.theta = Math.atan2(p.z, p.x); goal.phi = 1.4;
-  const wide = innerWidth >= 800, a = wide ? .2 : .25, b = wide ? .93 : .6;   // franja libre (fracción de la altura)
-  const thw = wide ? Math.tan(Math.atan(th) ) * (innerWidth - 380) / innerWidth : th;
+  const wide = VW >= 800, a = wide ? .2 : .25, b = wide ? .93 : .6;   // franja libre (fracción de la altura)
+  const thw = wide ? Math.tan(Math.atan(th) ) * (VW - 380) / VW : th;
   goal.dist = Math.min(fit() * 1.1, Math.max(160, (span + 24) / ((b - a) * 2 * tv), (2 * Math.max(...rs) + 10) / (.95 * 2 * thw)));
   goal.tx = 0; goal.tz = 0;
-  goal.ty = cy - (.5 + headH() / 2 / innerHeight - (a + b) / 2) * 2 * goal.dist * tv;
+  goal.ty = cy - (.5 + headH() / 2 / VH - (a + b) / 2) * 2 * goal.dist * tv;
   apply(); openSheet(id);
   history.replaceState(null, '', '#' + id);
 }
@@ -389,7 +394,11 @@ function openSheet(id) {
 body.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) select(b.dataset.go); });
 document.getElementById('close').addEventListener('click', () => clearSel());
 document.getElementById('grip').addEventListener('click', () => sheet.classList.toggle('expanded'));
-document.getElementById('center').addEventListener('click', () => { if (sel) select(sel); else home(); idleSince = performance.now(); });
+document.getElementById('center').addEventListener('click', () => {
+  resize(); pos.forEach((p, i) => p.copy(target[i])); moving = 0;
+  if (sel) select(sel); else { home(); apply(); }
+  idleSince = performance.now();
+});
 const hint = document.getElementById('hint');
 addEventListener('keydown', e => { if (e.key === 'Escape' && sel) clearSel(); });
 addEventListener('hashchange', () => { const id = decodeURIComponent(location.hash.slice(1)); if (byId[id] && id !== sel) select(id); });
