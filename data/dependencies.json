@@ -1,7 +1,7 @@
 {
   "version": "pilot-v0.1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 799,
+  "edgeCount": 1028,
   "dependencies": [
     {
       "topicId": "ma1_conteo_1en1_100",
@@ -4796,6 +4796,1380 @@
       "prerequisiteId": "hi5_informarse",
       "strength": "hard",
       "reason": "Agrega contrastar fuentes"
+    },
+    {
+      "topicId": "in5_identificar_escuchado",
+      "prerequisiteId": "in5_escuchar_explicito",
+      "strength": "hard",
+      "reason": "Identificar detalles exige comprender lo general"
+    },
+    {
+      "topicId": "in5_estrategias_escucha",
+      "prerequisiteId": "in5_escuchar_explicito",
+      "strength": "soft",
+      "reason": "Las estrategias apoyan la comprensión auditiva"
+    },
+    {
+      "topicId": "in5_reaccionar_textos",
+      "prerequisiteId": "in5_escuchar_explicito",
+      "strength": "hard",
+      "reason": "Reaccionar requiere comprender lo escuchado"
+    },
+    {
+      "topicId": "in5_reaccionar_textos",
+      "prerequisiteId": "in5_leer_literario",
+      "strength": "soft",
+      "reason": "También reacciona a lo leído"
+    },
+    {
+      "topicId": "in5_leer_no_literario",
+      "prerequisiteId": "le4_textos_no_literarios",
+      "strength": "soft",
+      "reason": "Leer textos informativos ya se domina en la lengua materna"
+    },
+    {
+      "topicId": "in5_leer_funcionales",
+      "prerequisiteId": "in5_leer_no_literario",
+      "strength": "hard",
+      "reason": "Aplica la lectura a formatos cotidianos"
+    },
+    {
+      "topicId": "in5_leer_funcionales",
+      "prerequisiteId": "in5_vocabulario",
+      "strength": "soft",
+      "reason": "Requiere vocabulario temático"
+    },
+    {
+      "topicId": "in5_leer_literario",
+      "prerequisiteId": "in5_sonidos_ingles",
+      "strength": "soft",
+      "reason": "Rimas y canciones se apoyan en los sonidos"
+    },
+    {
+      "topicId": "in5_estrategias_lectura",
+      "prerequisiteId": "le4_estrategias_comprension",
+      "strength": "soft",
+      "reason": "Las estrategias de lectura se transfieren del castellano"
+    },
+    {
+      "topicId": "in5_estrategias_lectura",
+      "prerequisiteId": "in5_leer_no_literario",
+      "strength": "soft",
+      "reason": "Se aplican a los textos del nivel"
+    },
+    {
+      "topicId": "in5_expresion_oral",
+      "prerequisiteId": "in5_vocabulario",
+      "strength": "hard",
+      "reason": "Expresarse requiere vocabulario"
+    },
+    {
+      "topicId": "in5_expresion_oral",
+      "prerequisiteId": "in5_sonidos_ingles",
+      "strength": "soft",
+      "reason": "Pronunciar con claridad"
+    },
+    {
+      "topicId": "in5_dialogos_funciones",
+      "prerequisiteId": "in5_vocabulario",
+      "strength": "hard",
+      "reason": "Las funciones usan expresiones del nivel"
+    },
+    {
+      "topicId": "in5_escribir_modelo",
+      "prerequisiteId": "in5_vocabulario",
+      "strength": "hard",
+      "reason": "Escribir requiere vocabulario"
+    },
+    {
+      "topicId": "in5_escribir_modelo",
+      "prerequisiteId": "le4_textos_funcionales",
+      "strength": "soft",
+      "reason": "Conoce estos formatos en castellano"
+    },
+    {
+      "topicId": "in5_escribir_funciones",
+      "prerequisiteId": "in5_escribir_modelo",
+      "strength": "hard",
+      "reason": "Pasa de completar a escribir con propósito"
+    },
+    {
+      "topicId": "in5_proceso_escritura",
+      "prerequisiteId": "in5_escribir_funciones",
+      "strength": "hard",
+      "reason": "Aplica el proceso a sus textos"
+    },
+    {
+      "topicId": "in5_proceso_escritura",
+      "prerequisiteId": "le4_revisar_editar",
+      "strength": "soft",
+      "reason": "El proceso de escritura se aprendió en Lenguaje"
+    },
+    {
+      "topicId": "in6_escuchar_explicito",
+      "prerequisiteId": "in5_escuchar_explicito",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_identificar_escuchado",
+      "prerequisiteId": "in5_identificar_escuchado",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_estrategias_escucha",
+      "prerequisiteId": "in5_estrategias_escucha",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_reaccionar_textos",
+      "prerequisiteId": "in5_reaccionar_textos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_leer_no_literario",
+      "prerequisiteId": "in5_leer_no_literario",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_leer_funcionales",
+      "prerequisiteId": "in5_leer_funcionales",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_leer_literario",
+      "prerequisiteId": "in5_leer_literario",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_estrategias_lectura",
+      "prerequisiteId": "in5_estrategias_lectura",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_sonidos_ingles",
+      "prerequisiteId": "in5_sonidos_ingles",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_expresion_oral",
+      "prerequisiteId": "in5_expresion_oral",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_dialogos_funciones",
+      "prerequisiteId": "in5_dialogos_funciones",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_vocabulario",
+      "prerequisiteId": "in5_vocabulario",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_escribir_modelo",
+      "prerequisiteId": "in5_escribir_modelo",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_escribir_funciones",
+      "prerequisiteId": "in5_escribir_funciones",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_proceso_escritura",
+      "prerequisiteId": "in5_proceso_escritura",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con textos y funciones del nivel"
+    },
+    {
+      "topicId": "in6_dialogos_funciones",
+      "prerequisiteId": "in6_vocabulario",
+      "strength": "soft",
+      "reason": "Las funciones usan vocabulario del nivel"
+    },
+    {
+      "topicId": "in6_escribir_funciones",
+      "prerequisiteId": "in6_escribir_modelo",
+      "strength": "soft",
+      "reason": "Escribir con propósito parte de seguir modelos"
+    },
+    {
+      "topicId": "in6_reaccionar_textos",
+      "prerequisiteId": "in6_leer_literario",
+      "strength": "soft",
+      "reason": "Opina sobre lo que lee"
+    },
+    {
+      "topicId": "ar1_evaluar_trabajos",
+      "prerequisiteId": "ar1_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Comentar trabajos exige usar el lenguaje visual"
+    },
+    {
+      "topicId": "ar1_crear_entorno",
+      "prerequisiteId": "ar1_materiales_tecnicas",
+      "strength": "soft",
+      "reason": "Crear se apoya en el manejo de materiales"
+    },
+    {
+      "topicId": "ar2_evaluar_trabajos",
+      "prerequisiteId": "ar2_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Comentar trabajos exige usar el lenguaje visual"
+    },
+    {
+      "topicId": "ar2_crear_entorno",
+      "prerequisiteId": "ar2_materiales_tecnicas",
+      "strength": "soft",
+      "reason": "Crear se apoya en el manejo de materiales"
+    },
+    {
+      "topicId": "ar2_crear_entorno",
+      "prerequisiteId": "ar1_crear_entorno",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar2_lenguaje_visual",
+      "prerequisiteId": "ar1_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar2_materiales_tecnicas",
+      "prerequisiteId": "ar1_materiales_tecnicas",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar2_apreciar_obras",
+      "prerequisiteId": "ar1_apreciar_obras",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar2_evaluar_trabajos",
+      "prerequisiteId": "ar1_evaluar_trabajos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar3_evaluar_trabajos",
+      "prerequisiteId": "ar3_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Comentar trabajos exige usar el lenguaje visual"
+    },
+    {
+      "topicId": "ar3_crear_entorno",
+      "prerequisiteId": "ar3_materiales_tecnicas",
+      "strength": "soft",
+      "reason": "Crear se apoya en el manejo de materiales"
+    },
+    {
+      "topicId": "ar3_crear_entorno",
+      "prerequisiteId": "ar2_crear_entorno",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar3_lenguaje_visual",
+      "prerequisiteId": "ar2_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar3_materiales_tecnicas",
+      "prerequisiteId": "ar2_materiales_tecnicas",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar3_apreciar_obras",
+      "prerequisiteId": "ar2_apreciar_obras",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar3_evaluar_trabajos",
+      "prerequisiteId": "ar2_evaluar_trabajos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar3_crear_entorno",
+      "prerequisiteId": "hi3_grecia",
+      "strength": "soft",
+      "reason": "El arte de la Antigüedad se estudia también en Historia"
+    },
+    {
+      "topicId": "ar4_evaluar_trabajos",
+      "prerequisiteId": "ar4_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Comentar trabajos exige usar el lenguaje visual"
+    },
+    {
+      "topicId": "ar4_crear_entorno",
+      "prerequisiteId": "ar4_materiales_tecnicas",
+      "strength": "soft",
+      "reason": "Crear se apoya en el manejo de materiales"
+    },
+    {
+      "topicId": "ar4_crear_entorno",
+      "prerequisiteId": "ar3_crear_entorno",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar4_lenguaje_visual",
+      "prerequisiteId": "ar3_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar4_materiales_tecnicas",
+      "prerequisiteId": "ar3_materiales_tecnicas",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar4_apreciar_obras",
+      "prerequisiteId": "ar3_apreciar_obras",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar4_evaluar_trabajos",
+      "prerequisiteId": "ar3_evaluar_trabajos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar4_crear_entorno",
+      "prerequisiteId": "hi4_comparar_civilizaciones",
+      "strength": "soft",
+      "reason": "El arte precolombino se relaciona con Historia de 4°"
+    },
+    {
+      "topicId": "ar5_evaluar_trabajos",
+      "prerequisiteId": "ar5_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Comentar trabajos exige usar el lenguaje visual"
+    },
+    {
+      "topicId": "ar5_crear_entorno",
+      "prerequisiteId": "ar5_materiales_tecnicas",
+      "strength": "soft",
+      "reason": "Crear se apoya en el manejo de materiales"
+    },
+    {
+      "topicId": "ar5_crear_entorno",
+      "prerequisiteId": "ar4_crear_entorno",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar5_lenguaje_visual",
+      "prerequisiteId": "ar4_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar5_materiales_tecnicas",
+      "prerequisiteId": "ar4_materiales_tecnicas",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar5_apreciar_obras",
+      "prerequisiteId": "ar4_apreciar_obras",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar5_evaluar_trabajos",
+      "prerequisiteId": "ar4_evaluar_trabajos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar5_crear_entorno",
+      "prerequisiteId": "hi5_patrimonio_colonial",
+      "strength": "soft",
+      "reason": "Las costumbres de Chile en el pasado se estudian en Historia"
+    },
+    {
+      "topicId": "ar6_evaluar_trabajos",
+      "prerequisiteId": "ar6_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Comentar trabajos exige usar el lenguaje visual"
+    },
+    {
+      "topicId": "ar6_crear_entorno",
+      "prerequisiteId": "ar6_materiales_tecnicas",
+      "strength": "soft",
+      "reason": "Crear se apoya en el manejo de materiales"
+    },
+    {
+      "topicId": "ar6_crear_entorno",
+      "prerequisiteId": "ar5_crear_entorno",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar6_lenguaje_visual",
+      "prerequisiteId": "ar5_lenguaje_visual",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar6_materiales_tecnicas",
+      "prerequisiteId": "ar5_materiales_tecnicas",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar6_apreciar_obras",
+      "prerequisiteId": "ar5_apreciar_obras",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "ar6_evaluar_trabajos",
+      "prerequisiteId": "ar5_evaluar_trabajos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con nuevos temas, elementos y técnicas"
+    },
+    {
+      "topicId": "mu1_cantar_tocar",
+      "prerequisiteId": "mu1_escuchar_elementos",
+      "strength": "soft",
+      "reason": "Interpretar se apoya en escuchar con atención"
+    },
+    {
+      "topicId": "mu1_improvisar_crear",
+      "prerequisiteId": "mu1_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Crear usa las cualidades del sonido y el lenguaje musical"
+    },
+    {
+      "topicId": "mu1_presentar",
+      "prerequisiteId": "mu1_cantar_tocar",
+      "strength": "hard",
+      "reason": "Se presenta lo que se ha preparado"
+    },
+    {
+      "topicId": "mu2_cantar_tocar",
+      "prerequisiteId": "mu2_escuchar_elementos",
+      "strength": "soft",
+      "reason": "Interpretar se apoya en escuchar con atención"
+    },
+    {
+      "topicId": "mu2_improvisar_crear",
+      "prerequisiteId": "mu2_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Crear usa las cualidades del sonido y el lenguaje musical"
+    },
+    {
+      "topicId": "mu2_presentar",
+      "prerequisiteId": "mu2_cantar_tocar",
+      "strength": "hard",
+      "reason": "Se presenta lo que se ha preparado"
+    },
+    {
+      "topicId": "mu2_escuchar_elementos",
+      "prerequisiteId": "mu1_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu2_expresar_musica",
+      "prerequisiteId": "mu1_expresar_musica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu2_escuchar_diversidad",
+      "prerequisiteId": "mu1_escuchar_diversidad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu2_cantar_tocar",
+      "prerequisiteId": "mu1_cantar_tocar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu2_improvisar_crear",
+      "prerequisiteId": "mu1_improvisar_crear",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu2_presentar",
+      "prerequisiteId": "mu1_presentar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu2_musica_contexto",
+      "prerequisiteId": "mu1_musica_contexto",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu3_cantar_tocar",
+      "prerequisiteId": "mu3_escuchar_elementos",
+      "strength": "soft",
+      "reason": "Interpretar se apoya en escuchar con atención"
+    },
+    {
+      "topicId": "mu3_improvisar_crear",
+      "prerequisiteId": "mu3_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Crear usa las cualidades del sonido y el lenguaje musical"
+    },
+    {
+      "topicId": "mu3_presentar",
+      "prerequisiteId": "mu3_cantar_tocar",
+      "strength": "hard",
+      "reason": "Se presenta lo que se ha preparado"
+    },
+    {
+      "topicId": "mu3_reflexionar",
+      "prerequisiteId": "mu3_presentar",
+      "strength": "soft",
+      "reason": "Reflexionar sobre el propio trabajo después de mostrarlo"
+    },
+    {
+      "topicId": "mu3_escuchar_elementos",
+      "prerequisiteId": "mu2_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu3_expresar_musica",
+      "prerequisiteId": "mu2_expresar_musica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu3_escuchar_diversidad",
+      "prerequisiteId": "mu2_escuchar_diversidad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu3_cantar_tocar",
+      "prerequisiteId": "mu2_cantar_tocar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu3_improvisar_crear",
+      "prerequisiteId": "mu2_improvisar_crear",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu3_presentar",
+      "prerequisiteId": "mu2_presentar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu3_musica_contexto",
+      "prerequisiteId": "mu2_musica_contexto",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu3_escuchar_elementos",
+      "prerequisiteId": "cn3_sonido",
+      "strength": "soft",
+      "reason": "Las características del sonido se estudian en Ciencias"
+    },
+    {
+      "topicId": "mu4_cantar_tocar",
+      "prerequisiteId": "mu4_escuchar_elementos",
+      "strength": "soft",
+      "reason": "Interpretar se apoya en escuchar con atención"
+    },
+    {
+      "topicId": "mu4_improvisar_crear",
+      "prerequisiteId": "mu4_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Crear usa las cualidades del sonido y el lenguaje musical"
+    },
+    {
+      "topicId": "mu4_presentar",
+      "prerequisiteId": "mu4_cantar_tocar",
+      "strength": "hard",
+      "reason": "Se presenta lo que se ha preparado"
+    },
+    {
+      "topicId": "mu4_reflexionar",
+      "prerequisiteId": "mu4_presentar",
+      "strength": "soft",
+      "reason": "Reflexionar sobre el propio trabajo después de mostrarlo"
+    },
+    {
+      "topicId": "mu4_escuchar_elementos",
+      "prerequisiteId": "mu3_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu4_expresar_musica",
+      "prerequisiteId": "mu3_expresar_musica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu4_escuchar_diversidad",
+      "prerequisiteId": "mu3_escuchar_diversidad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu4_cantar_tocar",
+      "prerequisiteId": "mu3_cantar_tocar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu4_improvisar_crear",
+      "prerequisiteId": "mu3_improvisar_crear",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu4_presentar",
+      "prerequisiteId": "mu3_presentar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu4_musica_contexto",
+      "prerequisiteId": "mu3_musica_contexto",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu4_reflexionar",
+      "prerequisiteId": "mu3_reflexionar",
+      "strength": "hard",
+      "reason": "Profundiza la autoevaluación"
+    },
+    {
+      "topicId": "mu5_cantar_tocar",
+      "prerequisiteId": "mu5_escuchar_elementos",
+      "strength": "soft",
+      "reason": "Interpretar se apoya en escuchar con atención"
+    },
+    {
+      "topicId": "mu5_improvisar_crear",
+      "prerequisiteId": "mu5_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Crear usa las cualidades del sonido y el lenguaje musical"
+    },
+    {
+      "topicId": "mu5_presentar",
+      "prerequisiteId": "mu5_cantar_tocar",
+      "strength": "hard",
+      "reason": "Se presenta lo que se ha preparado"
+    },
+    {
+      "topicId": "mu5_reflexionar",
+      "prerequisiteId": "mu5_presentar",
+      "strength": "soft",
+      "reason": "Reflexionar sobre el propio trabajo después de mostrarlo"
+    },
+    {
+      "topicId": "mu5_escuchar_elementos",
+      "prerequisiteId": "mu4_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu5_expresar_musica",
+      "prerequisiteId": "mu4_expresar_musica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu5_escuchar_diversidad",
+      "prerequisiteId": "mu4_escuchar_diversidad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu5_cantar_tocar",
+      "prerequisiteId": "mu4_cantar_tocar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu5_improvisar_crear",
+      "prerequisiteId": "mu4_improvisar_crear",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu5_presentar",
+      "prerequisiteId": "mu4_presentar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu5_musica_contexto",
+      "prerequisiteId": "mu4_musica_contexto",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu5_reflexionar",
+      "prerequisiteId": "mu4_reflexionar",
+      "strength": "hard",
+      "reason": "Profundiza la autoevaluación"
+    },
+    {
+      "topicId": "mu5_musica_contexto",
+      "prerequisiteId": "hi5_vida_colonial",
+      "strength": "soft",
+      "reason": "Relacionar obras con su contexto histórico"
+    },
+    {
+      "topicId": "mu6_cantar_tocar",
+      "prerequisiteId": "mu6_escuchar_elementos",
+      "strength": "soft",
+      "reason": "Interpretar se apoya en escuchar con atención"
+    },
+    {
+      "topicId": "mu6_improvisar_crear",
+      "prerequisiteId": "mu6_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Crear usa las cualidades del sonido y el lenguaje musical"
+    },
+    {
+      "topicId": "mu6_presentar",
+      "prerequisiteId": "mu6_cantar_tocar",
+      "strength": "hard",
+      "reason": "Se presenta lo que se ha preparado"
+    },
+    {
+      "topicId": "mu6_reflexionar",
+      "prerequisiteId": "mu6_presentar",
+      "strength": "soft",
+      "reason": "Reflexionar sobre el propio trabajo después de mostrarlo"
+    },
+    {
+      "topicId": "mu6_escuchar_elementos",
+      "prerequisiteId": "mu5_escuchar_elementos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu6_expresar_musica",
+      "prerequisiteId": "mu5_expresar_musica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu6_escuchar_diversidad",
+      "prerequisiteId": "mu5_escuchar_diversidad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu6_cantar_tocar",
+      "prerequisiteId": "mu5_cantar_tocar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu6_improvisar_crear",
+      "prerequisiteId": "mu5_improvisar_crear",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu6_presentar",
+      "prerequisiteId": "mu5_presentar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu6_musica_contexto",
+      "prerequisiteId": "mu5_musica_contexto",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor elaboración"
+    },
+    {
+      "topicId": "mu6_reflexionar",
+      "prerequisiteId": "mu5_reflexionar",
+      "strength": "hard",
+      "reason": "Profundiza la autoevaluación"
+    },
+    {
+      "topicId": "ef1_juegos_deportes",
+      "prerequisiteId": "ef1_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Los juegos y deportes aplican las habilidades motrices"
+    },
+    {
+      "topicId": "ef1_condicion_fisica",
+      "prerequisiteId": "ef1_habilidades_motrices",
+      "strength": "soft",
+      "reason": "La condición física se trabaja con habilidades conocidas"
+    },
+    {
+      "topicId": "ef1_respuestas_corporales",
+      "prerequisiteId": "ef1_condicion_fisica",
+      "strength": "soft",
+      "reason": "Las respuestas del cuerpo se notan al ejercitarse"
+    },
+    {
+      "topicId": "ef1_vida_activa",
+      "prerequisiteId": "ef1_condicion_fisica",
+      "strength": "soft",
+      "reason": "La vida activa lleva la actividad a la rutina"
+    },
+    {
+      "topicId": "ef1_juego_limpio",
+      "prerequisiteId": "ef1_juegos_deportes",
+      "strength": "soft",
+      "reason": "El juego limpio se practica jugando"
+    },
+    {
+      "topicId": "ef1_juegos_estrategia",
+      "prerequisiteId": "ma1_posicion_espacial",
+      "strength": "soft",
+      "reason": "Derecha, izquierda, adelante y atrás se trabajan en Matemática"
+    },
+    {
+      "topicId": "ef1_habitos_saludables",
+      "prerequisiteId": "cn1_habitos_saludables",
+      "strength": "soft",
+      "reason": "Los hábitos de vida saludable se estudian en Ciencias"
+    },
+    {
+      "topicId": "ef2_juegos_deportes",
+      "prerequisiteId": "ef2_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Los juegos y deportes aplican las habilidades motrices"
+    },
+    {
+      "topicId": "ef2_condicion_fisica",
+      "prerequisiteId": "ef2_habilidades_motrices",
+      "strength": "soft",
+      "reason": "La condición física se trabaja con habilidades conocidas"
+    },
+    {
+      "topicId": "ef2_respuestas_corporales",
+      "prerequisiteId": "ef2_condicion_fisica",
+      "strength": "soft",
+      "reason": "Las respuestas del cuerpo se notan al ejercitarse"
+    },
+    {
+      "topicId": "ef2_vida_activa",
+      "prerequisiteId": "ef2_condicion_fisica",
+      "strength": "soft",
+      "reason": "La vida activa lleva la actividad a la rutina"
+    },
+    {
+      "topicId": "ef2_juego_limpio",
+      "prerequisiteId": "ef2_juegos_deportes",
+      "strength": "soft",
+      "reason": "El juego limpio se practica jugando"
+    },
+    {
+      "topicId": "ef2_habilidades_motrices",
+      "prerequisiteId": "ef1_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_juegos_estrategia",
+      "prerequisiteId": "ef1_juegos_estrategia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_juegos_deportes",
+      "prerequisiteId": "ef1_juegos_deportes",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_entornos",
+      "prerequisiteId": "ef1_entornos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_expresion_danza",
+      "prerequisiteId": "ef1_expresion_danza",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_condicion_fisica",
+      "prerequisiteId": "ef1_condicion_fisica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_vida_activa",
+      "prerequisiteId": "ef1_vida_activa",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_respuestas_corporales",
+      "prerequisiteId": "ef1_respuestas_corporales",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_habitos_saludables",
+      "prerequisiteId": "ef1_habitos_saludables",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_juego_limpio",
+      "prerequisiteId": "ef1_juego_limpio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_seguridad",
+      "prerequisiteId": "ef1_seguridad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef2_respuestas_corporales",
+      "prerequisiteId": "cn2_actividad_fisica",
+      "strength": "soft",
+      "reason": "El efecto del ejercicio en el corazón se estudia en Ciencias"
+    },
+    {
+      "topicId": "ef3_juegos_deportes",
+      "prerequisiteId": "ef3_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Los juegos y deportes aplican las habilidades motrices"
+    },
+    {
+      "topicId": "ef3_condicion_fisica",
+      "prerequisiteId": "ef3_habilidades_motrices",
+      "strength": "soft",
+      "reason": "La condición física se trabaja con habilidades conocidas"
+    },
+    {
+      "topicId": "ef3_respuestas_corporales",
+      "prerequisiteId": "ef3_condicion_fisica",
+      "strength": "soft",
+      "reason": "Las respuestas del cuerpo se notan al ejercitarse"
+    },
+    {
+      "topicId": "ef3_vida_activa",
+      "prerequisiteId": "ef3_condicion_fisica",
+      "strength": "soft",
+      "reason": "La vida activa lleva la actividad a la rutina"
+    },
+    {
+      "topicId": "ef3_juego_limpio",
+      "prerequisiteId": "ef3_juegos_deportes",
+      "strength": "soft",
+      "reason": "El juego limpio se practica jugando"
+    },
+    {
+      "topicId": "ef3_habilidades_motrices",
+      "prerequisiteId": "ef2_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_juegos_estrategia",
+      "prerequisiteId": "ef2_juegos_estrategia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_juegos_deportes",
+      "prerequisiteId": "ef2_juegos_deportes",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_entornos",
+      "prerequisiteId": "ef2_entornos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_expresion_danza",
+      "prerequisiteId": "ef2_expresion_danza",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_condicion_fisica",
+      "prerequisiteId": "ef2_condicion_fisica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_vida_activa",
+      "prerequisiteId": "ef2_vida_activa",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_respuestas_corporales",
+      "prerequisiteId": "ef2_respuestas_corporales",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_habitos_saludables",
+      "prerequisiteId": "ef2_habitos_saludables",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_juego_limpio",
+      "prerequisiteId": "ef2_juego_limpio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef3_seguridad",
+      "prerequisiteId": "ef2_seguridad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_juegos_deportes",
+      "prerequisiteId": "ef4_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Los juegos y deportes aplican las habilidades motrices"
+    },
+    {
+      "topicId": "ef4_condicion_fisica",
+      "prerequisiteId": "ef4_habilidades_motrices",
+      "strength": "soft",
+      "reason": "La condición física se trabaja con habilidades conocidas"
+    },
+    {
+      "topicId": "ef4_respuestas_corporales",
+      "prerequisiteId": "ef4_condicion_fisica",
+      "strength": "soft",
+      "reason": "Las respuestas del cuerpo se notan al ejercitarse"
+    },
+    {
+      "topicId": "ef4_vida_activa",
+      "prerequisiteId": "ef4_condicion_fisica",
+      "strength": "soft",
+      "reason": "La vida activa lleva la actividad a la rutina"
+    },
+    {
+      "topicId": "ef4_juego_limpio",
+      "prerequisiteId": "ef4_juegos_deportes",
+      "strength": "soft",
+      "reason": "El juego limpio se practica jugando"
+    },
+    {
+      "topicId": "ef4_habilidades_motrices",
+      "prerequisiteId": "ef3_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_juegos_estrategia",
+      "prerequisiteId": "ef3_juegos_estrategia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_juegos_deportes",
+      "prerequisiteId": "ef3_juegos_deportes",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_entornos",
+      "prerequisiteId": "ef3_entornos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_expresion_danza",
+      "prerequisiteId": "ef3_expresion_danza",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_condicion_fisica",
+      "prerequisiteId": "ef3_condicion_fisica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_vida_activa",
+      "prerequisiteId": "ef3_vida_activa",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_respuestas_corporales",
+      "prerequisiteId": "ef3_respuestas_corporales",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_habitos_saludables",
+      "prerequisiteId": "ef3_habitos_saludables",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_juego_limpio",
+      "prerequisiteId": "ef3_juego_limpio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_seguridad",
+      "prerequisiteId": "ef3_seguridad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef4_respuestas_corporales",
+      "prerequisiteId": "cn4_movimiento_cuerpo",
+      "strength": "soft",
+      "reason": "Músculos y articulaciones se estudian en Ciencias"
+    },
+    {
+      "topicId": "ef5_juegos_deportes",
+      "prerequisiteId": "ef5_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Los juegos y deportes aplican las habilidades motrices"
+    },
+    {
+      "topicId": "ef5_condicion_fisica",
+      "prerequisiteId": "ef5_habilidades_motrices",
+      "strength": "soft",
+      "reason": "La condición física se trabaja con habilidades conocidas"
+    },
+    {
+      "topicId": "ef5_respuestas_corporales",
+      "prerequisiteId": "ef5_condicion_fisica",
+      "strength": "soft",
+      "reason": "Las respuestas del cuerpo se notan al ejercitarse"
+    },
+    {
+      "topicId": "ef5_vida_activa",
+      "prerequisiteId": "ef5_condicion_fisica",
+      "strength": "soft",
+      "reason": "La vida activa lleva la actividad a la rutina"
+    },
+    {
+      "topicId": "ef5_juego_limpio",
+      "prerequisiteId": "ef5_juegos_deportes",
+      "strength": "soft",
+      "reason": "El juego limpio se practica jugando"
+    },
+    {
+      "topicId": "ef5_habilidades_motrices",
+      "prerequisiteId": "ef4_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_juegos_estrategia",
+      "prerequisiteId": "ef4_juegos_estrategia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_juegos_deportes",
+      "prerequisiteId": "ef4_juegos_deportes",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_entornos",
+      "prerequisiteId": "ef4_entornos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_expresion_danza",
+      "prerequisiteId": "ef4_expresion_danza",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_condicion_fisica",
+      "prerequisiteId": "ef4_condicion_fisica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_vida_activa",
+      "prerequisiteId": "ef4_vida_activa",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_respuestas_corporales",
+      "prerequisiteId": "ef4_respuestas_corporales",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_habitos_saludables",
+      "prerequisiteId": "ef4_habitos_saludables",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_juego_limpio",
+      "prerequisiteId": "ef4_juego_limpio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_seguridad",
+      "prerequisiteId": "ef4_seguridad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef5_respuestas_corporales",
+      "prerequisiteId": "cn5_circulatorio",
+      "strength": "soft",
+      "reason": "El pulso refleja el trabajo del sistema circulatorio"
+    },
+    {
+      "topicId": "ef6_juegos_deportes",
+      "prerequisiteId": "ef6_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Los juegos y deportes aplican las habilidades motrices"
+    },
+    {
+      "topicId": "ef6_condicion_fisica",
+      "prerequisiteId": "ef6_habilidades_motrices",
+      "strength": "soft",
+      "reason": "La condición física se trabaja con habilidades conocidas"
+    },
+    {
+      "topicId": "ef6_respuestas_corporales",
+      "prerequisiteId": "ef6_condicion_fisica",
+      "strength": "soft",
+      "reason": "Las respuestas del cuerpo se notan al ejercitarse"
+    },
+    {
+      "topicId": "ef6_vida_activa",
+      "prerequisiteId": "ef6_condicion_fisica",
+      "strength": "soft",
+      "reason": "La vida activa lleva la actividad a la rutina"
+    },
+    {
+      "topicId": "ef6_juego_limpio",
+      "prerequisiteId": "ef6_juegos_deportes",
+      "strength": "soft",
+      "reason": "El juego limpio se practica jugando"
+    },
+    {
+      "topicId": "ef6_habilidades_motrices",
+      "prerequisiteId": "ef5_habilidades_motrices",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_juegos_estrategia",
+      "prerequisiteId": "ef5_juegos_estrategia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_juegos_deportes",
+      "prerequisiteId": "ef5_juegos_deportes",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_entornos",
+      "prerequisiteId": "ef5_entornos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_expresion_danza",
+      "prerequisiteId": "ef5_expresion_danza",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_condicion_fisica",
+      "prerequisiteId": "ef5_condicion_fisica",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_vida_activa",
+      "prerequisiteId": "ef5_vida_activa",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_respuestas_corporales",
+      "prerequisiteId": "ef5_respuestas_corporales",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_habitos_saludables",
+      "prerequisiteId": "ef5_habitos_saludables",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_juego_limpio",
+      "prerequisiteId": "ef5_juego_limpio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_seguridad",
+      "prerequisiteId": "ef5_seguridad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con mayor control y autonomía"
+    },
+    {
+      "topicId": "ef6_habitos_saludables",
+      "prerequisiteId": "cn6_cuidado_pubertad",
+      "strength": "soft",
+      "reason": "La higiene en la pubertad se estudia en Ciencias"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "pilot-v0.1",
-  "topicCount": 538,
+  "topicCount": 710,
   "topics": [
     {
       "id": "ma1_conteo_1en1_20",
@@ -10248,6 +10248,3276 @@
       "assessmentPrompt": "¿Compara {{name}} lo que dicen distintos medios sobre una noticia?",
       "standards": [
         "cl-bases-2012:HI06.OA.26"
+      ]
+    },
+    {
+      "id": "in5_escuchar_explicito",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión auditiva",
+      "name": "Escuchar y comprender información explícita",
+      "description": "Escuchar textos simples en inglés, literarios y no literarios, con repetición y apoyo visual, y comprender su información explícita",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Responde preguntas simples sobre lo escuchado",
+        "Sigue una canción o cuento breve",
+        "Identifica personajes o lugares"
+      ],
+      "assessmentPrompt": "Después de escuchar juntos una canción en inglés, ¿puede {{name}} decir de qué se trataba?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.01"
+      ]
+    },
+    {
+      "id": "in5_identificar_escuchado",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión auditiva",
+      "name": "Tema, datos y sonidos al escuchar",
+      "description": "Identificar en lo escuchado el tema, información sobre personas, lugares y tiempo, vocabulario temático y sonidos del inglés",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Dice el tema de un audio",
+        "Reconoce palabras clave",
+        "Distingue sonidos del inglés"
+      ],
+      "assessmentPrompt": "¿Reconoce {{name}} palabras conocidas cuando escucha inglés en una canción o video?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.02"
+      ]
+    },
+    {
+      "id": "in5_estrategias_escucha",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Comprensión auditiva",
+      "name": "Estrategias para escuchar",
+      "description": "Usar estrategias para comprender audios y videos: predecir con conocimientos previos, usar claves del contexto y visualizar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Predice el tema por las imágenes",
+        "Usa claves como lugar y hablantes",
+        "Escucha más de una vez con propósito"
+      ],
+      "assessmentPrompt": "Antes de ver un video en inglés, ¿puede {{name}} adivinar de qué tratará mirando las imágenes?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.03"
+      ]
+    },
+    {
+      "id": "in5_reaccionar_textos",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Comprensión auditiva",
+      "name": "Reaccionar a lo escuchado y leído",
+      "description": "Reaccionar a textos en inglés escuchados o leídos expresando preferencias o conectándolos con su experiencia, de forma oral, escrita o con dibujos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Dice si le gustó y por qué",
+        "Conecta con su experiencia",
+        "Responde con un dibujo o frase"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en inglés si le gustó una canción, por ejemplo “I like it”?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.04",
+        "cl-bases-2012:IN05.OA.08"
+      ]
+    },
+    {
+      "id": "in5_leer_no_literario",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión de lectura",
+      "name": "Leer textos informativos simples",
+      "description": "Leer y comprender textos no literarios simples con palabras frecuentes, repeticiones y mucho apoyo visual",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Lee un texto breve con imágenes",
+        "Encuentra información",
+        "Reconoce palabras frecuentes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer un cartel o aviso simple en inglés y decir qué dice?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.05"
+      ]
+    },
+    {
+      "id": "in5_leer_funcionales",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión de lectura",
+      "name": "Leer notas, invitaciones, menús y recetas",
+      "description": "Leer textos como notas, postales, invitaciones, menús, recetas e instrucciones, identificando su propósito e información",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Identifica el propósito",
+        "Extrae información específica",
+        "Reconoce expresiones comunes"
+      ],
+      "assessmentPrompt": "Con un menú en inglés, ¿puede {{name}} encontrar qué comida hay?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.06"
+      ]
+    },
+    {
+      "id": "in5_leer_literario",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión de lectura",
+      "name": "Leer rimas, canciones y cuentos",
+      "description": "Leer textos literarios simples en inglés como rimas, canciones y cuentos, identificando tema, personajes y lugares",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Identifica personajes",
+        "Dice el tema",
+        "Lee con apoyo visual"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer un cuento corto en inglés con dibujos y contarte de qué trata?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.07"
+      ]
+    },
+    {
+      "id": "in5_estrategias_lectura",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Comprensión de lectura",
+      "name": "Estrategias de lectura en inglés",
+      "description": "Usar estrategias antes, durante y después de leer: predecir, usar títulos e ilustraciones, releer y recontar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Predice con títulos e imágenes",
+        "Usa organizadores del texto",
+        "Reconta con sus palabras"
+      ],
+      "assessmentPrompt": "Antes de leer algo en inglés, ¿mira {{name}} el título y las imágenes para adivinar de qué trata?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.09"
+      ]
+    },
+    {
+      "id": "in5_sonidos_ingles",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión oral",
+      "name": "Reproducir sonidos del inglés",
+      "description": "Reproducir y producir monólogos, canciones, rimas y diálogos para familiarizarse con los sonidos del inglés",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Canta una canción en inglés",
+        "Repite rimas",
+        "Imita la pronunciación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} cantarte una canción en inglés que aprendió en el colegio?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.10"
+      ]
+    },
+    {
+      "id": "in5_expresion_oral",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión oral",
+      "name": "Expresarse oralmente sobre temas del año",
+      "description": "Expresarse oralmente en diálogos, presentaciones o actividades grupales, con apoyo visual, sobre los temas del año",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Presenta un tema breve",
+        "Participa en actividades grupales",
+        "Usa apoyo visual"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} presentarse en inglés diciendo su nombre, edad y lo que le gusta?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.11"
+      ]
+    },
+    {
+      "id": "in5_dialogos_funciones",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión oral",
+      "name": "Diálogos: saludar, pedir y agradecer",
+      "description": "Participar en diálogos para saludar y despedirse, dar instrucciones, agradecer, disculparse, pedir permiso y otras funciones del nivel",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Saluda y se despide en inglés",
+        "Pide permiso",
+        "Da y sigue instrucciones simples"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en inglés “gracias”, “perdón” y “¿puedo ir al baño?”?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.12"
+      ]
+    },
+    {
+      "id": "in5_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión oral",
+      "name": "Vocabulario del nivel",
+      "description": "Demostrar conocimiento y uso del vocabulario temático, palabras frecuentes y expresiones comunes del nivel",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Nombra objetos de temas del año",
+        "Usa expresiones como “Excuse me”",
+        "Pregunta “How old are you?”"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar en inglés diez objetos de la casa?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.13"
+      ]
+    },
+    {
+      "id": "in5_escribir_modelo",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión escrita",
+      "name": "Escribir con un modelo",
+      "description": "Completar y escribir, siguiendo un modelo y con apoyo visual, textos como postales, mini libros, listas de compras, rimas y tiras cómicas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Escribe una postal breve",
+        "Completa una tira cómica",
+        "Hace una lista de compras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir una lista de compras en inglés?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.14"
+      ]
+    },
+    {
+      "id": "in5_escribir_funciones",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión escrita",
+      "name": "Escribir para describir y expresar gustos",
+      "description": "Escribir para describir acciones cotidianas, expresar gustos, indicar cantidades y otras funciones del nivel",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Escribe “I like / I don’t like”",
+        "Describe su rutina",
+        "Indica cantidades con “there is / there are”"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir en inglés dos cosas que le gustan y una que no?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.15"
+      ]
+    },
+    {
+      "id": "in5_proceso_escritura",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión escrita",
+      "name": "Proceso de escritura en inglés",
+      "description": "Usar los pasos de organizar, escribir, corregir y publicar, con diccionario en línea y procesador de texto, para escribir oraciones y párrafos breves",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Organiza ideas",
+        "Corrige con diccionario en línea",
+        "Publica su texto"
+      ],
+      "assessmentPrompt": "¿Usa {{name}} un diccionario en línea para revisar palabras en inglés?",
+      "standards": [
+        "cl-bases-2012:IN05.OA.16"
+      ]
+    },
+    {
+      "id": "in6_escuchar_explicito",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión auditiva",
+      "name": "Comprender información explícita al escuchar",
+      "description": "Escuchar y comprender información explícita en textos simples en inglés, literarios y no literarios, sobre los temas del año",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Responde preguntas sobre un audio",
+        "Sigue relatos breves",
+        "Identifica información clave"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} entender lo principal de un video corto en inglés?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.01"
+      ]
+    },
+    {
+      "id": "in6_identificar_escuchado",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión auditiva",
+      "name": "Personas, lugares, tiempo y acciones",
+      "description": "Identificar en lo escuchado tema, ideas generales, información sobre personas, lugares, tiempo y acciones, y sonidos del inglés",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Identifica acciones en un audio",
+        "Reconoce vocabulario temático",
+        "Distingue sonidos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué estaban haciendo las personas en un audio en inglés?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.02"
+      ]
+    },
+    {
+      "id": "in6_estrategias_escucha",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Comprensión auditiva",
+      "name": "Estrategias de escucha",
+      "description": "Usar estrategias para comprender audios y videos: predecir, usar claves contextuales y visualizar",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Predice",
+        "Usa claves",
+        "Visualiza"
+      ],
+      "assessmentPrompt": "¿Usa {{name}} las imágenes y el contexto para entender videos en inglés?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.03"
+      ]
+    },
+    {
+      "id": "in6_reaccionar_textos",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Comprensión auditiva",
+      "name": "Opinar sobre lo escuchado y leído",
+      "description": "Reaccionar a textos escuchados o leídos expresando opiniones y sentimientos o conectándolos con su experiencia, de forma oral o escrita",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Expresa opiniones",
+        "Expresa sentimientos",
+        "Conecta con su experiencia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en inglés qué sintió con una historia, por ejemplo “It was funny”?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.04",
+        "cl-bases-2012:IN06.OA.08"
+      ]
+    },
+    {
+      "id": "in6_leer_no_literario",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión de lectura",
+      "name": "Leer textos informativos",
+      "description": "Leer y comprender textos no literarios simples con palabras frecuentes y apoyo visual",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Lee textos informativos breves",
+        "Encuentra información",
+        "Usa el apoyo visual"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer un afiche en inglés y explicarte la información?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.05"
+      ]
+    },
+    {
+      "id": "in6_leer_funcionales",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión de lectura",
+      "name": "Leer avisos, emails y diálogos",
+      "description": "Leer textos como notas, invitaciones, recetas, instrucciones, avisos publicitarios, emails y diálogos, identificando propósito e información",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Identifica el propósito",
+        "Extrae información",
+        "Reconoce expresiones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer una invitación en inglés y decir cuándo y dónde es?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.06"
+      ]
+    },
+    {
+      "id": "in6_leer_literario",
+      "type": "CONCEPTUAL",
+      "subject": "Inglés",
+      "domain": "Comprensión de lectura",
+      "name": "Leer poemas, tiras cómicas y cuentos",
+      "description": "Leer textos literarios simples como rimas, poemas, tiras cómicas y cuentos, identificando tema, personajes y secuencia",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Identifica personajes",
+        "Ordena la secuencia",
+        "Dice el tema"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer una tira cómica en inglés y explicar el chiste?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.07"
+      ]
+    },
+    {
+      "id": "in6_estrategias_lectura",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Comprensión de lectura",
+      "name": "Estrategias de lectura",
+      "description": "Usar estrategias antes, durante y después de leer en formato digital o impreso",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Predice",
+        "Usa organizadores",
+        "Reconta"
+      ],
+      "assessmentPrompt": "¿Relee {{name}} cuando no entiende algo en inglés?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.09"
+      ]
+    },
+    {
+      "id": "in6_sonidos_ingles",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión oral",
+      "name": "Sonidos del inglés",
+      "description": "Reproducir y producir monólogos, canciones, poemas, adivinanzas y diálogos para familiarizarse con sonidos como ch/sh",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Distingue ch y sh",
+        "Recita un poema en inglés",
+        "Dice adivinanzas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en inglés “chair” y “share” y notar la diferencia?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.10"
+      ]
+    },
+    {
+      "id": "in6_expresion_oral",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión oral",
+      "name": "Expresión oral",
+      "description": "Expresarse oralmente en diálogos, presentaciones o actividades grupales con apoyo visual o digital",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Presenta un tema",
+        "Dialoga",
+        "Usa apoyo digital"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} describir su colegio en inglés en unas frases?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.11"
+      ]
+    },
+    {
+      "id": "in6_dialogos_funciones",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión oral",
+      "name": "Diálogos: habilidad, posición e indicaciones",
+      "description": "Participar en diálogos para expresar habilidad (I can / can’t), describir posición, dar indicaciones y otras funciones del nivel",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Dice qué puede y no puede hacer",
+        "Da indicaciones",
+        "Describe ubicación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en inglés dos cosas que sabe hacer y una que no?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.12"
+      ]
+    },
+    {
+      "id": "in6_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión oral",
+      "name": "Vocabulario del nivel",
+      "description": "Demostrar conocimiento y uso del vocabulario temático, palabras frecuentes y expresiones del nivel",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Usa vocabulario temático",
+        "Usa expresiones comunes",
+        "Amplía su vocabulario"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar en inglés diez animales o comidas?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.13"
+      ]
+    },
+    {
+      "id": "in6_escribir_modelo",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión escrita",
+      "name": "Escribir emails, postales e invitaciones",
+      "description": "Escribir con un modelo y apoyo visual textos como email, postal, agenda, invitación, cuentos, rimas y tiras cómicas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Escribe un email breve",
+        "Escribe una invitación",
+        "Crea una tira cómica"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un email corto en inglés a un amigo?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.14"
+      ]
+    },
+    {
+      "id": "in6_escribir_funciones",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión escrita",
+      "name": "Escribir para indicar posición y describir personas",
+      "description": "Escribir para indicar posición, describir personas por su personalidad o estado y otras funciones del nivel",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe a una persona",
+        "Indica posición",
+        "Usa las estructuras del nivel"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir en inglés cómo es su mejor amigo?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.15"
+      ]
+    },
+    {
+      "id": "in6_proceso_escritura",
+      "type": "PROCEDURAL",
+      "subject": "Inglés",
+      "domain": "Expresión escrita",
+      "name": "Proceso de escritura",
+      "description": "Usar el proceso de escritura con diccionario en línea y procesador de texto para escribir oraciones y párrafos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Planifica",
+        "Corrige",
+        "Publica"
+      ],
+      "assessmentPrompt": "¿Revisa {{name}} lo que escribe en inglés antes de entregarlo?",
+      "standards": [
+        "cl-bases-2012:IN06.OA.16"
+      ]
+    },
+    {
+      "id": "ar1_crear_entorno",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Crear a partir del entorno",
+      "description": "Crear trabajos de arte a partir de la observación de paisaje, animales, plantas, vida cotidiana y familiar, y obras de arte de Chile y el mundo",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Crea un trabajo inspirado en lo que observó",
+        "Explica qué observó para crearlo",
+        "Expresa una idea o emoción propia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrarte un dibujo o trabajo de arte y contarte qué lo inspiró?",
+      "standards": [
+        "cl-bases-2012:AR01.OA.01"
+      ]
+    },
+    {
+      "id": "ar1_lenguaje_visual",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Lenguaje visual",
+      "description": "Experimentar y aplicar elementos del lenguaje visual: línea (gruesa, delgada, recta, ondulada, irregular), color (puro, mezclado, fríos y cálidos) y textura (visual y táctil)",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra los elementos que usó",
+        "Los aplica con intención",
+        "Reconoce estos elementos en obras"
+      ],
+      "assessmentPrompt": "Mirando un cuadro o una ilustración, ¿puede {{name}} señalar qué colores, líneas o formas usó el artista?",
+      "standards": [
+        "cl-bases-2012:AR01.OA.02"
+      ]
+    },
+    {
+      "id": "ar1_materiales_tecnicas",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Materiales, herramientas y técnicas",
+      "description": "Expresar ideas y emociones experimentando con materiales, herramientas y procedimientos como dibujo, pintura, collage, escultura y dibujo digital",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Elige materiales para su idea",
+        "Usa herramientas con cuidado",
+        "Prueba distintas técnicas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué materiales y técnica usó en su último trabajo de arte?",
+      "standards": [
+        "cl-bases-2012:AR01.OA.03"
+      ]
+    },
+    {
+      "id": "ar1_apreciar_obras",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Apreciar obras de arte",
+      "description": "Observar obras de arte y comunicar oralmente sus primeras impresiones",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Comenta una obra con vocabulario visual",
+        "Dice qué siente frente a ella",
+        "Observa obras chilenas y del mundo"
+      ],
+      "assessmentPrompt": "Frente a una obra de arte (en un museo, libro o internet), ¿puede {{name}} decir qué le hace sentir y por qué?",
+      "standards": [
+        "cl-bases-2012:AR01.OA.04"
+      ]
+    },
+    {
+      "id": "ar1_evaluar_trabajos",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Comentar trabajos propios y de pares",
+      "description": "Explicar sus preferencias frente a su trabajo y el de sus pares usando el lenguaje visual",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Comenta trabajos con respeto",
+        "Usa el lenguaje visual",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le gusta de un trabajo suyo y qué mejoraría?",
+      "standards": [
+        "cl-bases-2012:AR01.OA.05"
+      ]
+    },
+    {
+      "id": "ar2_crear_entorno",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Crear a partir del entorno",
+      "description": "Crear trabajos de arte a partir de la observación de la figura humana, paisajes chilenos, personas y patrimonio cultural de Chile, y obras de arte de Chile y el mundo",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Crea un trabajo inspirado en lo que observó",
+        "Explica qué observó para crearlo",
+        "Expresa una idea o emoción propia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrarte un dibujo o trabajo de arte y contarte qué lo inspiró?",
+      "standards": [
+        "cl-bases-2012:AR02.OA.01"
+      ]
+    },
+    {
+      "id": "ar2_lenguaje_visual",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Lenguaje visual",
+      "description": "Experimentar y aplicar elementos del lenguaje visual: línea (vertical, horizontal, diagonal, espiral, quebrada), colores primarios y secundarios y formas geométricas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra los elementos que usó",
+        "Los aplica con intención",
+        "Reconoce estos elementos en obras"
+      ],
+      "assessmentPrompt": "Mirando un cuadro o una ilustración, ¿puede {{name}} señalar qué colores, líneas o formas usó el artista?",
+      "standards": [
+        "cl-bases-2012:AR02.OA.02"
+      ]
+    },
+    {
+      "id": "ar2_materiales_tecnicas",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Materiales, herramientas y técnicas",
+      "description": "Expresar ideas y emociones experimentando con materiales, herramientas y procedimientos como dibujo, pintura, collage, escultura y dibujo digital",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Elige materiales para su idea",
+        "Usa herramientas con cuidado",
+        "Prueba distintas técnicas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué materiales y técnica usó en su último trabajo de arte?",
+      "standards": [
+        "cl-bases-2012:AR02.OA.03"
+      ]
+    },
+    {
+      "id": "ar2_apreciar_obras",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Apreciar obras de arte",
+      "description": "Comunicar y explicar lo que sienten y piensan frente a obras de arte",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Comenta una obra con vocabulario visual",
+        "Dice qué siente frente a ella",
+        "Observa obras chilenas y del mundo"
+      ],
+      "assessmentPrompt": "Frente a una obra de arte (en un museo, libro o internet), ¿puede {{name}} decir qué le hace sentir y por qué?",
+      "standards": [
+        "cl-bases-2012:AR02.OA.04"
+      ]
+    },
+    {
+      "id": "ar2_evaluar_trabajos",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Comentar trabajos propios y de pares",
+      "description": "Explicar sus preferencias frente a su trabajo y el de sus pares usando el lenguaje visual",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Comenta trabajos con respeto",
+        "Usa el lenguaje visual",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le gusta de un trabajo suyo y qué mejoraría?",
+      "standards": [
+        "cl-bases-2012:AR02.OA.05"
+      ]
+    },
+    {
+      "id": "ar3_crear_entorno",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Crear a partir del entorno",
+      "description": "Crear trabajos de arte a partir de la observación de animales, plantas, fenómenos naturales, creencias de distintas culturas, arte de la Antigüedad, fauvismo, expresionismo y art nouveau",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Crea un trabajo inspirado en lo que observó",
+        "Explica qué observó para crearlo",
+        "Expresa una idea o emoción propia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrarte un dibujo o trabajo de arte y contarte qué lo inspiró?",
+      "standards": [
+        "cl-bases-2012:AR03.OA.01"
+      ]
+    },
+    {
+      "id": "ar3_lenguaje_visual",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Lenguaje visual",
+      "description": "Experimentar y aplicar elementos del lenguaje visual: color (frío, cálido y expresivo), textura (en plano y volumen) y forma (real y recreada)",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Nombra los elementos que usó",
+        "Los aplica con intención",
+        "Reconoce estos elementos en obras"
+      ],
+      "assessmentPrompt": "Mirando un cuadro o una ilustración, ¿puede {{name}} señalar qué colores, líneas o formas usó el artista?",
+      "standards": [
+        "cl-bases-2012:AR03.OA.02"
+      ]
+    },
+    {
+      "id": "ar3_materiales_tecnicas",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Materiales, herramientas y técnicas",
+      "description": "Expresar ideas y emociones experimentando con materiales, herramientas y procedimientos como dibujo, pintura, grabado, escultura, técnicas mixtas, artesanía y fotografía",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Elige materiales para su idea",
+        "Usa herramientas con cuidado",
+        "Prueba distintas técnicas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué materiales y técnica usó en su último trabajo de arte?",
+      "standards": [
+        "cl-bases-2012:AR03.OA.03"
+      ]
+    },
+    {
+      "id": "ar3_apreciar_obras",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Apreciar obras de arte",
+      "description": "Describir obras de arte y objetos usando el lenguaje visual y expresando lo que sienten",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Comenta una obra con vocabulario visual",
+        "Dice qué siente frente a ella",
+        "Observa obras chilenas y del mundo"
+      ],
+      "assessmentPrompt": "Frente a una obra de arte (en un museo, libro o internet), ¿puede {{name}} decir qué le hace sentir y por qué?",
+      "standards": [
+        "cl-bases-2012:AR03.OA.04"
+      ]
+    },
+    {
+      "id": "ar3_evaluar_trabajos",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Comentar trabajos propios y de pares",
+      "description": "Describir fortalezas y aspectos a mejorar en su trabajo y el de sus pares",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Comenta trabajos con respeto",
+        "Usa el lenguaje visual",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le gusta de un trabajo suyo y qué mejoraría?",
+      "standards": [
+        "cl-bases-2012:AR03.OA.05"
+      ]
+    },
+    {
+      "id": "ar4_crear_entorno",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Crear a partir del entorno",
+      "description": "Crear trabajos de arte a partir de la observación de la naturaleza y el paisaje americano, tradiciones y artesanía americana, arte precolombino, muralismo mexicano, naif y surrealismo",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Crea un trabajo inspirado en lo que observó",
+        "Explica qué observó para crearlo",
+        "Expresa una idea o emoción propia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrarte un dibujo o trabajo de arte y contarte qué lo inspiró?",
+      "standards": [
+        "cl-bases-2012:AR04.OA.01"
+      ]
+    },
+    {
+      "id": "ar4_lenguaje_visual",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Lenguaje visual",
+      "description": "Experimentar y aplicar elementos del lenguaje visual: líneas de contorno, color (tono y matiz) y forma (figurativa y no figurativa)",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Nombra los elementos que usó",
+        "Los aplica con intención",
+        "Reconoce estos elementos en obras"
+      ],
+      "assessmentPrompt": "Mirando un cuadro o una ilustración, ¿puede {{name}} señalar qué colores, líneas o formas usó el artista?",
+      "standards": [
+        "cl-bases-2012:AR04.OA.02"
+      ]
+    },
+    {
+      "id": "ar4_materiales_tecnicas",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Materiales, herramientas y técnicas",
+      "description": "Expresar ideas y emociones experimentando con materiales, herramientas y procedimientos como dibujo, pintura, grabado, escultura, técnicas mixtas, artesanía y fotografía",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Elige materiales para su idea",
+        "Usa herramientas con cuidado",
+        "Prueba distintas técnicas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué materiales y técnica usó en su último trabajo de arte?",
+      "standards": [
+        "cl-bases-2012:AR04.OA.03"
+      ]
+    },
+    {
+      "id": "ar4_apreciar_obras",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Apreciar obras de arte",
+      "description": "Describir obras de arte y objetos usando el lenguaje visual y expresando lo que sienten",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Comenta una obra con vocabulario visual",
+        "Dice qué siente frente a ella",
+        "Observa obras chilenas y del mundo"
+      ],
+      "assessmentPrompt": "Frente a una obra de arte (en un museo, libro o internet), ¿puede {{name}} decir qué le hace sentir y por qué?",
+      "standards": [
+        "cl-bases-2012:AR04.OA.04"
+      ]
+    },
+    {
+      "id": "ar4_evaluar_trabajos",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Comentar trabajos propios y de pares",
+      "description": "Describir fortalezas y aspectos a mejorar aplicando criterios de materiales y procedimientos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Comenta trabajos con respeto",
+        "Usa el lenguaje visual",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le gusta de un trabajo suyo y qué mejoraría?",
+      "standards": [
+        "cl-bases-2012:AR04.OA.05"
+      ]
+    },
+    {
+      "id": "ar5_crear_entorno",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Crear a partir del entorno",
+      "description": "Crear trabajos de arte a partir de la observación de Chile, su paisaje y costumbres en el pasado y el presente, impresionismo, postimpresionismo y diseño",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Crea un trabajo inspirado en lo que observó",
+        "Explica qué observó para crearlo",
+        "Expresa una idea o emoción propia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrarte un dibujo o trabajo de arte y contarte qué lo inspiró?",
+      "standards": [
+        "cl-bases-2012:AR05.OA.01"
+      ]
+    },
+    {
+      "id": "ar5_lenguaje_visual",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Lenguaje visual",
+      "description": "Experimentar y aplicar elementos del lenguaje visual: color complementario, formas abiertas y cerradas, y luz y sombra",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Nombra los elementos que usó",
+        "Los aplica con intención",
+        "Reconoce estos elementos en obras"
+      ],
+      "assessmentPrompt": "Mirando un cuadro o una ilustración, ¿puede {{name}} señalar qué colores, líneas o formas usó el artista?",
+      "standards": [
+        "cl-bases-2012:AR05.OA.02"
+      ]
+    },
+    {
+      "id": "ar5_materiales_tecnicas",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Materiales, herramientas y técnicas",
+      "description": "Expresar ideas y emociones experimentando con materiales, herramientas y procedimientos como pintura, escultura, construcción, fotografía, video y diseño",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Elige materiales para su idea",
+        "Usa herramientas con cuidado",
+        "Prueba distintas técnicas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué materiales y técnica usó en su último trabajo de arte?",
+      "standards": [
+        "cl-bases-2012:AR05.OA.03"
+      ]
+    },
+    {
+      "id": "ar5_apreciar_obras",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Apreciar obras de arte",
+      "description": "Analizar e interpretar obras de arte y diseño según lenguaje visual, contexto, materiales y estilo",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Comenta una obra con vocabulario visual",
+        "Dice qué siente frente a ella",
+        "Observa obras chilenas y del mundo"
+      ],
+      "assessmentPrompt": "Frente a una obra de arte (en un museo, libro o internet), ¿puede {{name}} decir qué le hace sentir y por qué?",
+      "standards": [
+        "cl-bases-2012:AR05.OA.04"
+      ]
+    },
+    {
+      "id": "ar5_evaluar_trabajos",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Comentar trabajos propios y de pares",
+      "description": "Describir y comparar trabajos propios y de pares: fortalezas, materiales y procedimientos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Comenta trabajos con respeto",
+        "Usa el lenguaje visual",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le gusta de un trabajo suyo y qué mejoraría?",
+      "standards": [
+        "cl-bases-2012:AR05.OA.05"
+      ]
+    },
+    {
+      "id": "ar6_crear_entorno",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Crear a partir del entorno",
+      "description": "Crear trabajos de arte a partir de la observación de el ser humano contemporáneo y la ciudad, el arte contemporáneo y el arte en el espacio público (murales y esculturas)",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Crea un trabajo inspirado en lo que observó",
+        "Explica qué observó para crearlo",
+        "Expresa una idea o emoción propia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrarte un dibujo o trabajo de arte y contarte qué lo inspiró?",
+      "standards": [
+        "cl-bases-2012:AR06.OA.01"
+      ]
+    },
+    {
+      "id": "ar6_lenguaje_visual",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Lenguaje visual",
+      "description": "Experimentar y aplicar elementos del lenguaje visual: color (gamas y contrastes) y volumen (lleno y vacío)",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Nombra los elementos que usó",
+        "Los aplica con intención",
+        "Reconoce estos elementos en obras"
+      ],
+      "assessmentPrompt": "Mirando un cuadro o una ilustración, ¿puede {{name}} señalar qué colores, líneas o formas usó el artista?",
+      "standards": [
+        "cl-bases-2012:AR06.OA.02"
+      ]
+    },
+    {
+      "id": "ar6_materiales_tecnicas",
+      "type": "PROCEDURAL",
+      "subject": "Artes Visuales",
+      "domain": "Expresar y crear visualmente",
+      "name": "Materiales, herramientas y técnicas",
+      "description": "Expresar ideas y emociones experimentando con materiales, herramientas y procedimientos como pintura, grabado, escultura, instalación y técnicas mixtas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Elige materiales para su idea",
+        "Usa herramientas con cuidado",
+        "Prueba distintas técnicas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué materiales y técnica usó en su último trabajo de arte?",
+      "standards": [
+        "cl-bases-2012:AR06.OA.03"
+      ]
+    },
+    {
+      "id": "ar6_apreciar_obras",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Apreciar obras de arte",
+      "description": "Analizar e interpretar obras de arte y objetos según lenguaje visual, contexto, materiales y estilo",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Comenta una obra con vocabulario visual",
+        "Dice qué siente frente a ella",
+        "Observa obras chilenas y del mundo"
+      ],
+      "assessmentPrompt": "Frente a una obra de arte (en un museo, libro o internet), ¿puede {{name}} decir qué le hace sentir y por qué?",
+      "standards": [
+        "cl-bases-2012:AR06.OA.04"
+      ]
+    },
+    {
+      "id": "ar6_evaluar_trabajos",
+      "type": "CONCEPTUAL",
+      "subject": "Artes Visuales",
+      "domain": "Apreciar y responder frente al arte",
+      "name": "Comentar trabajos propios y de pares",
+      "description": "Evaluar críticamente trabajos propios y de pares, considerando la expresión de emociones y problemáticas sociales",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Comenta trabajos con respeto",
+        "Usa el lenguaje visual",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le gusta de un trabajo suyo y qué mejoraría?",
+      "standards": [
+        "cl-bases-2012:AR06.OA.05"
+      ]
+    },
+    {
+      "id": "mu1_escuchar_elementos",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Cualidades del sonido y lenguaje musical",
+      "description": "Escuchar cualidades del sonido (altura, timbre, intensidad, duración) y elementos del lenguaje musical (pulsos, acentos, patrones, secciones) y representarlos de distintas formas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Distingue sonidos agudos y graves, fuertes y suaves",
+        "Sigue el pulso con el cuerpo",
+        "Reconoce partes que se repiten en una canción"
+      ],
+      "assessmentPrompt": "Al escuchar una canción, ¿puede {{name}} marcar el pulso con las palmas y decir cuándo suena más fuerte?",
+      "standards": [
+        "cl-bases-2012:MU01.OA.01"
+      ]
+    },
+    {
+      "id": "mu1_expresar_musica",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Expresar lo que sugiere la música",
+      "description": "Expresar sensaciones, emociones e ideas que le sugiere la música, usando medios verbales, corporales, musicales y visuales",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe lo que siente con una música",
+        "Se mueve o dibuja según la música",
+        "Relaciona música y emociones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le hace sentir una canción y dibujar o moverse según ella?",
+      "standards": [
+        "cl-bases-2012:MU01.OA.02"
+      ]
+    },
+    {
+      "id": "mu1_escuchar_diversidad",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Escuchar música de diversos contextos",
+      "description": "Escuchar abundante música de diversos contextos y culturas: tradición escrita (docta), tradición oral (folclor y pueblos originarios) y música popular",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Reconoce música folclórica chilena",
+        "Escucha obras doctas breves",
+        "Compara músicas de distintos lugares"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} reconocer una cueca o una canción folclórica y decir de dónde es?",
+      "standards": [
+        "cl-bases-2012:MU01.OA.03"
+      ]
+    },
+    {
+      "id": "mu1_cantar_tocar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Cantar y tocar instrumentos",
+      "description": "Cantar al unísono y tocar instrumentos de percusión convencionales y no convencionales",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Canta afinado con el grupo",
+        "Mantiene el pulso al tocar",
+        "Toca una melodía simple"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} cantarte una canción o tocar algo en un instrumento que esté aprendiendo?",
+      "standards": [
+        "cl-bases-2012:MU01.OA.04"
+      ]
+    },
+    {
+      "id": "mu1_improvisar_crear",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Improvisar y crear",
+      "description": "Explorar e improvisar ideas musicales con la voz e instrumentos, usando las cualidades del sonido y el lenguaje musical",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Inventa un ritmo",
+        "Crea una melodía corta",
+        "Usa la voz o instrumentos para crear"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} inventar un ritmo con objetos de la casa?",
+      "standards": [
+        "cl-bases-2012:MU01.OA.05"
+      ]
+    },
+    {
+      "id": "mu1_presentar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Presentar su trabajo musical",
+      "description": "Presentar su trabajo musical en forma individual y grupal al curso y la comunidad",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Participa en una presentación",
+        "Coordina con su grupo",
+        "Muestra su trabajo con confianza"
+      ],
+      "assessmentPrompt": "¿Se anima {{name}} a mostrar a la familia una canción que preparó?",
+      "standards": [
+        "cl-bases-2012:MU01.OA.06"
+      ]
+    },
+    {
+      "id": "mu1_musica_contexto",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "Experiencias musicales en mi vida",
+      "description": "Identificar y describir experiencias musicales y sonoras en su propia vida",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe música de su vida diaria",
+        "Relaciona música y celebraciones",
+        "Explica de dónde viene una música"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar en qué momentos de la vida familiar hay música y qué tipo?",
+      "standards": [
+        "cl-bases-2012:MU01.OA.07"
+      ]
+    },
+    {
+      "id": "mu2_escuchar_elementos",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Cualidades del sonido y lenguaje musical",
+      "description": "Escuchar cualidades del sonido (altura, timbre, intensidad, duración) y elementos del lenguaje musical (pulsos, acentos, patrones, secciones) y representarlos de distintas formas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Distingue sonidos agudos y graves, fuertes y suaves",
+        "Sigue el pulso con el cuerpo",
+        "Reconoce partes que se repiten en una canción"
+      ],
+      "assessmentPrompt": "Al escuchar una canción, ¿puede {{name}} marcar el pulso con las palmas y decir cuándo suena más fuerte?",
+      "standards": [
+        "cl-bases-2012:MU02.OA.01"
+      ]
+    },
+    {
+      "id": "mu2_expresar_musica",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Expresar lo que sugiere la música",
+      "description": "Expresar sensaciones, emociones e ideas que le sugiere la música, usando medios verbales, corporales, musicales y visuales",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Describe lo que siente con una música",
+        "Se mueve o dibuja según la música",
+        "Relaciona música y emociones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le hace sentir una canción y dibujar o moverse según ella?",
+      "standards": [
+        "cl-bases-2012:MU02.OA.02"
+      ]
+    },
+    {
+      "id": "mu2_escuchar_diversidad",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Escuchar música de diversos contextos",
+      "description": "Escuchar abundante música de diversos contextos y culturas: tradición escrita (docta), tradición oral (folclor y pueblos originarios) y música popular",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Reconoce música folclórica chilena",
+        "Escucha obras doctas breves",
+        "Compara músicas de distintos lugares"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} reconocer una cueca o una canción folclórica y decir de dónde es?",
+      "standards": [
+        "cl-bases-2012:MU02.OA.03"
+      ]
+    },
+    {
+      "id": "mu2_cantar_tocar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Cantar y tocar instrumentos",
+      "description": "Cantar al unísono y tocar instrumentos de percusión convencionales y no convencionales",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Canta afinado con el grupo",
+        "Mantiene el pulso al tocar",
+        "Toca una melodía simple"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} cantarte una canción o tocar algo en un instrumento que esté aprendiendo?",
+      "standards": [
+        "cl-bases-2012:MU02.OA.04"
+      ]
+    },
+    {
+      "id": "mu2_improvisar_crear",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Improvisar y crear",
+      "description": "Explorar e improvisar ideas musicales con la voz e instrumentos, usando las cualidades del sonido y el lenguaje musical",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Inventa un ritmo",
+        "Crea una melodía corta",
+        "Usa la voz o instrumentos para crear"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} inventar un ritmo con objetos de la casa?",
+      "standards": [
+        "cl-bases-2012:MU02.OA.05"
+      ]
+    },
+    {
+      "id": "mu2_presentar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Presentar su trabajo musical",
+      "description": "Presentar su trabajo musical en forma individual y grupal al curso y la comunidad",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Participa en una presentación",
+        "Coordina con su grupo",
+        "Muestra su trabajo con confianza"
+      ],
+      "assessmentPrompt": "¿Se anima {{name}} a mostrar a la familia una canción que preparó?",
+      "standards": [
+        "cl-bases-2012:MU02.OA.06"
+      ]
+    },
+    {
+      "id": "mu2_musica_contexto",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "Experiencias musicales en mi vida",
+      "description": "Identificar y describir experiencias musicales y sonoras en su propia vida",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Describe música de su vida diaria",
+        "Relaciona música y celebraciones",
+        "Explica de dónde viene una música"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar en qué momentos de la vida familiar hay música y qué tipo?",
+      "standards": [
+        "cl-bases-2012:MU02.OA.07"
+      ]
+    },
+    {
+      "id": "mu3_escuchar_elementos",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Cualidades del sonido y lenguaje musical",
+      "description": "Escuchar cualidades del sonido y elementos del lenguaje musical como reiteraciones, contrastes, variaciones, dinámica, tempo, preguntas-respuestas y formas A-AB-ABA, y representarlos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Distingue sonidos agudos y graves, fuertes y suaves",
+        "Sigue el pulso con el cuerpo",
+        "Reconoce partes que se repiten en una canción"
+      ],
+      "assessmentPrompt": "Al escuchar una canción, ¿puede {{name}} marcar el pulso con las palmas y decir cuándo suena más fuerte?",
+      "standards": [
+        "cl-bases-2012:MU03.OA.01"
+      ]
+    },
+    {
+      "id": "mu3_expresar_musica",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Expresar lo que sugiere la música",
+      "description": "Expresar sensaciones, emociones e ideas que le sugiere la música, usando medios verbales, corporales, musicales y visuales, con creciente elaboración",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Describe lo que siente con una música",
+        "Se mueve o dibuja según la música",
+        "Relaciona música y emociones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le hace sentir una canción y dibujar o moverse según ella?",
+      "standards": [
+        "cl-bases-2012:MU03.OA.02"
+      ]
+    },
+    {
+      "id": "mu3_escuchar_diversidad",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Escuchar música de diversos contextos",
+      "description": "Escuchar abundante música de diversos contextos y culturas: tradición escrita (docta), tradición oral (folclor y pueblos originarios) y música popular",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Reconoce música folclórica chilena",
+        "Escucha obras doctas breves",
+        "Compara músicas de distintos lugares"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} reconocer una cueca o una canción folclórica y decir de dónde es?",
+      "standards": [
+        "cl-bases-2012:MU03.OA.03"
+      ]
+    },
+    {
+      "id": "mu3_cantar_tocar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Cantar y tocar instrumentos",
+      "description": "Cantar al unísono y en cánones simples, y tocar instrumentos de percusión, melódicos (metalófono, flauta dulce) y/o armónicos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Canta afinado con el grupo",
+        "Mantiene el pulso al tocar",
+        "Toca una melodía simple"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} cantarte una canción o tocar algo en un instrumento que esté aprendiendo?",
+      "standards": [
+        "cl-bases-2012:MU03.OA.04"
+      ]
+    },
+    {
+      "id": "mu3_improvisar_crear",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Improvisar y crear",
+      "description": "Improvisar y crear ideas musicales con un propósito dado, usando las cualidades del sonido y el lenguaje musical",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Inventa un ritmo",
+        "Crea una melodía corta",
+        "Usa la voz o instrumentos para crear"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} inventar un ritmo con objetos de la casa?",
+      "standards": [
+        "cl-bases-2012:MU03.OA.05"
+      ]
+    },
+    {
+      "id": "mu3_presentar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Presentar su trabajo musical",
+      "description": "Presentar su trabajo musical en forma individual y grupal al curso y la comunidad, con compromiso y responsabilidad",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Participa en una presentación",
+        "Coordina con su grupo",
+        "Muestra su trabajo con confianza"
+      ],
+      "assessmentPrompt": "¿Se anima {{name}} a mostrar a la familia una canción que preparó?",
+      "standards": [
+        "cl-bases-2012:MU03.OA.06"
+      ]
+    },
+    {
+      "id": "mu3_musica_contexto",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "La música en mi vida y en la sociedad",
+      "description": "Identificar y describir experiencias musicales en su vida y en la sociedad: celebraciones, reuniones, festividades y situaciones cotidianas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Describe música de su vida diaria",
+        "Relaciona música y celebraciones",
+        "Explica de dónde viene una música"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar en qué momentos de la vida familiar hay música y qué tipo?",
+      "standards": [
+        "cl-bases-2012:MU03.OA.07"
+      ]
+    },
+    {
+      "id": "mu3_reflexionar",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "Reflexionar sobre sus fortalezas musicales",
+      "description": "Reflexionar sobre sus fortalezas y lo que puede mejorar al escuchar, interpretar y crear",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Dice qué hizo bien",
+        "Propone qué mejorar",
+        "Comenta con respeto el trabajo de otros"
+      ],
+      "assessmentPrompt": "Después de practicar una canción, ¿puede {{name}} decir qué le salió bien y qué quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:MU03.OA.08"
+      ]
+    },
+    {
+      "id": "mu4_escuchar_elementos",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Cualidades del sonido y lenguaje musical",
+      "description": "Escuchar cualidades del sonido y elementos del lenguaje musical como reiteraciones, contrastes, variaciones, dinámica, tempo, preguntas-respuestas y formas A-AB-ABA, y representarlos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Distingue sonidos agudos y graves, fuertes y suaves",
+        "Sigue el pulso con el cuerpo",
+        "Reconoce partes que se repiten en una canción"
+      ],
+      "assessmentPrompt": "Al escuchar una canción, ¿puede {{name}} marcar el pulso con las palmas y decir cuándo suena más fuerte?",
+      "standards": [
+        "cl-bases-2012:MU04.OA.01"
+      ]
+    },
+    {
+      "id": "mu4_expresar_musica",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Expresar lo que sugiere la música",
+      "description": "Expresar sensaciones, emociones e ideas que le sugiere la música, usando medios verbales, corporales, musicales y visuales, con creciente elaboración",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Describe lo que siente con una música",
+        "Se mueve o dibuja según la música",
+        "Relaciona música y emociones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le hace sentir una canción y dibujar o moverse según ella?",
+      "standards": [
+        "cl-bases-2012:MU04.OA.02"
+      ]
+    },
+    {
+      "id": "mu4_escuchar_diversidad",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Escuchar música de diversos contextos",
+      "description": "Escuchar abundante música de diversos contextos y culturas: tradición escrita (docta), tradición oral (folclor y pueblos originarios) y música popular",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Reconoce música folclórica chilena",
+        "Escucha obras doctas breves",
+        "Compara músicas de distintos lugares"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} reconocer una cueca o una canción folclórica y decir de dónde es?",
+      "standards": [
+        "cl-bases-2012:MU04.OA.03"
+      ]
+    },
+    {
+      "id": "mu4_cantar_tocar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Cantar y tocar instrumentos",
+      "description": "Cantar al unísono y en cánones simples, y tocar instrumentos de percusión, melódicos (metalófono, flauta dulce) y/o armónicos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Canta afinado con el grupo",
+        "Mantiene el pulso al tocar",
+        "Toca una melodía simple"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} cantarte una canción o tocar algo en un instrumento que esté aprendiendo?",
+      "standards": [
+        "cl-bases-2012:MU04.OA.04"
+      ]
+    },
+    {
+      "id": "mu4_improvisar_crear",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Improvisar y crear",
+      "description": "Improvisar y crear ideas musicales con un propósito dado, usando las cualidades del sonido y el lenguaje musical",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Inventa un ritmo",
+        "Crea una melodía corta",
+        "Usa la voz o instrumentos para crear"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} inventar un ritmo con objetos de la casa?",
+      "standards": [
+        "cl-bases-2012:MU04.OA.05"
+      ]
+    },
+    {
+      "id": "mu4_presentar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Presentar su trabajo musical",
+      "description": "Presentar su trabajo musical en forma individual y grupal al curso y la comunidad, con compromiso y responsabilidad",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Participa en una presentación",
+        "Coordina con su grupo",
+        "Muestra su trabajo con confianza"
+      ],
+      "assessmentPrompt": "¿Se anima {{name}} a mostrar a la familia una canción que preparó?",
+      "standards": [
+        "cl-bases-2012:MU04.OA.06"
+      ]
+    },
+    {
+      "id": "mu4_musica_contexto",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "La música en mi vida y en la sociedad",
+      "description": "Identificar y describir experiencias musicales en su vida y en la sociedad: celebraciones, reuniones, festividades y situaciones cotidianas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Describe música de su vida diaria",
+        "Relaciona música y celebraciones",
+        "Explica de dónde viene una música"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar en qué momentos de la vida familiar hay música y qué tipo?",
+      "standards": [
+        "cl-bases-2012:MU04.OA.07"
+      ]
+    },
+    {
+      "id": "mu4_reflexionar",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "Reflexionar sobre sus fortalezas musicales",
+      "description": "Reflexionar sobre sus fortalezas y lo que puede mejorar al escuchar, interpretar y crear",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Dice qué hizo bien",
+        "Propone qué mejorar",
+        "Comenta con respeto el trabajo de otros"
+      ],
+      "assessmentPrompt": "Después de practicar una canción, ¿puede {{name}} decir qué le salió bien y qué quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:MU04.OA.08"
+      ]
+    },
+    {
+      "id": "mu5_escuchar_elementos",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Cualidades del sonido y lenguaje musical",
+      "description": "Describir la música escuchada e interpretada según los elementos del lenguaje musical (patrones rítmicos y melódicos, dinámica, tempo, secciones, texturas) y su propósito expresivo",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Distingue sonidos agudos y graves, fuertes y suaves",
+        "Sigue el pulso con el cuerpo",
+        "Reconoce partes que se repiten en una canción"
+      ],
+      "assessmentPrompt": "Al escuchar una canción, ¿puede {{name}} marcar el pulso con las palmas y decir cuándo suena más fuerte?",
+      "standards": [
+        "cl-bases-2012:MU05.OA.01"
+      ]
+    },
+    {
+      "id": "mu5_expresar_musica",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Expresar lo que sugiere la música",
+      "description": "Expresar sensaciones, emociones e ideas que le sugiere la música, usando medios verbales, corporales, musicales y visuales, con creciente elaboración",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Describe lo que siente con una música",
+        "Se mueve o dibuja según la música",
+        "Relaciona música y emociones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le hace sentir una canción y dibujar o moverse según ella?",
+      "standards": [
+        "cl-bases-2012:MU05.OA.02"
+      ]
+    },
+    {
+      "id": "mu5_escuchar_diversidad",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Escuchar música de diversos contextos",
+      "description": "Escuchar abundante música de diversos contextos y culturas: tradición escrita (docta), tradición oral (folclor y pueblos originarios) y música popular",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Reconoce música folclórica chilena",
+        "Escucha obras doctas breves",
+        "Compara músicas de distintos lugares"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} reconocer una cueca o una canción folclórica y decir de dónde es?",
+      "standards": [
+        "cl-bases-2012:MU05.OA.03"
+      ]
+    },
+    {
+      "id": "mu5_cantar_tocar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Cantar y tocar instrumentos",
+      "description": "Cantar al unísono y a más voces, y tocar instrumentos de percusión, melódicos y/o armónicos (guitarra, teclado)",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Canta afinado con el grupo",
+        "Mantiene el pulso al tocar",
+        "Toca una melodía simple"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} cantarte una canción o tocar algo en un instrumento que esté aprendiendo?",
+      "standards": [
+        "cl-bases-2012:MU05.OA.04"
+      ]
+    },
+    {
+      "id": "mu5_improvisar_crear",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Improvisar y crear",
+      "description": "Improvisar y crear ideas musicales con un propósito dado y un adecuado dominio del lenguaje musical",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Inventa un ritmo",
+        "Crea una melodía corta",
+        "Usa la voz o instrumentos para crear"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} inventar un ritmo con objetos de la casa?",
+      "standards": [
+        "cl-bases-2012:MU05.OA.05"
+      ]
+    },
+    {
+      "id": "mu5_presentar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Presentar su trabajo musical",
+      "description": "Presentar su trabajo musical en forma individual y grupal al curso y la comunidad, con responsabilidad, dominio y musicalidad",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Participa en una presentación",
+        "Coordina con su grupo",
+        "Muestra su trabajo con confianza"
+      ],
+      "assessmentPrompt": "¿Se anima {{name}} a mostrar a la familia una canción que preparó?",
+      "standards": [
+        "cl-bases-2012:MU05.OA.06"
+      ]
+    },
+    {
+      "id": "mu5_musica_contexto",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "Música y contexto",
+      "description": "Explicar la relación entre las obras escuchadas o interpretadas y el contexto en que surgen",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Describe música de su vida diaria",
+        "Relaciona música y celebraciones",
+        "Explica de dónde viene una música"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar en qué momentos de la vida familiar hay música y qué tipo?",
+      "standards": [
+        "cl-bases-2012:MU05.OA.07"
+      ]
+    },
+    {
+      "id": "mu5_reflexionar",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "Reflexionar sobre sus fortalezas musicales",
+      "description": "Reflexionar sobre sus fortalezas y lo que puede mejorar al escuchar, interpretar y crear, propio y de otros, con respeto y autocrítica",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Dice qué hizo bien",
+        "Propone qué mejorar",
+        "Comenta con respeto el trabajo de otros"
+      ],
+      "assessmentPrompt": "Después de practicar una canción, ¿puede {{name}} decir qué le salió bien y qué quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:MU05.OA.08"
+      ]
+    },
+    {
+      "id": "mu6_escuchar_elementos",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Cualidades del sonido y lenguaje musical",
+      "description": "Describir la música escuchada e interpretada según los elementos del lenguaje musical (patrones rítmicos y melódicos, dinámica, tempo, secciones, texturas) y su propósito expresivo",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Distingue sonidos agudos y graves, fuertes y suaves",
+        "Sigue el pulso con el cuerpo",
+        "Reconoce partes que se repiten en una canción"
+      ],
+      "assessmentPrompt": "Al escuchar una canción, ¿puede {{name}} marcar el pulso con las palmas y decir cuándo suena más fuerte?",
+      "standards": [
+        "cl-bases-2012:MU06.OA.01"
+      ]
+    },
+    {
+      "id": "mu6_expresar_musica",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Expresar lo que sugiere la música",
+      "description": "Expresar sensaciones, emociones e ideas que le sugiere la música, usando medios verbales, corporales, musicales y visuales, con creciente elaboración",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe lo que siente con una música",
+        "Se mueve o dibuja según la música",
+        "Relaciona música y emociones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué le hace sentir una canción y dibujar o moverse según ella?",
+      "standards": [
+        "cl-bases-2012:MU06.OA.02"
+      ]
+    },
+    {
+      "id": "mu6_escuchar_diversidad",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Escuchar y apreciar",
+      "name": "Escuchar música de diversos contextos",
+      "description": "Escuchar abundante música de diversos contextos y culturas: tradición escrita (docta), tradición oral (folclor y pueblos originarios) y música popular",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Reconoce música folclórica chilena",
+        "Escucha obras doctas breves",
+        "Compara músicas de distintos lugares"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} reconocer una cueca o una canción folclórica y decir de dónde es?",
+      "standards": [
+        "cl-bases-2012:MU06.OA.03"
+      ]
+    },
+    {
+      "id": "mu6_cantar_tocar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Cantar y tocar instrumentos",
+      "description": "Cantar al unísono y a más voces, y tocar instrumentos de percusión, melódicos y/o armónicos (guitarra, teclado)",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Canta afinado con el grupo",
+        "Mantiene el pulso al tocar",
+        "Toca una melodía simple"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} cantarte una canción o tocar algo en un instrumento que esté aprendiendo?",
+      "standards": [
+        "cl-bases-2012:MU06.OA.04"
+      ]
+    },
+    {
+      "id": "mu6_improvisar_crear",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Improvisar y crear",
+      "description": "Improvisar y crear ideas musicales con un propósito dado y un adecuado dominio del lenguaje musical",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Inventa un ritmo",
+        "Crea una melodía corta",
+        "Usa la voz o instrumentos para crear"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} inventar un ritmo con objetos de la casa?",
+      "standards": [
+        "cl-bases-2012:MU06.OA.05"
+      ]
+    },
+    {
+      "id": "mu6_presentar",
+      "type": "PROCEDURAL",
+      "subject": "Música",
+      "domain": "Interpretar y crear",
+      "name": "Presentar su trabajo musical",
+      "description": "Presentar su trabajo musical en forma individual y grupal al curso y la comunidad, con responsabilidad, dominio y musicalidad",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Participa en una presentación",
+        "Coordina con su grupo",
+        "Muestra su trabajo con confianza"
+      ],
+      "assessmentPrompt": "¿Se anima {{name}} a mostrar a la familia una canción que preparó?",
+      "standards": [
+        "cl-bases-2012:MU06.OA.06"
+      ]
+    },
+    {
+      "id": "mu6_musica_contexto",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "Música y contexto",
+      "description": "Explicar la relación entre las obras escuchadas o interpretadas y el contexto en que surgen",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe música de su vida diaria",
+        "Relaciona música y celebraciones",
+        "Explica de dónde viene una música"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar en qué momentos de la vida familiar hay música y qué tipo?",
+      "standards": [
+        "cl-bases-2012:MU06.OA.07"
+      ]
+    },
+    {
+      "id": "mu6_reflexionar",
+      "type": "CONCEPTUAL",
+      "subject": "Música",
+      "domain": "Reflexionar y contextualizar",
+      "name": "Reflexionar sobre sus fortalezas musicales",
+      "description": "Reflexionar sobre sus fortalezas y lo que puede mejorar al escuchar, interpretar y crear, propio y de otros, con respeto y autocrítica",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Dice qué hizo bien",
+        "Propone qué mejorar",
+        "Comenta con respeto el trabajo de otros"
+      ],
+      "assessmentPrompt": "Después de practicar una canción, ¿puede {{name}} decir qué le salió bien y qué quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:MU06.OA.08"
+      ]
+    },
+    {
+      "id": "ef1_habilidades_motrices",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Habilidades motrices básicas",
+      "description": "Demostrar habilidades motrices básicas de locomoción, manipulación y estabilidad en una variedad de juegos y actividades físicas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Corre, salta y lanza con control",
+        "Mantiene el equilibrio",
+        "Combina habilidades en juegos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} saltar, lanzar y atrapar una pelota con buen control en la plaza?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.01"
+      ]
+    },
+    {
+      "id": "ef1_juegos_estrategia",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Ubicación espacial y estrategias de juego",
+      "description": "Ejecutar acciones motrices en relación a sí mismo, a un objeto o un compañero, usando diferentes categorías de ubicación espacial y temporal, como derecha, izquierda, adelante, atrás, arriba, abajo, adentro, afuera, entre, al lado, antes, durante, después, rápido y lento",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Se ubica bien en el espacio de juego",
+        "Sigue y propone estrategias",
+        "Ajusta sus movimientos a otros"
+      ],
+      "assessmentPrompt": "En un juego en grupo, ¿se ubica {{name}} bien en el espacio y entiende la estrategia del equipo?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.02"
+      ]
+    },
+    {
+      "id": "ef1_juegos_deportes",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Juegos y deportes",
+      "description": "Practicar una amplia gama de juegos con y sin oposición, con y sin colaboración, de persecución, individuales y colectivos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Participa en juegos con y sin oposición",
+        "Respeta reglas adaptadas",
+        "Aplica principios de juego"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en juegos o deportes con otros niños respetando las reglas?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.03"
+      ]
+    },
+    {
+      "id": "ef1_entornos",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Actividad física en distintos entornos",
+      "description": "Ejecutar habilidades motrices básicas en diferentes entornos, como las plazas activas, el patio del colegio, parques, playas, entre otros",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Se mueve en plazas, parques o playa",
+        "Cuida y ordena los espacios",
+        "Adapta la actividad al lugar"
+      ],
+      "assessmentPrompt": "¿Busca {{name}} jugar o moverse al aire libre, cuidando el lugar donde está?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.04"
+      ]
+    },
+    {
+      "id": "ef1_expresion_danza",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Expresión corporal y danza",
+      "description": "Ejecutar movimientos corporales, expresando sensaciones, ideas, estados de ánimo y emociones en variados espacios y a diferentes ritmos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Se mueve al ritmo de la música",
+        "Expresa emociones con el cuerpo",
+        "Ejecuta pasos de danzas tradicionales"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} bailar algunos pasos de una danza tradicional, como la cueca?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.05"
+      ]
+    },
+    {
+      "id": "ef1_condicion_fisica",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Condición física",
+      "description": "Ejecutar actividades físicas de intensidad moderada a vigorosa que incrementen la condición física, por medio de juegos y circuitos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Hace actividad moderada a vigorosa",
+        "Trabaja resistencia, fuerza, flexibilidad o velocidad",
+        "Mejora sus resultados personales"
+      ],
+      "assessmentPrompt": "¿Hace {{name}} actividad física que lo deje agitado varias veces a la semana?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.06"
+      ]
+    },
+    {
+      "id": "ef1_vida_activa",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Vida activa",
+      "description": "Practicar en su vida cotidiana de forma guiada actividades físicas de intensidad moderada a vigorosa por medio de juegos tradicionales y actividades lúdicas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Se mantiene activo fuera del colegio",
+        "Elige actividades que le gustan",
+        "Lo hace de forma cada vez más autónoma"
+      ],
+      "assessmentPrompt": "¿Qué actividad física hace {{name}} por gusto fuera del colegio?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.07"
+      ]
+    },
+    {
+      "id": "ef1_respuestas_corporales",
+      "type": "CONCEPTUAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Respuestas del cuerpo al ejercicio",
+      "description": "Reconocer las sensaciones y respuestas corporales provocadas por la práctica de actividad física, como cambios del color de la piel, sudor, agitación, ritmo de respiración, cansancio y dificultad al hablar",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Reconoce sudor, agitación y cansancio",
+        "Toma su pulso",
+        "Ajusta la intensidad"
+      ],
+      "assessmentPrompt": "Después de correr, ¿puede {{name}} tomarse el pulso o describir cómo responde su cuerpo?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.08"
+      ]
+    },
+    {
+      "id": "ef1_habitos_saludables",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Higiene, postura y vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable, como lavarse las manos y la cara después de la clase, mantener una correcta postura y comer una colación saludable antes y luego de la práctica de actividad física",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Se hidrata y asea después de la clase",
+        "Mantiene buena postura",
+        "Come una colación saludable"
+      ],
+      "assessmentPrompt": "¿Se lava, se cambia o se hidrata {{name}} después de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.09"
+      ]
+    },
+    {
+      "id": "ef1_juego_limpio",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Trabajo en equipo y juego limpio",
+      "description": "Practicar juegos o actividades motrices para aprender a trabajar en equipo, asumiendo diferentes roles (respetar al otro, recoger los materiales solicitados o liderar si se le asigna ese rol)",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Cumple roles en el equipo",
+        "Respeta reglas y decisiones",
+        "Acepta el resultado"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} cuando pierde un juego?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.10"
+      ]
+    },
+    {
+      "id": "ef1_seguridad",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Comportamientos seguros",
+      "description": "Practicar actividades físicas, demostrando comportamientos seguros",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Hace calentamiento",
+        "Usa bien los materiales",
+        "Sigue instrucciones de seguridad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} por qué hay que calentar antes de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF01.OA.11"
+      ]
+    },
+    {
+      "id": "ef2_habilidades_motrices",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Habilidades motrices básicas",
+      "description": "Demostrar habilidades motrices básicas de locomoción, manipulación y estabilidad en diferentes direcciones, alturas y niveles",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Corre, salta y lanza con control",
+        "Mantiene el equilibrio",
+        "Combina habilidades en juegos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} saltar, lanzar y atrapar una pelota con buen control en la plaza?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.01"
+      ]
+    },
+    {
+      "id": "ef2_juegos_estrategia",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Ubicación espacial y estrategias de juego",
+      "description": "Ejecutar acciones motrices que presenten una solución a un problema",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Se ubica bien en el espacio de juego",
+        "Sigue y propone estrategias",
+        "Ajusta sus movimientos a otros"
+      ],
+      "assessmentPrompt": "En un juego en grupo, ¿se ubica {{name}} bien en el espacio y entiende la estrategia del equipo?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.02"
+      ]
+    },
+    {
+      "id": "ef2_juegos_deportes",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Juegos y deportes",
+      "description": "Practicar una amplia gama de juegos con y sin oposición, con y sin colaboración, de persecución, individuales y colectivos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Participa en juegos con y sin oposición",
+        "Respeta reglas adaptadas",
+        "Aplica principios de juego"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en juegos o deportes con otros niños respetando las reglas?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.03"
+      ]
+    },
+    {
+      "id": "ef2_entornos",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Actividad física en distintos entornos",
+      "description": "Ejecutar habilidades motrices básicas en diferentes entornos, como plazas activas, patio del colegio, playa, entre otros, utilizando referencias (rutas, mapas, símbolos, etc.) guiados por el profesor",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Se mueve en plazas, parques o playa",
+        "Cuida y ordena los espacios",
+        "Adapta la actividad al lugar"
+      ],
+      "assessmentPrompt": "¿Busca {{name}} jugar o moverse al aire libre, cuidando el lugar donde está?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.04"
+      ]
+    },
+    {
+      "id": "ef2_expresion_danza",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Expresión corporal y danza",
+      "description": "Ejecutar movimientos corporales, expresando sensaciones, ideas, estados de ánimo y emociones en variados espacios y a diferentes ritmos e intensidades",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Se mueve al ritmo de la música",
+        "Expresa emociones con el cuerpo",
+        "Ejecuta pasos de danzas tradicionales"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} bailar algunos pasos de una danza tradicional, como la cueca?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.05"
+      ]
+    },
+    {
+      "id": "ef2_condicion_fisica",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Condición física",
+      "description": "Ejecutar actividades físicas de intensidad moderada a vigorosa que incrementen la condición física por medio de juegos y circuitos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Hace actividad moderada a vigorosa",
+        "Trabaja resistencia, fuerza, flexibilidad o velocidad",
+        "Mejora sus resultados personales"
+      ],
+      "assessmentPrompt": "¿Hace {{name}} actividad física que lo deje agitado varias veces a la semana?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.06"
+      ]
+    },
+    {
+      "id": "ef2_vida_activa",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Vida activa",
+      "description": "Ejecutar e incorporar a su vida cotidiana juegos y actividades físicas de intensidad moderada a vigorosa (cinco veces por semana), como juegos tradicionales, saltar la cuerda y realizar caminatas al aire libre",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Se mantiene activo fuera del colegio",
+        "Elige actividades que le gustan",
+        "Lo hace de forma cada vez más autónoma"
+      ],
+      "assessmentPrompt": "¿Qué actividad física hace {{name}} por gusto fuera del colegio?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.07"
+      ]
+    },
+    {
+      "id": "ef2_respuestas_corporales",
+      "type": "CONCEPTUAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Respuestas del cuerpo al ejercicio",
+      "description": "Describir las sensaciones y respuestas corporales provocadas por la práctica de actividad física, como cambios del color de la piel, sudor, agitación, ritmo de respiración, cansancio y dificultad al hablar",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Reconoce sudor, agitación y cansancio",
+        "Toma su pulso",
+        "Ajusta la intensidad"
+      ],
+      "assessmentPrompt": "Después de correr, ¿puede {{name}} tomarse el pulso o describir cómo responde su cuerpo?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.08"
+      ]
+    },
+    {
+      "id": "ef2_habitos_saludables",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Higiene, postura y vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable, como lavarse las manos y la cara después de la clase, mantener una correcta postura y comer una colación saludable antes y luego de la práctica de actividad física",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Se hidrata y asea después de la clase",
+        "Mantiene buena postura",
+        "Come una colación saludable"
+      ],
+      "assessmentPrompt": "¿Se lava, se cambia o se hidrata {{name}} después de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.09"
+      ]
+    },
+    {
+      "id": "ef2_juego_limpio",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Trabajo en equipo y juego limpio",
+      "description": "Practicar juegos o actividades motrices para aprender a trabajar en equipo, asumiendo diferentes roles (respetar al otro, recoger los materiales solicitados o liderar si se le asigna ese rol)",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Cumple roles en el equipo",
+        "Respeta reglas y decisiones",
+        "Acepta el resultado"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} cuando pierde un juego?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.10"
+      ]
+    },
+    {
+      "id": "ef2_seguridad",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Comportamientos seguros",
+      "description": "Practicar actividades físicas, demostrando comportamientos seguros",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Hace calentamiento",
+        "Usa bien los materiales",
+        "Sigue instrucciones de seguridad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} por qué hay que calentar antes de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF02.OA.11"
+      ]
+    },
+    {
+      "id": "ef3_habilidades_motrices",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Habilidades motrices básicas",
+      "description": "Demostrar capacidad para ejecutar de forma combinada las habilidades motrices básicas de locomoción, manipulación y estabilidad en diferentes direcciones, alturas y niveles",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Corre, salta y lanza con control",
+        "Mantiene el equilibrio",
+        "Combina habilidades en juegos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} saltar, lanzar y atrapar una pelota con buen control en la plaza?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.01"
+      ]
+    },
+    {
+      "id": "ef3_juegos_estrategia",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Ubicación espacial y estrategias de juego",
+      "description": "Ejecutar acciones motrices que presenten una solución a un problema, reconociendo diversos criterios (tiempo, espacio y números de personas)",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Se ubica bien en el espacio de juego",
+        "Sigue y propone estrategias",
+        "Ajusta sus movimientos a otros"
+      ],
+      "assessmentPrompt": "En un juego en grupo, ¿se ubica {{name}} bien en el espacio y entiende la estrategia del equipo?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.02"
+      ]
+    },
+    {
+      "id": "ef3_juegos_deportes",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Juegos y deportes",
+      "description": "Practicar juegos pre-deportivos con reglas y espacios adaptados, aplicando los principios generales de juego",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Participa en juegos con y sin oposición",
+        "Respeta reglas adaptadas",
+        "Aplica principios de juego"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en juegos o deportes con otros niños respetando las reglas?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.03"
+      ]
+    },
+    {
+      "id": "ef3_entornos",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Actividad física en distintos entornos",
+      "description": "Ejecutar actividades físicas y/o lúdicas en diferentes entornos, aplicando medidas para conservar limpios y ordenados los espacios",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Se mueve en plazas, parques o playa",
+        "Cuida y ordena los espacios",
+        "Adapta la actividad al lugar"
+      ],
+      "assessmentPrompt": "¿Busca {{name}} jugar o moverse al aire libre, cuidando el lugar donde está?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.04"
+      ]
+    },
+    {
+      "id": "ef3_expresion_danza",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Expresión corporal y danza",
+      "description": "Ejecutar movimientos o elementos de danzas tradicionales de forma coordinada, utilizando actividades rítmicas y lúdicas de forma individual o grupal",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Se mueve al ritmo de la música",
+        "Expresa emociones con el cuerpo",
+        "Ejecuta pasos de danzas tradicionales"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} bailar algunos pasos de una danza tradicional, como la cueca?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.05"
+      ]
+    },
+    {
+      "id": "ef3_condicion_fisica",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Condición física",
+      "description": "Ejecutar actividades físicas de intensidad moderada a vigorosa que desarrollen la condición física por medio de la práctica de ejercicios de resistencia cardiovascular, fuerza, flexibilidad y velocidad, mejorando sus resultados personales",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Hace actividad moderada a vigorosa",
+        "Trabaja resistencia, fuerza, flexibilidad o velocidad",
+        "Mejora sus resultados personales"
+      ],
+      "assessmentPrompt": "¿Hace {{name}} actividad física que lo deje agitado varias veces a la semana?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.06"
+      ]
+    },
+    {
+      "id": "ef3_vida_activa",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Vida activa",
+      "description": "Practicar de manera regular y autónoma actividades físicas de intensidad moderada a vigorosa",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Se mantiene activo fuera del colegio",
+        "Elige actividades que le gustan",
+        "Lo hace de forma cada vez más autónoma"
+      ],
+      "assessmentPrompt": "¿Qué actividad física hace {{name}} por gusto fuera del colegio?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.07"
+      ]
+    },
+    {
+      "id": "ef3_respuestas_corporales",
+      "type": "CONCEPTUAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Respuestas del cuerpo al ejercicio",
+      "description": "Describir y registrar las respuestas corporales provocadas por la práctica de actividad física, como aumento de la frecuencia cardiaca y respiratoria",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Reconoce sudor, agitación y cansancio",
+        "Toma su pulso",
+        "Ajusta la intensidad"
+      ],
+      "assessmentPrompt": "Después de correr, ¿puede {{name}} tomarse el pulso o describir cómo responde su cuerpo?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.08"
+      ]
+    },
+    {
+      "id": "ef3_habitos_saludables",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Higiene, postura y vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Se hidrata y asea después de la clase",
+        "Mantiene buena postura",
+        "Come una colación saludable"
+      ],
+      "assessmentPrompt": "¿Se lava, se cambia o se hidrata {{name}} después de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.09"
+      ]
+    },
+    {
+      "id": "ef3_juego_limpio",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Trabajo en equipo y juego limpio",
+      "description": "Practicar actividades físicas y /o juegos colectivos con responsabilidad y honestidad, cumpliendo las reglas, los roles asignados y los principios de un juego limpio",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Cumple roles en el equipo",
+        "Respeta reglas y decisiones",
+        "Acepta el resultado"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} cuando pierde un juego?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.10"
+      ]
+    },
+    {
+      "id": "ef3_seguridad",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Comportamientos seguros",
+      "description": "Practicar actividades físicas, demostrando comportamientos seguros",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Hace calentamiento",
+        "Usa bien los materiales",
+        "Sigue instrucciones de seguridad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} por qué hay que calentar antes de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF03.OA.11"
+      ]
+    },
+    {
+      "id": "ef4_habilidades_motrices",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Habilidades motrices básicas",
+      "description": "Demostrar control en la ejecución de las habilidades motrices básicas de locomoción, manipulación y estabilidad en diferentes direcciones, alturas y niveles",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Corre, salta y lanza con control",
+        "Mantiene el equilibrio",
+        "Combina habilidades en juegos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} saltar, lanzar y atrapar una pelota con buen control en la plaza?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.01"
+      ]
+    },
+    {
+      "id": "ef4_juegos_estrategia",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Ubicación espacial y estrategias de juego",
+      "description": "Ejecutar juegos colectivos y crear estrategias con el apoyo del docente para resolver problemas en relación al tiempo, el espacio y el número de personas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Se ubica bien en el espacio de juego",
+        "Sigue y propone estrategias",
+        "Ajusta sus movimientos a otros"
+      ],
+      "assessmentPrompt": "En un juego en grupo, ¿se ubica {{name}} bien en el espacio y entiende la estrategia del equipo?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.02"
+      ]
+    },
+    {
+      "id": "ef4_juegos_deportes",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Juegos y deportes",
+      "description": "Practicar juegos pre-deportivos con reglas y espacios adaptados, aplicando los principios generales de juego, como acoplarse en ataque y replegarse en defensa, utilizar el campo de juego a lo largo y ancho o reconocer el espacio del adversario",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Participa en juegos con y sin oposición",
+        "Respeta reglas adaptadas",
+        "Aplica principios de juego"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en juegos o deportes con otros niños respetando las reglas?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.03"
+      ]
+    },
+    {
+      "id": "ef4_entornos",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Actividad física en distintos entornos",
+      "description": "Ejecutar actividades físicas y/o lúdicas en diferentes entornos, aplicando medidas para conservar limpios y ordenados los espacios",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Se mueve en plazas, parques o playa",
+        "Cuida y ordena los espacios",
+        "Adapta la actividad al lugar"
+      ],
+      "assessmentPrompt": "¿Busca {{name}} jugar o moverse al aire libre, cuidando el lugar donde está?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.04"
+      ]
+    },
+    {
+      "id": "ef4_expresion_danza",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Expresión corporal y danza",
+      "description": "Ejecutar movimientos o elementos de danzas tradicionales de forma coordinada, utilizando actividades rítmicas y lúdicas de forma individual o grupal",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Se mueve al ritmo de la música",
+        "Expresa emociones con el cuerpo",
+        "Ejecuta pasos de danzas tradicionales"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} bailar algunos pasos de una danza tradicional, como la cueca?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.05"
+      ]
+    },
+    {
+      "id": "ef4_condicion_fisica",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Condición física",
+      "description": "Ejecutar actividades físicas de intensidad moderada a vigorosa que desarrollen la condición física por medio de la práctica de ejercicios de resistencia cardiovascular, fuerza, flexibilidad y velocidad, mejorando sus resultados personales",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Hace actividad moderada a vigorosa",
+        "Trabaja resistencia, fuerza, flexibilidad o velocidad",
+        "Mejora sus resultados personales"
+      ],
+      "assessmentPrompt": "¿Hace {{name}} actividad física que lo deje agitado varias veces a la semana?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.06"
+      ]
+    },
+    {
+      "id": "ef4_vida_activa",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Vida activa",
+      "description": "Practicar de manera regular y autónoma actividades físicas de intensidad moderada a vigorosa",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Se mantiene activo fuera del colegio",
+        "Elige actividades que le gustan",
+        "Lo hace de forma cada vez más autónoma"
+      ],
+      "assessmentPrompt": "¿Qué actividad física hace {{name}} por gusto fuera del colegio?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.07"
+      ]
+    },
+    {
+      "id": "ef4_respuestas_corporales",
+      "type": "CONCEPTUAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Respuestas del cuerpo al ejercicio",
+      "description": "Medir y registrar las respuestas corporales provocadas por la actividad física mediante el pulso o utilizando escalas de percepción de esfuerzo",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Reconoce sudor, agitación y cansancio",
+        "Toma su pulso",
+        "Ajusta la intensidad"
+      ],
+      "assessmentPrompt": "Después de correr, ¿puede {{name}} tomarse el pulso o describir cómo responde su cuerpo?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.08"
+      ]
+    },
+    {
+      "id": "ef4_habitos_saludables",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Higiene, postura y vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Se hidrata y asea después de la clase",
+        "Mantiene buena postura",
+        "Come una colación saludable"
+      ],
+      "assessmentPrompt": "¿Se lava, se cambia o se hidrata {{name}} después de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.09"
+      ]
+    },
+    {
+      "id": "ef4_juego_limpio",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Trabajo en equipo y juego limpio",
+      "description": "Practicar actividades físicas y /o juegos colectivos con responsabilidad y honestidad, cumpliendo las reglas y los roles asignados, respetando las decisiones de la autoridad y organizar equitativamente los equipos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Cumple roles en el equipo",
+        "Respeta reglas y decisiones",
+        "Acepta el resultado"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} cuando pierde un juego?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.10"
+      ]
+    },
+    {
+      "id": "ef4_seguridad",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Comportamientos seguros",
+      "description": "Practicar actividades físicas, demostrando comportamientos seguros",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Hace calentamiento",
+        "Usa bien los materiales",
+        "Sigue instrucciones de seguridad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} por qué hay que calentar antes de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF04.OA.11"
+      ]
+    },
+    {
+      "id": "ef5_habilidades_motrices",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Habilidades motrices básicas",
+      "description": "Demostrar la aplicación de las habilidades motrices básicas adquiridas, en una variedad de actividades deportivas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Corre, salta y lanza con control",
+        "Mantiene el equilibrio",
+        "Combina habilidades en juegos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} saltar, lanzar y atrapar una pelota con buen control en la plaza?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.01"
+      ]
+    },
+    {
+      "id": "ef5_juegos_estrategia",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Ubicación espacial y estrategias de juego",
+      "description": "Ejecutar juegos colectivos y deportes, creando tácticas y estrategias y demostrando formas para resolver un problema en relación al espacio, el objeto y los adversarios",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Se ubica bien en el espacio de juego",
+        "Sigue y propone estrategias",
+        "Ajusta sus movimientos a otros"
+      ],
+      "assessmentPrompt": "En un juego en grupo, ¿se ubica {{name}} bien en el espacio y entiende la estrategia del equipo?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.02"
+      ]
+    },
+    {
+      "id": "ef5_juegos_deportes",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Juegos y deportes",
+      "description": "Practicar deportes individuales y colectivos con reglas y espacios adaptados en los que aplican estrategias defensivas y ofensivas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Participa en juegos con y sin oposición",
+        "Respeta reglas adaptadas",
+        "Aplica principios de juego"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en juegos o deportes con otros niños respetando las reglas?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.03"
+      ]
+    },
+    {
+      "id": "ef5_entornos",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Actividad física en distintos entornos",
+      "description": "Ejecutar actividades físicas y/o deportivas, utilizando diferentes entornos y aplicando medidas para conservar limpios y ordenados los espacios, ejemplo",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Se mueve en plazas, parques o playa",
+        "Cuida y ordena los espacios",
+        "Adapta la actividad al lugar"
+      ],
+      "assessmentPrompt": "¿Busca {{name}} jugar o moverse al aire libre, cuidando el lugar donde está?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.04"
+      ]
+    },
+    {
+      "id": "ef5_expresion_danza",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Expresión corporal y danza",
+      "description": "Demostrar la correcta ejecución de una danza nacional, utilizando pasos básicos y música folclórica de forma individual o grupal",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Se mueve al ritmo de la música",
+        "Expresa emociones con el cuerpo",
+        "Ejecuta pasos de danzas tradicionales"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} bailar algunos pasos de una danza tradicional, como la cueca?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.05"
+      ]
+    },
+    {
+      "id": "ef5_condicion_fisica",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Condición física",
+      "description": "Ejecutar actividades físicas de intensidad moderada a vigorosa que desarrollen la condición física por medio de la práctica de ejercicios de resistencia cardiovascular, fuerza, flexibilidad y velocidad, estableciendo metas de superación personal",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Hace actividad moderada a vigorosa",
+        "Trabaja resistencia, fuerza, flexibilidad o velocidad",
+        "Mejora sus resultados personales"
+      ],
+      "assessmentPrompt": "¿Hace {{name}} actividad física que lo deje agitado varias veces a la semana?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.06"
+      ]
+    },
+    {
+      "id": "ef5_vida_activa",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Vida activa",
+      "description": "Practicar y planificar de forma regular actividades físicas y/o deportivas de intensidad moderada a vigorosa",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Se mantiene activo fuera del colegio",
+        "Elige actividades que le gustan",
+        "Lo hace de forma cada vez más autónoma"
+      ],
+      "assessmentPrompt": "¿Qué actividad física hace {{name}} por gusto fuera del colegio?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.07"
+      ]
+    },
+    {
+      "id": "ef5_respuestas_corporales",
+      "type": "CONCEPTUAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Respuestas del cuerpo al ejercicio",
+      "description": "Determinar la intensidad del esfuerzo físico de forma manual, mediante el pulso o utilizando escalas de percepción de esfuerzo",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Reconoce sudor, agitación y cansancio",
+        "Toma su pulso",
+        "Ajusta la intensidad"
+      ],
+      "assessmentPrompt": "Después de correr, ¿puede {{name}} tomarse el pulso o describir cómo responde su cuerpo?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.08"
+      ]
+    },
+    {
+      "id": "ef5_habitos_saludables",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Higiene, postura y vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Se hidrata y asea después de la clase",
+        "Mantiene buena postura",
+        "Come una colación saludable"
+      ],
+      "assessmentPrompt": "¿Se lava, se cambia o se hidrata {{name}} después de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.09"
+      ]
+    },
+    {
+      "id": "ef5_juego_limpio",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Trabajo en equipo y juego limpio",
+      "description": "Practicar actividades físicas y /o juegos colectivos, demostrando responsabilidad, liderazgo y respeto al participar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Cumple roles en el equipo",
+        "Respeta reglas y decisiones",
+        "Acepta el resultado"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} cuando pierde un juego?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.10"
+      ]
+    },
+    {
+      "id": "ef5_seguridad",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Comportamientos seguros",
+      "description": "Practicar actividades físicas y/o deportivas, demostrando comportamientos seguros y un manejo adecuado de los materiales y los procedimientos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Hace calentamiento",
+        "Usa bien los materiales",
+        "Sigue instrucciones de seguridad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} por qué hay que calentar antes de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF05.OA.11"
+      ]
+    },
+    {
+      "id": "ef6_habilidades_motrices",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Habilidades motrices básicas",
+      "description": "Demostrar la aplicación de las habilidades motrices básicas adquiridas, en una variedad de actividades deportivas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Corre, salta y lanza con control",
+        "Mantiene el equilibrio",
+        "Combina habilidades en juegos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} saltar, lanzar y atrapar una pelota con buen control en la plaza?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.01"
+      ]
+    },
+    {
+      "id": "ef6_juegos_estrategia",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Ubicación espacial y estrategias de juego",
+      "description": "Ejecutar juegos colectivos y deportes que requieran tomar decisiones y evaluar las estrategias utilizadas para perfeccionar su juego",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Se ubica bien en el espacio de juego",
+        "Sigue y propone estrategias",
+        "Ajusta sus movimientos a otros"
+      ],
+      "assessmentPrompt": "En un juego en grupo, ¿se ubica {{name}} bien en el espacio y entiende la estrategia del equipo?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.02"
+      ]
+    },
+    {
+      "id": "ef6_juegos_deportes",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Juegos y deportes",
+      "description": "Practicar deportes individuales y colectivos que apliquen reglas y estrategias específicas del juego",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Participa en juegos con y sin oposición",
+        "Respeta reglas adaptadas",
+        "Aplica principios de juego"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en juegos o deportes con otros niños respetando las reglas?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.03"
+      ]
+    },
+    {
+      "id": "ef6_entornos",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Actividad física en distintos entornos",
+      "description": "Planificar y ejecutar actividades físicas y deportivas, utilizando diversos entornos y aplicando medidas para conservar limpios y ordenados los espacios",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Se mueve en plazas, parques o playa",
+        "Cuida y ordena los espacios",
+        "Adapta la actividad al lugar"
+      ],
+      "assessmentPrompt": "¿Busca {{name}} jugar o moverse al aire libre, cuidando el lugar donde está?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.04"
+      ]
+    },
+    {
+      "id": "ef6_expresion_danza",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Habilidades motrices",
+      "name": "Expresión corporal y danza",
+      "description": "Demostrar la correcta ejecución de una danza nacional, utilizando pasos básicos y música folclórica de forma individual o grupal",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Se mueve al ritmo de la música",
+        "Expresa emociones con el cuerpo",
+        "Ejecuta pasos de danzas tradicionales"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} bailar algunos pasos de una danza tradicional, como la cueca?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.05"
+      ]
+    },
+    {
+      "id": "ef6_condicion_fisica",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Condición física",
+      "description": "Ejecutar actividades físicas de intensidad moderada a vigorosa que desarrollen la condición física por medio de la práctica de ejercicios de resistencia cardiovascular, fuerza, flexibilidad y velocidad, estableciendo metas de superación personal",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Hace actividad moderada a vigorosa",
+        "Trabaja resistencia, fuerza, flexibilidad o velocidad",
+        "Mejora sus resultados personales"
+      ],
+      "assessmentPrompt": "¿Hace {{name}} actividad física que lo deje agitado varias veces a la semana?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.06"
+      ]
+    },
+    {
+      "id": "ef6_vida_activa",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Vida activa",
+      "description": "Practicar y planificar de forma regular actividades físicas y/o deportivas de intensidad moderada a vigorosa",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Se mantiene activo fuera del colegio",
+        "Elige actividades que le gustan",
+        "Lo hace de forma cada vez más autónoma"
+      ],
+      "assessmentPrompt": "¿Qué actividad física hace {{name}} por gusto fuera del colegio?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.07"
+      ]
+    },
+    {
+      "id": "ef6_respuestas_corporales",
+      "type": "CONCEPTUAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Respuestas del cuerpo al ejercicio",
+      "description": "Determinar la intensidad del esfuerzo físico de forma manual, mediante el pulso o utilizando escalas de percepción de esfuerzo",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Reconoce sudor, agitación y cansancio",
+        "Toma su pulso",
+        "Ajusta la intensidad"
+      ],
+      "assessmentPrompt": "Después de correr, ¿puede {{name}} tomarse el pulso o describir cómo responde su cuerpo?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.08"
+      ]
+    },
+    {
+      "id": "ef6_habitos_saludables",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Vida activa y saludable",
+      "name": "Higiene, postura y vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable, como ducharse después de realizar actividad física, utilizar una ropa distinta para la clase, mantener una correcta postura, utilizar protectores solares e hidratarse con agua antes, durante y después de la clase",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Se hidrata y asea después de la clase",
+        "Mantiene buena postura",
+        "Come una colación saludable"
+      ],
+      "assessmentPrompt": "¿Se lava, se cambia o se hidrata {{name}} después de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.09"
+      ]
+    },
+    {
+      "id": "ef6_juego_limpio",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Trabajo en equipo y juego limpio",
+      "description": "Practicar actividades físicas y/o juegos colectivos, demostrando responsabilidad, liderazgo y respeto al participar",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Cumple roles en el equipo",
+        "Respeta reglas y decisiones",
+        "Acepta el resultado"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} cuando pierde un juego?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.10"
+      ]
+    },
+    {
+      "id": "ef6_seguridad",
+      "type": "PROCEDURAL",
+      "subject": "Educación Física y Salud",
+      "domain": "Seguridad, juego limpio y liderazgo",
+      "name": "Comportamientos seguros",
+      "description": "Practicar actividades físicas y/o deportivas, demostrando comportamientos seguros y un manejo adecuado de los materiales y los procedimientos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Hace calentamiento",
+        "Usa bien los materiales",
+        "Sigue instrucciones de seguridad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} por qué hay que calentar antes de hacer ejercicio?",
+      "standards": [
+        "cl-bases-2012:EF06.OA.11"
       ]
     }
   ]

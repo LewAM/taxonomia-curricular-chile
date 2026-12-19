@@ -1,0 +1,65 @@
+import _lib
+T5 = [
+ ('escuchar_explicito', 'C', 'Escuchar y comprender información explícita', 'Escuchar textos simples en inglés, literarios y no literarios, con repetición y apoyo visual, y comprender su información explícita', ['Responde preguntas simples sobre lo escuchado', 'Sigue una canción o cuento breve', 'Identifica personajes o lugares'], 'Después de escuchar juntos una canción en inglés, ¿puede {{name}} decir de qué se trataba?', [1]),
+ ('identificar_escuchado', 'C', 'Tema, datos y sonidos al escuchar', 'Identificar en lo escuchado el tema, información sobre personas, lugares y tiempo, vocabulario temático y sonidos del inglés', ['Dice el tema de un audio', 'Reconoce palabras clave', 'Distingue sonidos del inglés'], '¿Reconoce {{name}} palabras conocidas cuando escucha inglés en una canción o video?', [2]),
+ ('estrategias_escucha', 'P', 'Estrategias para escuchar', 'Usar estrategias para comprender audios y videos: predecir con conocimientos previos, usar claves del contexto y visualizar', ['Predice el tema por las imágenes', 'Usa claves como lugar y hablantes', 'Escucha más de una vez con propósito'], 'Antes de ver un video en inglés, ¿puede {{name}} adivinar de qué tratará mirando las imágenes?', [3]),
+ ('reaccionar_textos', 'P', 'Reaccionar a lo escuchado y leído', 'Reaccionar a textos en inglés escuchados o leídos expresando preferencias o conectándolos con su experiencia, de forma oral, escrita o con dibujos', ['Dice si le gustó y por qué', 'Conecta con su experiencia', 'Responde con un dibujo o frase'], '¿Puede {{name}} decir en inglés si le gustó una canción, por ejemplo “I like it”?', [4, 8]),
+ ('leer_no_literario', 'C', 'Leer textos informativos simples', 'Leer y comprender textos no literarios simples con palabras frecuentes, repeticiones y mucho apoyo visual', ['Lee un texto breve con imágenes', 'Encuentra información', 'Reconoce palabras frecuentes'], '¿Puede {{name}} leer un cartel o aviso simple en inglés y decir qué dice?', [5]),
+ ('leer_funcionales', 'C', 'Leer notas, invitaciones, menús y recetas', 'Leer textos como notas, postales, invitaciones, menús, recetas e instrucciones, identificando su propósito e información', ['Identifica el propósito', 'Extrae información específica', 'Reconoce expresiones comunes'], 'Con un menú en inglés, ¿puede {{name}} encontrar qué comida hay?', [6]),
+ ('leer_literario', 'C', 'Leer rimas, canciones y cuentos', 'Leer textos literarios simples en inglés como rimas, canciones y cuentos, identificando tema, personajes y lugares', ['Identifica personajes', 'Dice el tema', 'Lee con apoyo visual'], '¿Puede {{name}} leer un cuento corto en inglés con dibujos y contarte de qué trata?', [7]),
+ ('estrategias_lectura', 'P', 'Estrategias de lectura en inglés', 'Usar estrategias antes, durante y después de leer: predecir, usar títulos e ilustraciones, releer y recontar', ['Predice con títulos e imágenes', 'Usa organizadores del texto', 'Reconta con sus palabras'], 'Antes de leer algo en inglés, ¿mira {{name}} el título y las imágenes para adivinar de qué trata?', [9]),
+ ('sonidos_ingles', 'P', 'Reproducir sonidos del inglés', 'Reproducir y producir monólogos, canciones, rimas y diálogos para familiarizarse con los sonidos del inglés', ['Canta una canción en inglés', 'Repite rimas', 'Imita la pronunciación'], '¿Puede {{name}} cantarte una canción en inglés que aprendió en el colegio?', [10]),
+ ('expresion_oral', 'P', 'Expresarse oralmente sobre temas del año', 'Expresarse oralmente en diálogos, presentaciones o actividades grupales, con apoyo visual, sobre los temas del año', ['Presenta un tema breve', 'Participa en actividades grupales', 'Usa apoyo visual'], '¿Puede {{name}} presentarse en inglés diciendo su nombre, edad y lo que le gusta?', [11]),
+ ('dialogos_funciones', 'P', 'Diálogos: saludar, pedir y agradecer', 'Participar en diálogos para saludar y despedirse, dar instrucciones, agradecer, disculparse, pedir permiso y otras funciones del nivel', ['Saluda y se despide en inglés', 'Pide permiso', 'Da y sigue instrucciones simples'], '¿Puede {{name}} decir en inglés “gracias”, “perdón” y “¿puedo ir al baño?”?', [12]),
+ ('vocabulario', 'P', 'Vocabulario del nivel', 'Demostrar conocimiento y uso del vocabulario temático, palabras frecuentes y expresiones comunes del nivel', ['Nombra objetos de temas del año', 'Usa expresiones como “Excuse me”', 'Pregunta “How old are you?”'], '¿Puede {{name}} nombrar en inglés diez objetos de la casa?', [13]),
+ ('escribir_modelo', 'P', 'Escribir con un modelo', 'Completar y escribir, siguiendo un modelo y con apoyo visual, textos como postales, mini libros, listas de compras, rimas y tiras cómicas', ['Escribe una postal breve', 'Completa una tira cómica', 'Hace una lista de compras'], '¿Puede {{name}} escribir una lista de compras en inglés?', [14]),
+ ('escribir_funciones', 'P', 'Escribir para describir y expresar gustos', 'Escribir para describir acciones cotidianas, expresar gustos, indicar cantidades y otras funciones del nivel', ['Escribe “I like / I don’t like”', 'Describe su rutina', 'Indica cantidades con “there is / there are”'], '¿Puede {{name}} escribir en inglés dos cosas que le gustan y una que no?', [15]),
+ ('proceso_escritura', 'P', 'Proceso de escritura en inglés', 'Usar los pasos de organizar, escribir, corregir y publicar, con diccionario en línea y procesador de texto, para escribir oraciones y párrafos breves', ['Organiza ideas', 'Corrige con diccionario en línea', 'Publica su texto'], '¿Usa {{name}} un diccionario en línea para revisar palabras en inglés?', [16]),
+]
+E5 = [
+ ('in5_identificar_escuchado', 'in5_escuchar_explicito', 'h', 'Identificar detalles exige comprender lo general'),
+ ('in5_estrategias_escucha', 'in5_escuchar_explicito', 's', 'Las estrategias apoyan la comprensión auditiva'),
+ ('in5_reaccionar_textos', 'in5_escuchar_explicito', 'h', 'Reaccionar requiere comprender lo escuchado'),
+ ('in5_reaccionar_textos', 'in5_leer_literario', 's', 'También reacciona a lo leído'),
+ ('in5_leer_no_literario', 'le4_textos_no_literarios', 's', 'Leer textos informativos ya se domina en la lengua materna'),
+ ('in5_leer_funcionales', 'in5_leer_no_literario', 'h', 'Aplica la lectura a formatos cotidianos'),
+ ('in5_leer_funcionales', 'in5_vocabulario', 's', 'Requiere vocabulario temático'),
+ ('in5_leer_literario', 'in5_sonidos_ingles', 's', 'Rimas y canciones se apoyan en los sonidos'),
+ ('in5_estrategias_lectura', 'le4_estrategias_comprension', 's', 'Las estrategias de lectura se transfieren del castellano'),
+ ('in5_estrategias_lectura', 'in5_leer_no_literario', 's', 'Se aplican a los textos del nivel'),
+ ('in5_expresion_oral', 'in5_vocabulario', 'h', 'Expresarse requiere vocabulario'),
+ ('in5_expresion_oral', 'in5_sonidos_ingles', 's', 'Pronunciar con claridad'),
+ ('in5_dialogos_funciones', 'in5_vocabulario', 'h', 'Las funciones usan expresiones del nivel'),
+ ('in5_escribir_modelo', 'in5_vocabulario', 'h', 'Escribir requiere vocabulario'),
+ ('in5_escribir_modelo', 'le4_textos_funcionales', 's', 'Conoce estos formatos en castellano'),
+ ('in5_escribir_funciones', 'in5_escribir_modelo', 'h', 'Pasa de completar a escribir con propósito'),
+ ('in5_proceso_escritura', 'in5_escribir_funciones', 'h', 'Aplica el proceso a sus textos'),
+ ('in5_proceso_escritura', 'le4_revisar_editar', 's', 'El proceso de escritura se aprendió en Lenguaje'),
+]
+T6 = [
+ ('escuchar_explicito', 'C', 'Comprender información explícita al escuchar', 'Escuchar y comprender información explícita en textos simples en inglés, literarios y no literarios, sobre los temas del año', ['Responde preguntas sobre un audio', 'Sigue relatos breves', 'Identifica información clave'], '¿Puede {{name}} entender lo principal de un video corto en inglés?', [1]),
+ ('identificar_escuchado', 'C', 'Personas, lugares, tiempo y acciones', 'Identificar en lo escuchado tema, ideas generales, información sobre personas, lugares, tiempo y acciones, y sonidos del inglés', ['Identifica acciones en un audio', 'Reconoce vocabulario temático', 'Distingue sonidos'], '¿Puede {{name}} decir qué estaban haciendo las personas en un audio en inglés?', [2]),
+ ('estrategias_escucha', 'P', 'Estrategias de escucha', 'Usar estrategias para comprender audios y videos: predecir, usar claves contextuales y visualizar', ['Predice', 'Usa claves', 'Visualiza'], '¿Usa {{name}} las imágenes y el contexto para entender videos en inglés?', [3]),
+ ('reaccionar_textos', 'P', 'Opinar sobre lo escuchado y leído', 'Reaccionar a textos escuchados o leídos expresando opiniones y sentimientos o conectándolos con su experiencia, de forma oral o escrita', ['Expresa opiniones', 'Expresa sentimientos', 'Conecta con su experiencia'], '¿Puede {{name}} decir en inglés qué sintió con una historia, por ejemplo “It was funny”?', [4, 8]),
+ ('leer_no_literario', 'C', 'Leer textos informativos', 'Leer y comprender textos no literarios simples con palabras frecuentes y apoyo visual', ['Lee textos informativos breves', 'Encuentra información', 'Usa el apoyo visual'], '¿Puede {{name}} leer un afiche en inglés y explicarte la información?', [5]),
+ ('leer_funcionales', 'C', 'Leer avisos, emails y diálogos', 'Leer textos como notas, invitaciones, recetas, instrucciones, avisos publicitarios, emails y diálogos, identificando propósito e información', ['Identifica el propósito', 'Extrae información', 'Reconoce expresiones'], '¿Puede {{name}} leer una invitación en inglés y decir cuándo y dónde es?', [6]),
+ ('leer_literario', 'C', 'Leer poemas, tiras cómicas y cuentos', 'Leer textos literarios simples como rimas, poemas, tiras cómicas y cuentos, identificando tema, personajes y secuencia', ['Identifica personajes', 'Ordena la secuencia', 'Dice el tema'], '¿Puede {{name}} leer una tira cómica en inglés y explicar el chiste?', [7]),
+ ('estrategias_lectura', 'P', 'Estrategias de lectura', 'Usar estrategias antes, durante y después de leer en formato digital o impreso', ['Predice', 'Usa organizadores', 'Reconta'], '¿Relee {{name}} cuando no entiende algo en inglés?', [9]),
+ ('sonidos_ingles', 'P', 'Sonidos del inglés', 'Reproducir y producir monólogos, canciones, poemas, adivinanzas y diálogos para familiarizarse con sonidos como ch/sh', ['Distingue ch y sh', 'Recita un poema en inglés', 'Dice adivinanzas'], '¿Puede {{name}} decir en inglés “chair” y “share” y notar la diferencia?', [10]),
+ ('expresion_oral', 'P', 'Expresión oral', 'Expresarse oralmente en diálogos, presentaciones o actividades grupales con apoyo visual o digital', ['Presenta un tema', 'Dialoga', 'Usa apoyo digital'], '¿Puede {{name}} describir su colegio en inglés en unas frases?', [11]),
+ ('dialogos_funciones', 'P', 'Diálogos: habilidad, posición e indicaciones', 'Participar en diálogos para expresar habilidad (I can / can’t), describir posición, dar indicaciones y otras funciones del nivel', ['Dice qué puede y no puede hacer', 'Da indicaciones', 'Describe ubicación'], '¿Puede {{name}} decir en inglés dos cosas que sabe hacer y una que no?', [12]),
+ ('vocabulario', 'P', 'Vocabulario del nivel', 'Demostrar conocimiento y uso del vocabulario temático, palabras frecuentes y expresiones del nivel', ['Usa vocabulario temático', 'Usa expresiones comunes', 'Amplía su vocabulario'], '¿Puede {{name}} nombrar en inglés diez animales o comidas?', [13]),
+ ('escribir_modelo', 'P', 'Escribir emails, postales e invitaciones', 'Escribir con un modelo y apoyo visual textos como email, postal, agenda, invitación, cuentos, rimas y tiras cómicas', ['Escribe un email breve', 'Escribe una invitación', 'Crea una tira cómica'], '¿Puede {{name}} escribir un email corto en inglés a un amigo?', [14]),
+ ('escribir_funciones', 'P', 'Escribir para indicar posición y describir personas', 'Escribir para indicar posición, describir personas por su personalidad o estado y otras funciones del nivel', ['Describe a una persona', 'Indica posición', 'Usa las estructuras del nivel'], '¿Puede {{name}} escribir en inglés cómo es su mejor amigo?', [15]),
+ ('proceso_escritura', 'P', 'Proceso de escritura', 'Usar el proceso de escritura con diccionario en línea y procesador de texto para escribir oraciones y párrafos', ['Planifica', 'Corrige', 'Publica'], '¿Revisa {{name}} lo que escribe en inglés antes de entregarlo?', [16]),
+]
+E6 = [(f'in6_{a}', f'in5_{a}', 'h', 'Profundiza la misma habilidad con textos y funciones del nivel') for a in
+ ['escuchar_explicito', 'identificar_escuchado', 'estrategias_escucha', 'reaccionar_textos', 'leer_no_literario', 'leer_funcionales',
+  'leer_literario', 'estrategias_lectura', 'sonidos_ingles', 'expresion_oral', 'dialogos_funciones', 'vocabulario',
+  'escribir_modelo', 'escribir_funciones', 'proceso_escritura']] + [
+ ('in6_dialogos_funciones', 'in6_vocabulario', 's', 'Las funciones usan vocabulario del nivel'),
+ ('in6_escribir_funciones', 'in6_escribir_modelo', 's', 'Escribir con propósito parte de seguir modelos'),
+ ('in6_reaccionar_textos', 'in6_leer_literario', 's', 'Opina sobre lo que lee'),
+]
+_lib.add('in5_', T5, E5)
+_lib.add('in6_', T6, E6)
