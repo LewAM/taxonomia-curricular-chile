@@ -1,7 +1,7 @@
 {
   "version": "pilot-v0.1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 653,
+  "edgeCount": 799,
   "dependencies": [
     {
       "topicId": "ma1_conteo_1en1_100",
@@ -3920,6 +3920,882 @@
       "prerequisiteId": "cn4_placas_tectonicas",
       "strength": "soft",
       "reason": "Ambos cambian la superficie de la Tierra"
+    },
+    {
+      "topicId": "hi1_calendario",
+      "prerequisiteId": "ma1_secuencia_temporal",
+      "strength": "soft",
+      "reason": "Días y meses ya se nombraron en Matemática"
+    },
+    {
+      "topicId": "hi1_ubicacion_temporal",
+      "prerequisiteId": "hi1_calendario",
+      "strength": "soft",
+      "reason": "Ubicarse en el tiempo usa el calendario"
+    },
+    {
+      "topicId": "hi1_historia_familiar",
+      "prerequisiteId": "hi1_ubicacion_temporal",
+      "strength": "hard",
+      "reason": "La historia familiar ordena hechos en el tiempo"
+    },
+    {
+      "topicId": "hi1_historia_familiar",
+      "prerequisiteId": "hi1_identidad_personal",
+      "strength": "soft",
+      "reason": "Parte de conocerse a sí mismo"
+    },
+    {
+      "topicId": "hi1_historia_familiar",
+      "prerequisiteId": "le1_textos_orales",
+      "strength": "soft",
+      "reason": "Formular preguntas y comprender relatos orales"
+    },
+    {
+      "topicId": "hi1_expresiones_culturales",
+      "prerequisiteId": "hi1_simbolos_patrios",
+      "strength": "soft",
+      "reason": "Ambos son parte de la cultura compartida"
+    },
+    {
+      "topicId": "hi1_chile_mapa",
+      "prerequisiteId": "hi1_mapas_planos",
+      "strength": "hard",
+      "reason": "Ubicar Chile exige saber qué representa un mapa"
+    },
+    {
+      "topicId": "hi1_paisajes_locales",
+      "prerequisiteId": "ma1_posicion_espacial",
+      "strength": "soft",
+      "reason": "Describir ubicaciones relativas se aprende en Matemática"
+    },
+    {
+      "topicId": "hi1_ninos_mundo",
+      "prerequisiteId": "hi1_chile_mapa",
+      "strength": "soft",
+      "reason": "Ubicar otros países parte de ubicar Chile"
+    },
+    {
+      "topicId": "hi1_normas_convivencia",
+      "prerequisiteId": "hi1_actitudes_ciudadanas",
+      "strength": "soft",
+      "reason": "Las normas expresan el respeto a los demás"
+    },
+    {
+      "topicId": "hi1_trabajos",
+      "prerequisiteId": "hi1_paisajes_locales",
+      "strength": "soft",
+      "reason": "Los trabajos se relacionan con el entorno local"
+    },
+    {
+      "topicId": "hi2_pueblos_precolombinos",
+      "prerequisiteId": "hi1_ubicacion_temporal",
+      "strength": "soft",
+      "reason": "Situar a los pueblos en el pasado usa nociones de tiempo"
+    },
+    {
+      "topicId": "hi2_pueblos_hoy",
+      "prerequisiteId": "hi2_pueblos_precolombinos",
+      "strength": "hard",
+      "reason": "Comparar exige conocer el período precolombino"
+    },
+    {
+      "topicId": "hi2_aportes_mestizaje",
+      "prerequisiteId": "hi2_pueblos_precolombinos",
+      "strength": "hard",
+      "reason": "Reconocer aportes indígenas parte de conocer sus culturas"
+    },
+    {
+      "topicId": "hi2_inmigrantes",
+      "prerequisiteId": "hi2_aportes_mestizaje",
+      "strength": "soft",
+      "reason": "Amplía la idea de diversidad cultural"
+    },
+    {
+      "topicId": "hi2_patrimonio_cultural",
+      "prerequisiteId": "hi1_expresiones_culturales",
+      "strength": "hard",
+      "reason": "Las tradiciones son parte del patrimonio"
+    },
+    {
+      "topicId": "hi2_planos",
+      "prerequisiteId": "hi1_mapas_planos",
+      "strength": "hard",
+      "reason": "Pasa de reconocer planos a dibujarlos"
+    },
+    {
+      "topicId": "hi2_planos",
+      "prerequisiteId": "ma2_derecha_izquierda",
+      "strength": "soft",
+      "reason": "La posición relativa se aprende en Matemática"
+    },
+    {
+      "topicId": "hi2_ubicar_chile_america",
+      "prerequisiteId": "hi1_chile_mapa",
+      "strength": "hard",
+      "reason": "Amplía la ubicación a América del Sur"
+    },
+    {
+      "topicId": "hi2_paisajes_zonas",
+      "prerequisiteId": "hi1_paisajes_locales",
+      "strength": "hard",
+      "reason": "Amplía la descripción de paisajes a todo Chile"
+    },
+    {
+      "topicId": "hi2_paisajes_zonas",
+      "prerequisiteId": "hi2_ubicar_chile_america",
+      "strength": "soft",
+      "reason": "Las zonas se ubican en el mapa"
+    },
+    {
+      "topicId": "hi2_patrimonio_natural",
+      "prerequisiteId": "hi2_paisajes_zonas",
+      "strength": "soft",
+      "reason": "Los paisajes son parte del patrimonio natural"
+    },
+    {
+      "topicId": "hi2_patrimonio_natural",
+      "prerequisiteId": "cn1_flora_fauna_chile",
+      "strength": "soft",
+      "reason": "La flora y fauna chilenas se estudian en Ciencias"
+    },
+    {
+      "topicId": "hi2_mapa_pueblos",
+      "prerequisiteId": "hi2_pueblos_precolombinos",
+      "strength": "hard",
+      "reason": "Ubicar a los pueblos que ya conoce"
+    },
+    {
+      "topicId": "hi2_mapa_pueblos",
+      "prerequisiteId": "hi2_ubicar_chile_america",
+      "strength": "hard",
+      "reason": "Usa la ubicación en mapas de Chile"
+    },
+    {
+      "topicId": "hi2_geografia_recursos_pueblos",
+      "prerequisiteId": "hi2_mapa_pueblos",
+      "strength": "hard",
+      "reason": "Relaciona la ubicación con el medio natural"
+    },
+    {
+      "topicId": "hi2_geografia_recursos_pueblos",
+      "prerequisiteId": "hi2_paisajes_zonas",
+      "strength": "soft",
+      "reason": "Cada zona tiene su clima y vegetación"
+    },
+    {
+      "topicId": "hi2_respeto_responsabilidad",
+      "prerequisiteId": "hi1_actitudes_ciudadanas",
+      "strength": "hard",
+      "reason": "Profundiza el respeto y la responsabilidad"
+    },
+    {
+      "topicId": "hi2_honestidad",
+      "prerequisiteId": "hi1_actitudes_ciudadanas",
+      "strength": "soft",
+      "reason": "La honestidad es otra virtud ciudadana"
+    },
+    {
+      "topicId": "hi2_normas_seguridad",
+      "prerequisiteId": "hi1_normas_convivencia",
+      "strength": "hard",
+      "reason": "Amplía las normas de seguridad"
+    },
+    {
+      "topicId": "hi2_servicios_comunidad",
+      "prerequisiteId": "hi1_instituciones_comunidad",
+      "strength": "hard",
+      "reason": "Amplía a otros servicios"
+    },
+    {
+      "topicId": "hi2_espacios_publicos",
+      "prerequisiteId": "hi2_respeto_responsabilidad",
+      "strength": "soft",
+      "reason": "Cuidar lo público es una forma de respeto"
+    },
+    {
+      "topicId": "hi3_grecia",
+      "prerequisiteId": "hi1_ubicacion_temporal",
+      "strength": "soft",
+      "reason": "Situar a Grecia en el tiempo usa nociones temporales"
+    },
+    {
+      "topicId": "hi3_roma",
+      "prerequisiteId": "hi3_grecia",
+      "strength": "soft",
+      "reason": "Roma recibió parte del legado griego"
+    },
+    {
+      "topicId": "hi3_necesidades_culturas",
+      "prerequisiteId": "hi3_grecia",
+      "strength": "hard",
+      "reason": "Usa ejemplos de la vida griega"
+    },
+    {
+      "topicId": "hi3_necesidades_culturas",
+      "prerequisiteId": "hi3_roma",
+      "strength": "hard",
+      "reason": "Usa ejemplos de la vida romana"
+    },
+    {
+      "topicId": "hi3_necesidades_culturas",
+      "prerequisiteId": "hi2_geografia_recursos_pueblos",
+      "strength": "soft",
+      "reason": "Ya comparó cómo los pueblos originarios usaron sus recursos"
+    },
+    {
+      "topicId": "hi3_comparar_antiguedad",
+      "prerequisiteId": "hi3_grecia",
+      "strength": "soft",
+      "reason": "Compara con la vida griega"
+    },
+    {
+      "topicId": "hi3_comparar_antiguedad",
+      "prerequisiteId": "hi3_roma",
+      "strength": "soft",
+      "reason": "Compara con la vida romana"
+    },
+    {
+      "topicId": "hi3_investigar_antiguedad",
+      "prerequisiteId": "le3_biblioteca_investigacion",
+      "strength": "hard",
+      "reason": "Buscar información en varias fuentes se aprende en Lenguaje"
+    },
+    {
+      "topicId": "hi3_investigar_antiguedad",
+      "prerequisiteId": "hi3_grecia",
+      "strength": "soft",
+      "reason": "Investiga sobre las civilizaciones estudiadas"
+    },
+    {
+      "topicId": "hi3_cuadricula_cardinales",
+      "prerequisiteId": "hi2_planos",
+      "strength": "hard",
+      "reason": "Formaliza la ubicación en planos"
+    },
+    {
+      "topicId": "hi3_cuadricula_cardinales",
+      "prerequisiteId": "ma3_cuadricula",
+      "strength": "soft",
+      "reason": "La cuadrícula se trabaja también en Matemática"
+    },
+    {
+      "topicId": "hi3_lineas_imaginarias",
+      "prerequisiteId": "hi2_ubicar_chile_america",
+      "strength": "hard",
+      "reason": "Amplía la ubicación al planeta completo"
+    },
+    {
+      "topicId": "hi3_zonas_climaticas",
+      "prerequisiteId": "hi3_lineas_imaginarias",
+      "strength": "hard",
+      "reason": "Las zonas climáticas se ubican respecto del Ecuador"
+    },
+    {
+      "topicId": "hi3_zonas_climaticas",
+      "prerequisiteId": "cn2_tiempo_estaciones",
+      "strength": "soft",
+      "reason": "Clima y estaciones se estudian en Ciencias"
+    },
+    {
+      "topicId": "hi3_entorno_civilizaciones",
+      "prerequisiteId": "hi3_lineas_imaginarias",
+      "strength": "soft",
+      "reason": "Ubicar en el mapa del mundo"
+    },
+    {
+      "topicId": "hi3_entorno_civilizaciones",
+      "prerequisiteId": "hi3_grecia",
+      "strength": "soft",
+      "reason": "Caracteriza el entorno de una civilización conocida"
+    },
+    {
+      "topicId": "hi3_factores_geograficos",
+      "prerequisiteId": "hi3_entorno_civilizaciones",
+      "strength": "hard",
+      "reason": "Relaciona el entorno con el desarrollo"
+    },
+    {
+      "topicId": "hi3_factores_geograficos",
+      "prerequisiteId": "hi3_zonas_climaticas",
+      "strength": "soft",
+      "reason": "El clima es un factor geográfico"
+    },
+    {
+      "topicId": "hi3_deberes",
+      "prerequisiteId": "hi2_respeto_responsabilidad",
+      "strength": "soft",
+      "reason": "La responsabilidad se traduce en deberes"
+    },
+    {
+      "topicId": "hi3_valores_ciudadanos",
+      "prerequisiteId": "hi2_respeto_responsabilidad",
+      "strength": "hard",
+      "reason": "Amplía el respeto a la tolerancia"
+    },
+    {
+      "topicId": "hi3_honestidad",
+      "prerequisiteId": "hi2_honestidad",
+      "strength": "hard",
+      "reason": "Consolida la honestidad"
+    },
+    {
+      "topicId": "hi3_derechos_nino",
+      "prerequisiteId": "hi2_normas_seguridad",
+      "strength": "soft",
+      "reason": "El cuidado de los niños es también un tema de normas"
+    },
+    {
+      "topicId": "hi3_instituciones",
+      "prerequisiteId": "hi2_servicios_comunidad",
+      "strength": "hard",
+      "reason": "Profundiza en instituciones"
+    },
+    {
+      "topicId": "hi3_participacion",
+      "prerequisiteId": "hi3_deberes",
+      "strength": "soft",
+      "reason": "Participar implica asumir compromisos"
+    },
+    {
+      "topicId": "hi4_mayas",
+      "prerequisiteId": "hi2_pueblos_precolombinos",
+      "strength": "soft",
+      "reason": "Amplía el estudio de pueblos precolombinos a América"
+    },
+    {
+      "topicId": "hi4_aztecas",
+      "prerequisiteId": "hi2_pueblos_precolombinos",
+      "strength": "soft",
+      "reason": "Amplía el estudio de pueblos precolombinos"
+    },
+    {
+      "topicId": "hi4_incas",
+      "prerequisiteId": "hi2_pueblos_precolombinos",
+      "strength": "soft",
+      "reason": "Los incas llegaron al norte de Chile"
+    },
+    {
+      "topicId": "hi4_comparar_civilizaciones",
+      "prerequisiteId": "hi4_mayas",
+      "strength": "hard",
+      "reason": "Compara civilizaciones que conoce"
+    },
+    {
+      "topicId": "hi4_comparar_civilizaciones",
+      "prerequisiteId": "hi4_aztecas",
+      "strength": "hard",
+      "reason": "Compara civilizaciones que conoce"
+    },
+    {
+      "topicId": "hi4_comparar_civilizaciones",
+      "prerequisiteId": "hi4_incas",
+      "strength": "hard",
+      "reason": "Compara civilizaciones que conoce"
+    },
+    {
+      "topicId": "hi4_comparar_civilizaciones",
+      "prerequisiteId": "hi3_necesidades_culturas",
+      "strength": "soft",
+      "reason": "Ya comparó cómo culturas resolvieron necesidades"
+    },
+    {
+      "topicId": "hi4_indigenas_presente",
+      "prerequisiteId": "hi2_pueblos_hoy",
+      "strength": "hard",
+      "reason": "Amplía el estudio de pueblos indígenas actuales"
+    },
+    {
+      "topicId": "hi4_indigenas_presente",
+      "prerequisiteId": "le4_biblioteca_investigacion",
+      "strength": "soft",
+      "reason": "Investigar en diversas fuentes"
+    },
+    {
+      "topicId": "hi4_coordenadas_geograficas",
+      "prerequisiteId": "hi3_lineas_imaginarias",
+      "strength": "hard",
+      "reason": "Paralelos y meridianos parten del Ecuador"
+    },
+    {
+      "topicId": "hi4_coordenadas_geograficas",
+      "prerequisiteId": "hi3_cuadricula_cardinales",
+      "strength": "hard",
+      "reason": "Las coordenadas formalizan la cuadrícula"
+    },
+    {
+      "topicId": "hi4_recursos_naturales",
+      "prerequisiteId": "cn3_reciclaje",
+      "strength": "soft",
+      "reason": "El uso responsable de recursos se trabaja en Ciencias"
+    },
+    {
+      "topicId": "hi4_paisajes_america",
+      "prerequisiteId": "hi3_zonas_climaticas",
+      "strength": "hard",
+      "reason": "Usa las zonas climáticas para describir América"
+    },
+    {
+      "topicId": "hi4_recursos_america",
+      "prerequisiteId": "hi4_recursos_naturales",
+      "strength": "hard",
+      "reason": "Ubica recursos que sabe clasificar"
+    },
+    {
+      "topicId": "hi4_recursos_america",
+      "prerequisiteId": "hi4_paisajes_america",
+      "strength": "soft",
+      "reason": "Los recursos se distribuyen por paisajes"
+    },
+    {
+      "topicId": "hi4_adaptacion_paisajes",
+      "prerequisiteId": "hi4_paisajes_america",
+      "strength": "hard",
+      "reason": "Compara paisajes que conoce"
+    },
+    {
+      "topicId": "hi4_adaptacion_paisajes",
+      "prerequisiteId": "hi2_paisajes_zonas",
+      "strength": "soft",
+      "reason": "Conoce los paisajes de su región"
+    },
+    {
+      "topicId": "hi4_autoridades",
+      "prerequisiteId": "hi3_instituciones",
+      "strength": "soft",
+      "reason": "Amplía el conocimiento de instituciones"
+    },
+    {
+      "topicId": "hi4_derechos",
+      "prerequisiteId": "hi3_derechos_nino",
+      "strength": "hard",
+      "reason": "Aplica los derechos a la vida diaria"
+    },
+    {
+      "topicId": "hi4_honestidad",
+      "prerequisiteId": "hi3_honestidad",
+      "strength": "hard",
+      "reason": "Agrega evitar la copia y el plagio"
+    },
+    {
+      "topicId": "hi4_no_discriminacion",
+      "prerequisiteId": "hi3_valores_ciudadanos",
+      "strength": "hard",
+      "reason": "El respeto se extiende a no discriminar"
+    },
+    {
+      "topicId": "hi4_directiva_curso",
+      "prerequisiteId": "hi3_participacion",
+      "strength": "hard",
+      "reason": "Participar incluye elegir representantes"
+    },
+    {
+      "topicId": "hi4_directiva_curso",
+      "prerequisiteId": "hi4_autoridades",
+      "strength": "soft",
+      "reason": "La directiva funciona como una pequeña democracia"
+    },
+    {
+      "topicId": "hi4_resolver_conflictos",
+      "prerequisiteId": "hi3_valores_ciudadanos",
+      "strength": "soft",
+      "reason": "Resolver conflictos exige tolerancia"
+    },
+    {
+      "topicId": "hi4_resolver_conflictos",
+      "prerequisiteId": "le4_conversacion",
+      "strength": "soft",
+      "reason": "Dialogar fundamentando se trabaja en Lenguaje"
+    },
+    {
+      "topicId": "hi4_proyecto_escolar",
+      "prerequisiteId": "hi3_participacion",
+      "strength": "hard",
+      "reason": "Organiza la participación en un proyecto"
+    },
+    {
+      "topicId": "hi4_argumentar",
+      "prerequisiteId": "le4_conversacion",
+      "strength": "hard",
+      "reason": "Fundamentar opiniones se aprende en Lenguaje"
+    },
+    {
+      "topicId": "hi5_viajes_descubrimiento",
+      "prerequisiteId": "hi4_coordenadas_geograficas",
+      "strength": "soft",
+      "reason": "Las rutas se trazan en mapas con coordenadas"
+    },
+    {
+      "topicId": "hi5_conquista",
+      "prerequisiteId": "hi5_viajes_descubrimiento",
+      "strength": "hard",
+      "reason": "La conquista sigue a los viajes de descubrimiento"
+    },
+    {
+      "topicId": "hi5_conquista",
+      "prerequisiteId": "hi4_incas",
+      "strength": "soft",
+      "reason": "Los españoles encontraron civilizaciones como la inca"
+    },
+    {
+      "topicId": "hi5_impacto_conquista",
+      "prerequisiteId": "hi5_conquista",
+      "strength": "hard",
+      "reason": "Analiza consecuencias del proceso"
+    },
+    {
+      "topicId": "hi5_efectos_indigenas",
+      "prerequisiteId": "hi5_impacto_conquista",
+      "strength": "hard",
+      "reason": "Profundiza en los efectos sobre los pueblos indígenas"
+    },
+    {
+      "topicId": "hi5_efectos_indigenas",
+      "prerequisiteId": "le5_evaluar_fuentes",
+      "strength": "soft",
+      "reason": "Investigar con fuentes exige evaluarlas"
+    },
+    {
+      "topicId": "hi5_vida_colonial",
+      "prerequisiteId": "hi5_conquista",
+      "strength": "hard",
+      "reason": "La Colonia sucede a la conquista"
+    },
+    {
+      "topicId": "hi5_aspectos_colonia",
+      "prerequisiteId": "hi5_vida_colonial",
+      "strength": "hard",
+      "reason": "Explica rasgos de la vida colonial"
+    },
+    {
+      "topicId": "hi5_aspectos_colonia",
+      "prerequisiteId": "hi2_aportes_mestizaje",
+      "strength": "soft",
+      "reason": "Retoma el mestizaje visto en 2°"
+    },
+    {
+      "topicId": "hi5_espanoles_mapuche",
+      "prerequisiteId": "hi5_conquista",
+      "strength": "hard",
+      "reason": "Las relaciones surgen de la conquista"
+    },
+    {
+      "topicId": "hi5_espanoles_mapuche",
+      "prerequisiteId": "hi2_pueblos_precolombinos",
+      "strength": "soft",
+      "reason": "Conoce la cultura mapuche"
+    },
+    {
+      "topicId": "hi5_patrimonio_colonial",
+      "prerequisiteId": "hi5_vida_colonial",
+      "strength": "hard",
+      "reason": "Reconoce lo que queda de la Colonia"
+    },
+    {
+      "topicId": "hi5_patrimonio_colonial",
+      "prerequisiteId": "hi2_patrimonio_cultural",
+      "strength": "soft",
+      "reason": "Aplica la idea de patrimonio"
+    },
+    {
+      "topicId": "hi5_zonas_chile",
+      "prerequisiteId": "hi2_paisajes_zonas",
+      "strength": "hard",
+      "reason": "Profundiza las zonas norte, centro y sur"
+    },
+    {
+      "topicId": "hi5_recursos_chile",
+      "prerequisiteId": "hi4_recursos_naturales",
+      "strength": "hard",
+      "reason": "Aplica la clasificación de recursos a Chile"
+    },
+    {
+      "topicId": "hi5_recursos_chile",
+      "prerequisiteId": "hi5_zonas_chile",
+      "strength": "soft",
+      "reason": "Los recursos se distribuyen por zonas"
+    },
+    {
+      "topicId": "hi5_trabajo_recursos",
+      "prerequisiteId": "hi5_recursos_chile",
+      "strength": "hard",
+      "reason": "Analiza el valor de recursos que conoce"
+    },
+    {
+      "topicId": "hi5_riesgos_naturales",
+      "prerequisiteId": "cn4_prevencion_riesgos",
+      "strength": "hard",
+      "reason": "La cultura preventiva se estudia en Ciencias"
+    },
+    {
+      "topicId": "hi5_riesgos_naturales",
+      "prerequisiteId": "hi5_zonas_chile",
+      "strength": "soft",
+      "reason": "Los riesgos dependen de la zona"
+    },
+    {
+      "topicId": "hi5_sujetos_derecho",
+      "prerequisiteId": "hi4_derechos",
+      "strength": "hard",
+      "reason": "Generaliza los derechos a todas las personas"
+    },
+    {
+      "topicId": "hi5_derechos_deberes",
+      "prerequisiteId": "hi5_sujetos_derecho",
+      "strength": "hard",
+      "reason": "Los deberes se derivan de los derechos"
+    },
+    {
+      "topicId": "hi5_esfuerzo_merito",
+      "prerequisiteId": "hi5_derechos_deberes",
+      "strength": "soft",
+      "reason": "Distingue lo que se garantiza de lo que se logra"
+    },
+    {
+      "topicId": "hi5_actitudes_civicas",
+      "prerequisiteId": "hi4_honestidad",
+      "strength": "hard",
+      "reason": "Amplía la honestidad a otras actitudes cívicas"
+    },
+    {
+      "topicId": "hi5_directiva_curso",
+      "prerequisiteId": "hi4_directiva_curso",
+      "strength": "hard",
+      "reason": "Agrega comprender las responsabilidades"
+    },
+    {
+      "topicId": "hi5_proyecto_escolar",
+      "prerequisiteId": "hi4_proyecto_escolar",
+      "strength": "hard",
+      "reason": "Agrega la sostenibilidad"
+    },
+    {
+      "topicId": "hi5_proyecto_escolar",
+      "prerequisiteId": "cn5_ahorro_energia",
+      "strength": "soft",
+      "reason": "El ahorro de energía se estudia en Ciencias"
+    },
+    {
+      "topicId": "hi5_organizarse",
+      "prerequisiteId": "hi5_proyecto_escolar",
+      "strength": "soft",
+      "reason": "Un proyecto es una forma de organizarse"
+    },
+    {
+      "topicId": "hi5_argumentar",
+      "prerequisiteId": "hi4_argumentar",
+      "strength": "hard",
+      "reason": "Agrega evidencia"
+    },
+    {
+      "topicId": "hi5_evaluar_soluciones",
+      "prerequisiteId": "hi4_resolver_conflictos",
+      "strength": "soft",
+      "reason": "Proponer soluciones ya se practicó"
+    },
+    {
+      "topicId": "hi5_informarse",
+      "prerequisiteId": "le5_evaluar_fuentes",
+      "strength": "hard",
+      "reason": "Informarse exige evaluar las fuentes"
+    },
+    {
+      "topicId": "hi6_antecedentes_independencia",
+      "prerequisiteId": "hi5_aspectos_colonia",
+      "strength": "hard",
+      "reason": "La independencia responde a la dependencia colonial"
+    },
+    {
+      "topicId": "hi6_proceso_independencia",
+      "prerequisiteId": "hi6_antecedentes_independencia",
+      "strength": "hard",
+      "reason": "El proceso parte de sus antecedentes"
+    },
+    {
+      "topicId": "hi6_organizacion_republica",
+      "prerequisiteId": "hi6_proceso_independencia",
+      "strength": "hard",
+      "reason": "La república se organiza tras la independencia"
+    },
+    {
+      "topicId": "hi6_cultura_siglo_xix",
+      "prerequisiteId": "hi6_organizacion_republica",
+      "strength": "soft",
+      "reason": "Las instituciones culturales son parte de la nueva república"
+    },
+    {
+      "topicId": "hi6_cultura_siglo_xix",
+      "prerequisiteId": "le6_biblioteca_investigacion",
+      "strength": "soft",
+      "reason": "Investigar comparando fuentes"
+    },
+    {
+      "topicId": "hi6_territorio_siglo_xix",
+      "prerequisiteId": "hi6_organizacion_republica",
+      "strength": "soft",
+      "reason": "El territorio se define durante la república"
+    },
+    {
+      "topicId": "hi6_territorio_siglo_xix",
+      "prerequisiteId": "hi5_espanoles_mapuche",
+      "strength": "soft",
+      "reason": "La ocupación de la Araucanía tiene raíces coloniales"
+    },
+    {
+      "topicId": "hi6_salitre",
+      "prerequisiteId": "hi6_territorio_siglo_xix",
+      "strength": "hard",
+      "reason": "El salitre se explota tras la Guerra del Pacífico"
+    },
+    {
+      "topicId": "hi6_democratizacion",
+      "prerequisiteId": "hi6_salitre",
+      "strength": "soft",
+      "reason": "La cuestión social impulsa cambios del siglo XX"
+    },
+    {
+      "topicId": "hi6_visiones_quiebre",
+      "prerequisiteId": "hi6_democratizacion",
+      "strength": "hard",
+      "reason": "El quiebre se entiende en la historia democrática del siglo XX"
+    },
+    {
+      "topicId": "hi6_visiones_quiebre",
+      "prerequisiteId": "le6_evaluar_fuentes",
+      "strength": "soft",
+      "reason": "Comparar visiones exige evaluar fuentes"
+    },
+    {
+      "topicId": "hi6_cambio_continuidad",
+      "prerequisiteId": "hi6_democratizacion",
+      "strength": "soft",
+      "reason": "Usa ejemplos de toda la historia estudiada"
+    },
+    {
+      "topicId": "hi6_cambio_continuidad",
+      "prerequisiteId": "hi5_vida_colonial",
+      "strength": "soft",
+      "reason": "Compara con la vida colonial"
+    },
+    {
+      "topicId": "hi6_territorio_tricontinental",
+      "prerequisiteId": "hi4_coordenadas_geograficas",
+      "strength": "soft",
+      "reason": "Localizar Chile en el mundo"
+    },
+    {
+      "topicId": "hi6_regiones",
+      "prerequisiteId": "hi5_zonas_chile",
+      "strength": "hard",
+      "reason": "Las regiones se agrupan en zonas"
+    },
+    {
+      "topicId": "hi6_ambientes_naturales",
+      "prerequisiteId": "hi5_zonas_chile",
+      "strength": "hard",
+      "reason": "Profundiza las zonas en ambientes"
+    },
+    {
+      "topicId": "hi6_mi_region",
+      "prerequisiteId": "hi6_regiones",
+      "strength": "hard",
+      "reason": "Aplica la caracterización a su región"
+    },
+    {
+      "topicId": "hi6_desastres_historia",
+      "prerequisiteId": "hi5_riesgos_naturales",
+      "strength": "hard",
+      "reason": "Amplía los riesgos locales a la historia nacional"
+    },
+    {
+      "topicId": "hi6_organizacion_democratica",
+      "prerequisiteId": "hi4_autoridades",
+      "strength": "hard",
+      "reason": "Formaliza la organización política"
+    },
+    {
+      "topicId": "hi6_constitucion",
+      "prerequisiteId": "hi6_organizacion_democratica",
+      "strength": "hard",
+      "reason": "La Constitución define la organización"
+    },
+    {
+      "topicId": "hi6_derechos_sociedad_justa",
+      "prerequisiteId": "hi5_sujetos_derecho",
+      "strength": "hard",
+      "reason": "Profundiza los derechos"
+    },
+    {
+      "topicId": "hi6_derechos_sociedad_justa",
+      "prerequisiteId": "hi6_constitucion",
+      "strength": "soft",
+      "reason": "La Constitución garantiza derechos"
+    },
+    {
+      "topicId": "hi6_deberes_bien_comun",
+      "prerequisiteId": "hi5_derechos_deberes",
+      "strength": "hard",
+      "reason": "Relaciona deberes y bien común"
+    },
+    {
+      "topicId": "hi6_proteger_derechos",
+      "prerequisiteId": "hi6_derechos_sociedad_justa",
+      "strength": "hard",
+      "reason": "Proteger exige conocer los derechos"
+    },
+    {
+      "topicId": "hi6_actitudes_civicas",
+      "prerequisiteId": "hi5_actitudes_civicas",
+      "strength": "hard",
+      "reason": "Consolida actitudes cívicas"
+    },
+    {
+      "topicId": "hi6_trabajo_equipo",
+      "prerequisiteId": "hi5_proyecto_escolar",
+      "strength": "soft",
+      "reason": "Los proyectos requieren trabajo en equipo"
+    },
+    {
+      "topicId": "hi6_elecciones_curso",
+      "prerequisiteId": "hi5_directiva_curso",
+      "strength": "hard",
+      "reason": "Agrega evaluar propuestas"
+    },
+    {
+      "topicId": "hi6_elecciones_curso",
+      "prerequisiteId": "hi6_organizacion_democratica",
+      "strength": "soft",
+      "reason": "Votar se relaciona con la democracia"
+    },
+    {
+      "topicId": "hi6_proyectos_sociales",
+      "prerequisiteId": "hi5_organizarse",
+      "strength": "hard",
+      "reason": "Aplica formas de organización"
+    },
+    {
+      "topicId": "hi6_proyectos_sociales",
+      "prerequisiteId": "ma6_calculadora_problemas",
+      "strength": "soft",
+      "reason": "Un presupuesto usa cálculos"
+    },
+    {
+      "topicId": "hi6_argumentar",
+      "prerequisiteId": "hi5_argumentar",
+      "strength": "hard",
+      "reason": "Agrega contraargumentos"
+    },
+    {
+      "topicId": "hi6_evaluar_soluciones",
+      "prerequisiteId": "hi5_evaluar_soluciones",
+      "strength": "hard",
+      "reason": "Agrega criterios"
+    },
+    {
+      "topicId": "hi6_informarse",
+      "prerequisiteId": "hi5_informarse",
+      "strength": "hard",
+      "reason": "Agrega contrastar fuentes"
     }
   ]
 }

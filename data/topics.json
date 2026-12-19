@@ -1,6 +1,6 @@
 {
   "version": "pilot-v0.1",
-  "topicCount": 425,
+  "topicCount": 538,
   "topics": [
     {
       "id": "ma1_conteo_1en1_20",
@@ -8101,6 +8101,2153 @@
       "assessmentPrompt": "¿Puede {{name}} explicar por qué plantar árboles en un cerro ayuda a evitar la erosión?",
       "standards": [
         "cl-bases-2012:CN06.OA.18"
+      ]
+    },
+    {
+      "id": "hi1_calendario",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Días, meses y año en curso",
+      "description": "Nombrar y ordenar los días de la semana y los meses del año usando calendarios, e identificar el año en curso",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Dice los días de la semana en orden",
+        "Nombra los meses",
+        "Dice en qué año estamos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir los meses del año en orden y en qué mes está su cumpleaños?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.01"
+      ]
+    },
+    {
+      "id": "hi1_ubicacion_temporal",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Antes, después, ayer, hoy y mañana",
+      "description": "Ordenar acontecimientos de su vida usando categorías de tiempo: antes y después, ayer, hoy y mañana, este año y el anterior",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Ordena fotos de su vida",
+        "Usa “antes” y “después” correctamente",
+        "Relata su día en orden"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte qué hizo ayer, qué hace hoy y qué hará mañana?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.02"
+      ]
+    },
+    {
+      "id": "hi1_identidad_personal",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Mi identidad",
+      "description": "Registrar y comunicar elementos de su identidad: nombre, fecha y lugar de nacimiento, gustos, intereses y amigos, reconociendo que es una persona única",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Dice su nombre completo y fecha de nacimiento",
+        "Describe sus gustos",
+        "Reconoce en qué se parece y diferencia de otros"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} presentarse diciendo su nombre, cuándo nació y qué le gusta hacer?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.03"
+      ]
+    },
+    {
+      "id": "hi1_historia_familiar",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "La historia de mi familia",
+      "description": "Obtener y comunicar la historia de su familia, sus costumbres, tradiciones y roles, preguntando a adultos de su entorno",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Entrevista a un familiar",
+        "Describe una tradición familiar",
+        "Comparte un recuerdo familiar"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} preguntarle a un abuelo o abuela cómo era cuando era niño y contarlo después?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.04"
+      ]
+    },
+    {
+      "id": "hi1_simbolos_patrios",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Símbolos patrios y conmemoraciones",
+      "description": "Reconocer la bandera, el escudo y el himno nacional y describir conmemoraciones nacionales como las Fiestas Patrias",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Reconoce la bandera y el escudo",
+        "Canta parte del himno",
+        "Describe cómo se celebran las Fiestas Patrias"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} describir la bandera de Chile y contar cómo se celebran las Fiestas Patrias?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.05"
+      ]
+    },
+    {
+      "id": "hi1_expresiones_culturales",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Tradiciones locales y nacionales",
+      "description": "Conocer expresiones culturales locales y nacionales: comidas, flores y animales típicos, música, juegos y fiestas tradicionales",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra comidas típicas chilenas",
+        "Describe una fiesta local",
+        "Conoce juegos tradicionales"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar una comida típica, un juego tradicional y una fiesta de su región?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.06"
+      ]
+    },
+    {
+      "id": "hi1_personajes_aportes",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Personas que aportaron a Chile",
+      "description": "Conocer la vida de hombres y mujeres que han contribuido a la sociedad chilena en distintos ámbitos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra a una persona que aportó a Chile",
+        "Explica cuál fue su aporte",
+        "Reconoce aportes de hombres y mujeres"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte quién fue Gabriela Mistral o algún otro personaje que conoció en el colegio?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.07"
+      ]
+    },
+    {
+      "id": "hi1_mapas_planos",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Mapas y planos",
+      "description": "Reconocer que los mapas y los planos son formas de representar lugares",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Explica qué muestra un mapa",
+        "Distingue un plano de un dibujo",
+        "Reconoce lugares en un plano simple"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar para qué sirve un mapa?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.08"
+      ]
+    },
+    {
+      "id": "hi1_chile_mapa",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Chile en el mapa",
+      "description": "Identificar a Chile en mapas, con la cordillera de los Andes, el océano Pacífico, Santiago, su región, su capital y su localidad",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Señala Chile en un mapa de América",
+        "Ubica la cordillera y el océano",
+        "Ubica su región"
+      ],
+      "assessmentPrompt": "En un mapa de Chile, ¿puede {{name}} mostrar dónde vive, dónde está Santiago y dónde está la cordillera?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.09"
+      ]
+    },
+    {
+      "id": "hi1_paisajes_locales",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Paisajes de mi entorno",
+      "description": "Observar y describir paisajes de su entorno con vocabulario geográfico (ciudad, pueblo, cordillera, mar, desierto) y ubicación relativa",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe el paisaje cerca de su casa",
+        "Usa palabras geográficas",
+        "Ubica elementos con derecha e izquierda"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} describir el paisaje que ve camino al colegio?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.10"
+      ]
+    },
+    {
+      "id": "hi1_trabajos",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Trabajos de mi familia y localidad",
+      "description": "Identificar trabajos y productos de su familia y su localidad, reconociendo la importancia de todos los trabajos, remunerados y no remunerados",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra trabajos de su localidad",
+        "Explica cómo ayudan a su vida",
+        "Reconoce el trabajo doméstico"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar tres trabajos de su barrio y decir para qué sirven?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.11"
+      ]
+    },
+    {
+      "id": "hi1_ninos_mundo",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Niños en otras partes del mundo",
+      "description": "Conocer cómo viven niños de otros países, ubicarlos en un mapamundi y comparar su idioma, comida, fiestas y costumbres",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Ubica otro país en un globo",
+        "Compara costumbres",
+        "Reconoce semejanzas y diferencias"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte cómo vive un niño de otro país que conoció en un libro o video?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.12"
+      ]
+    },
+    {
+      "id": "hi1_actitudes_ciudadanas",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Respeto, empatía y responsabilidad",
+      "description": "Mostrar en familia, escuela y comunidad actitudes de respeto, empatía y responsabilidad",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Escucha atentamente a otros",
+        "Ayuda a quien lo necesita",
+        "Cumple con sus tareas"
+      ],
+      "assessmentPrompt": "¿Muestra {{name}} empatía cuando alguien está triste o necesita ayuda?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.13"
+      ]
+    },
+    {
+      "id": "hi1_normas_convivencia",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Normas de convivencia y autocuidado",
+      "description": "Explicar y aplicar normas de buena convivencia y de seguridad y autocuidado en la familia, la escuela y la vía pública",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Explica por qué existen las normas",
+        "Cruza la calle de forma segura",
+        "Respeta normas de la sala"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo cruzar la calle de forma segura?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.14"
+      ]
+    },
+    {
+      "id": "hi1_instituciones_comunidad",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Instituciones de la comunidad",
+      "description": "Identificar la labor de la escuela, la municipalidad, el hospital o posta, Carabineros y las personas que trabajan en ellas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Explica qué hace cada institución",
+        "Sabe a quién acudir en una emergencia",
+        "Valora el trabajo de esas personas"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} a dónde ir o a quién llamar si alguien se enferma o se pierde?",
+      "standards": [
+        "cl-bases-2012:HI01.OA.15"
+      ]
+    },
+    {
+      "id": "hi2_pueblos_precolombinos",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Pueblos originarios precolombinos",
+      "description": "Describir los modos de vida de pueblos originarios de Chile antes de la llegada de los españoles: ubicación, medio natural, vida nómade o sedentaria, roles, herramientas y creencias",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra pueblos originarios de Chile",
+        "Distingue nómades de sedentarios",
+        "Describe su forma de vida"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar un pueblo originario de Chile y contar cómo vivía?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.01"
+      ]
+    },
+    {
+      "id": "hi2_pueblos_hoy",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Pueblos indígenas hoy",
+      "description": "Comparar el modo de vida y la cultura de pueblos como el mapuche, el aimara y el rapa nui hoy con el período precolombino, identificando lo que se ha mantenido",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Compara pasado y presente de un pueblo",
+        "Nombra tradiciones que se mantienen",
+        "Reconoce su presencia hoy"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} qué tradiciones mapuche o rapa nui siguen vivas hoy?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.02"
+      ]
+    },
+    {
+      "id": "hi2_aportes_mestizaje",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Aportes indígenas y españoles",
+      "description": "Distinguir aportes de los pueblos originarios (palabras, alimentos, tradiciones) y de los españoles (idioma, religión, alimentos) y reconocer la sociedad chilena como mestiza",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Da ejemplos de palabras de origen indígena",
+        "Nombra aportes españoles",
+        "Explica qué es una sociedad mestiza"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir una palabra o comida que venga de los pueblos originarios?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.03"
+      ]
+    },
+    {
+      "id": "hi2_inmigrantes",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Aportes de los inmigrantes",
+      "description": "Reconocer y dar ejemplos de aportes de inmigrantes europeos, orientales, árabes y latinoamericanos a la diversidad de la sociedad chilena",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Da ejemplos de aportes de inmigrantes",
+        "Relaciona comidas o tradiciones con su origen",
+        "Valora la diversidad"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar una comida o costumbre que llegó a Chile con inmigrantes?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.04"
+      ]
+    },
+    {
+      "id": "hi2_patrimonio_cultural",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Patrimonio cultural",
+      "description": "Reconocer expresiones del patrimonio cultural del país y la región: arte, folclor, leyendas, costumbres, creencias, construcciones y comidas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra elementos del patrimonio local",
+        "Explica por qué cuidarlo",
+        "Describe una tradición oral"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar algo de su región que sea patrimonio y explicar por qué es valioso?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.05"
+      ]
+    },
+    {
+      "id": "hi2_planos",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Leer y dibujar planos",
+      "description": "Leer y dibujar planos simples de su entorno usando puntos de referencia, posición relativa y simbología pictórica",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Dibuja el plano de su pieza",
+        "Usa símbolos con leyenda",
+        "Ubica objetos con puntos de referencia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un plano simple de su casa con símbolos?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.06"
+      ]
+    },
+    {
+      "id": "hi2_ubicar_chile_america",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Chile en América del Sur",
+      "description": "Ubicar Chile, Santiago y su región en mapas y globos, y describir la ubicación de países limítrofes y de América del Sur con los puntos cardinales",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra los países limítrofes",
+        "Usa norte, sur, este y oeste",
+        "Ubica su región"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué países limitan con Chile y hacia qué punto cardinal están?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.07"
+      ]
+    },
+    {
+      "id": "hi2_paisajes_zonas",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Paisajes del norte, centro y sur",
+      "description": "Clasificar y caracterizar paisajes de Chile según la zona norte, centro y sur, usando fuentes y vocabulario geográfico",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Describe paisajes de cada zona",
+        "Clasifica imágenes por zona",
+        "Usa vocabulario geográfico"
+      ],
+      "assessmentPrompt": "Mirando fotos de Chile, ¿puede {{name}} decir si son del norte, del centro o del sur?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.08"
+      ]
+    },
+    {
+      "id": "hi2_patrimonio_natural",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Patrimonio natural",
+      "description": "Reconocer el patrimonio natural de Chile y de su región: paisajes, flora, fauna y parques nacionales",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra un parque nacional",
+        "Describe flora y fauna regional",
+        "Explica por qué protegerlo"
+      ],
+      "assessmentPrompt": "¿Conoce {{name}} algún parque nacional de Chile y qué se protege ahí?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.09"
+      ]
+    },
+    {
+      "id": "hi2_mapa_pueblos",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Pueblos originarios en el mapa",
+      "description": "Ubicar en mapas las zonas habitadas por pueblos originarios en el norte, centro y sur",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Ubica a los aimara en el norte",
+        "Ubica a los mapuche",
+        "Ubica a los pueblos australes"
+      ],
+      "assessmentPrompt": "En un mapa de Chile, ¿puede {{name}} mostrar dónde vivían los aimara y los mapuche?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.10"
+      ]
+    },
+    {
+      "id": "hi2_geografia_recursos_pueblos",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Geografía y recursos de los pueblos originarios",
+      "description": "Relacionar el agua, la temperatura y la vegetación de cada zona con los recursos que usaron los pueblos originarios",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Explica qué comían según su entorno",
+        "Relaciona vivienda y clima",
+        "Compara dos pueblos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué los pueblos del sur usaban canoas y los del norte criaban llamas?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.11"
+      ]
+    },
+    {
+      "id": "hi2_respeto_responsabilidad",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Respeto y responsabilidad",
+      "description": "Mostrar respeto (cortesía, cuidado de espacios comunes, respeto a la propiedad) y responsabilidad en familia, escuela y comunidad",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Cuida los espacios comunes",
+        "Respeta lo ajeno",
+        "Cumple sus compromisos"
+      ],
+      "assessmentPrompt": "¿Cuida {{name}} las cosas que son de todos, como los juegos de la plaza?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.12"
+      ]
+    },
+    {
+      "id": "hi2_honestidad",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Honestidad",
+      "description": "Mantener una conducta honesta: decir la verdad, respetar las reglas de los juegos y reconocer sus errores",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Reconoce cuando se equivoca",
+        "Juega sin hacer trampa",
+        "Dice la verdad aunque cueste"
+      ],
+      "assessmentPrompt": "¿Reconoce {{name}} cuando se equivoca, aunque le cueste?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.13"
+      ]
+    },
+    {
+      "id": "hi2_normas_seguridad",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Normas para cuidarse y cuidar a otros",
+      "description": "Conocer, proponer y aplicar normas para cuidarse y evitar riesgos: seguridad vial, vías de evacuación, accesibilidad y zonas de seguridad",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Conoce la vía de evacuación del colegio",
+        "Explica normas de tránsito",
+        "Respeta estacionamientos para personas con discapacidad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cuál es la zona de seguridad de su colegio?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.14"
+      ]
+    },
+    {
+      "id": "hi2_servicios_comunidad",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Servicios de la comunidad",
+      "description": "Identificar la labor del transporte, los medios de comunicación, el mercado y las instituciones que protegen el patrimonio",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Explica para qué sirve el transporte público",
+        "Nombra medios de comunicación",
+        "Conoce una institución de patrimonio"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo llegan los alimentos al supermercado?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.15"
+      ]
+    },
+    {
+      "id": "hi2_espacios_publicos",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Cuidar los espacios públicos",
+      "description": "Practicar y proponer acciones para cuidar los espacios públicos, reconociendo que benefician a todos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Bota la basura en su lugar",
+        "Propone mejoras para una plaza",
+        "Explica que lo público es de todos"
+      ],
+      "assessmentPrompt": "¿Propone {{name}} alguna idea para cuidar la plaza o la playa?",
+      "standards": [
+        "cl-bases-2012:HI02.OA.16"
+      ]
+    },
+    {
+      "id": "hi3_grecia",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "La antigua Grecia",
+      "description": "Reconocer la vida cotidiana en la Grecia antigua y su legado: la democracia, la historia, el teatro, la filosofía y los Juegos Olímpicos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Describe cómo vivían los griegos",
+        "Nombra legados griegos",
+        "Relaciona la democracia con hoy"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir algo que heredamos de los antiguos griegos, como los Juegos Olímpicos?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.01"
+      ]
+    },
+    {
+      "id": "hi3_roma",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "La antigua Roma",
+      "description": "Reconocer la vida cotidiana en la Roma antigua y su legado: el idioma, el derecho, el arte y las obras arquitectónicas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Describe cómo vivían los romanos",
+        "Explica que el español viene del latín",
+        "Nombra obras romanas"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} de qué idioma antiguo viene el castellano?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.02"
+      ]
+    },
+    {
+      "id": "hi3_necesidades_culturas",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Cómo distintas culturas resolvieron necesidades",
+      "description": "Explicar con ejemplos cómo griegos y romanos enfrentaron de distintas maneras las necesidades comunes a todos los seres humanos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Compara cómo se alimentaban o se organizaban",
+        "Da ejemplos concretos",
+        "Reconoce necesidades comunes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo conseguían agua los romanos?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.03"
+      ]
+    },
+    {
+      "id": "hi3_comparar_antiguedad",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Comparar la Antigüedad con hoy",
+      "description": "Comparar modos de vida de la Antigüedad con el propio: costumbres, trabajos, creencias, vestimenta y ciudades",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Compara una escuela antigua y una actual",
+        "Identifica cambios y continuidades",
+        "Usa ejemplos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en qué se parecía y en qué era distinta la vida de un niño romano a la suya?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.04"
+      ]
+    },
+    {
+      "id": "hi3_investigar_antiguedad",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Investigar sobre la Antigüedad",
+      "description": "Investigar un tema de su interés sobre las civilizaciones estudiadas usando diversas fuentes y comunicar sus resultados",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Formula una pregunta de investigación",
+        "Usa varias fuentes",
+        "Presenta sus resultados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} investigar sobre los dioses griegos y contarte lo que encontró?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.05"
+      ]
+    },
+    {
+      "id": "hi3_cuadricula_cardinales",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Cuadrícula y puntos cardinales",
+      "description": "Ubicar personas, lugares y elementos en una cuadrícula usando líneas de referencia y puntos cardinales",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ubica un punto en una cuadrícula",
+        "Usa los puntos cardinales",
+        "Da indicaciones precisas"
+      ],
+      "assessmentPrompt": "En un mapa con cuadrícula, ¿puede {{name}} decir dónde está un lugar usando letras, números y puntos cardinales?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.06"
+      ]
+    },
+    {
+      "id": "hi3_lineas_imaginarias",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Hemisferios, Ecuador, continentes y océanos",
+      "description": "Distinguir hemisferios, círculo del Ecuador, trópicos, polos, continentes y océanos en mapas y globos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ubica el Ecuador en un globo",
+        "Nombra continentes y océanos",
+        "Dice en qué hemisferio está Chile"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar en un globo terráqueo el Ecuador y decir en qué hemisferio está Chile?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.07"
+      ]
+    },
+    {
+      "id": "hi3_zonas_climaticas",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Zonas climáticas del mundo",
+      "description": "Ubicar las principales zonas climáticas del mundo, dar ejemplos de sus paisajes y de cómo las personas se adaptan para habitarlas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ubica zonas cálidas, templadas y frías",
+        "Describe un paisaje de cada zona",
+        "Explica adaptaciones humanas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué las casas son distintas en lugares muy fríos y muy calurosos?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.08"
+      ]
+    },
+    {
+      "id": "hi3_entorno_civilizaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Geografía de Grecia y Roma",
+      "description": "Caracterizar el entorno geográfico de Grecia y Roma con vocabulario geográfico (península, archipiélago, mar, valle)",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ubica Grecia y Roma en un mapa",
+        "Describe su relieve",
+        "Usa vocabulario geográfico"
+      ],
+      "assessmentPrompt": "En un mapa, ¿puede {{name}} mostrar dónde estaban Grecia y Roma y qué mar las rodeaba?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.09"
+      ]
+    },
+    {
+      "id": "hi3_factores_geograficos",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "La geografía influye en las civilizaciones",
+      "description": "Reconocer factores geográficos (ubicación, relieve, clima, recursos, el mar) que influyeron en el desarrollo de Grecia y Roma",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Explica la importancia del mar para Grecia",
+        "Relaciona relieve y organización",
+        "Da ejemplos de recursos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué los griegos fueron buenos navegantes?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.10"
+      ]
+    },
+    {
+      "id": "hi3_deberes",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Deberes y responsabilidades",
+      "description": "Asumir deberes y responsabilidades como estudiante y en la vida cotidiana: cumplir tareas y colaborar en el orden y la limpieza",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Cumple sus deberes escolares",
+        "Colabora en la casa",
+        "Asume encargos"
+      ],
+      "assessmentPrompt": "¿Cumple {{name}} con sus tareas y encargos sin que se lo recuerden?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.11"
+      ]
+    },
+    {
+      "id": "hi3_valores_ciudadanos",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Tolerancia y respeto",
+      "description": "Mostrar valores ciudadanos como la tolerancia, el respeto a opiniones distintas, la empatía y la responsabilidad",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Respeta opiniones distintas",
+        "Muestra empatía",
+        "Resuelve diferencias con respeto"
+      ],
+      "assessmentPrompt": "Cuando alguien piensa distinto, ¿escucha {{name}} con respeto?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.12"
+      ]
+    },
+    {
+      "id": "hi3_honestidad",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Honestidad",
+      "description": "Mantener una conducta honesta en la vida diaria, los juegos y el trabajo escolar",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Dice la verdad",
+        "Respeta reglas",
+        "Reconoce errores"
+      ],
+      "assessmentPrompt": "¿Reconoce {{name}} sus errores en los juegos o en las tareas?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.13"
+      ]
+    },
+    {
+      "id": "hi3_derechos_nino",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Derechos del niño",
+      "description": "Reconocer que los niños tienen derechos que les permiten recibir cuidado especial, y dar ejemplos de cómo la sociedad los garantiza",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Nombra derechos del niño",
+        "Da ejemplos de cómo se garantizan",
+        "Sabe a quién acudir si no se respetan"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar tres derechos que tienen todos los niños?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.14"
+      ]
+    },
+    {
+      "id": "hi3_instituciones",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Investigar instituciones",
+      "description": "Investigar y comunicar sobre instituciones públicas y privadas (Junaeb, Sernac, SII, BancoEstado, fundaciones) y su aporte a la comunidad",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Investiga una institución",
+        "Explica a quién sirve",
+        "Comunica sus resultados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} averiguar qué hace la Junaeb o una fundación y contártelo?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.15"
+      ]
+    },
+    {
+      "id": "hi3_participacion",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Participar en casa y en la escuela",
+      "description": "Participar responsable y activamente en el hogar y la escuela, cumpliendo compromisos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Participa en campañas o celebraciones",
+        "Cumple compromisos",
+        "Colabora con otros"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en alguna actividad del curso o de la casa con responsabilidad?",
+      "standards": [
+        "cl-bases-2012:HI03.OA.16"
+      ]
+    },
+    {
+      "id": "hi4_mayas",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Civilización maya",
+      "description": "Describir la civilización maya: ubicación, organización política, economía, cultivos, sociedad, religión y avances como la escritura y el calendario",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Ubica a los mayas en un mapa",
+        "Describe su organización en ciudades-estado",
+        "Nombra aportes como el calendario"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte dónde vivían los mayas y algo que inventaron?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.01"
+      ]
+    },
+    {
+      "id": "hi4_aztecas",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Civilización azteca",
+      "description": "Describir la civilización azteca: ubicación, organización política y extensión, la ciudad de Tenochtitlán, cultivos, religión y avances tecnológicos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Describe Tenochtitlán",
+        "Explica las chinampas",
+        "Describe su organización"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo era la ciudad de Tenochtitlán?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.02"
+      ]
+    },
+    {
+      "id": "hi4_incas",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Civilización inca",
+      "description": "Describir la civilización inca: ubicación, organización política, caminos y correos, religión, avances tecnológicos y sociedad",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Ubica el Tahuantinsuyo",
+        "Explica el Camino del Inca y los chasquis",
+        "Describe sus cultivos en terrazas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo se comunicaban los incas a lo largo de su imperio?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.03"
+      ]
+    },
+    {
+      "id": "hi4_comparar_civilizaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Comparar mayas, aztecas e incas",
+      "description": "Analizar y comparar las principales características de las civilizaciones maya, azteca e inca",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Hace un cuadro comparativo",
+        "Identifica semejanzas y diferencias",
+        "Explica una diferencia importante"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en qué se parecían y en qué se diferenciaban los incas y los aztecas?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.04"
+      ]
+    },
+    {
+      "id": "hi4_indigenas_presente",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Pueblos indígenas americanos hoy",
+      "description": "Investigar en diversas fuentes temas del presente de los pueblos indígenas americanos, como su protagonismo y sus aportes culturales",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Usa imágenes, videos y textos",
+        "Investiga un tema actual",
+        "Comunica sus hallazgos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} investigar algo sobre un pueblo indígena de hoy y contártelo?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.05"
+      ]
+    },
+    {
+      "id": "hi4_coordenadas_geograficas",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Paralelos y meridianos",
+      "description": "Ubicar lugares en un mapa usando coordenadas geográficas: paralelos y meridianos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Identifica paralelos y meridianos",
+        "Ubica un lugar con coordenadas",
+        "Explica latitud y longitud con sus palabras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar en un mapa un lugar a partir de sus coordenadas?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.06"
+      ]
+    },
+    {
+      "id": "hi4_recursos_naturales",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Recursos renovables y no renovables",
+      "description": "Distinguir recursos naturales renovables y no renovables, reconocer que son limitados y que deben cuidarse, e identificar recursos en objetos cotidianos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Clasifica recursos",
+        "Identifica de qué recurso viene un objeto",
+        "Propone cómo cuidarlos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir de qué recurso natural viene el cuaderno y si es renovable?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.07"
+      ]
+    },
+    {
+      "id": "hi4_paisajes_america",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Paisajes de América",
+      "description": "Describir paisajes del continente americano: climas, ríos, población, idiomas, países y grandes ciudades",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Nombra ríos y ciudades de América",
+        "Describe climas",
+        "Usa vocabulario geográfico"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar un gran río y una gran ciudad de América?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.08"
+      ]
+    },
+    {
+      "id": "hi4_recursos_america",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Recursos naturales de América",
+      "description": "Ubicar los principales recursos naturales de América, su uso y la importancia de cuidarlos en un desarrollo sostenible",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Ubica recursos en un mapa",
+        "Explica su uso",
+        "Explica qué es desarrollo sostenible"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué es importante cuidar la Amazonía?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.09"
+      ]
+    },
+    {
+      "id": "hi4_adaptacion_paisajes",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Adaptación y transformación del paisaje",
+      "description": "Comparar paisajes de su región con otros de América, distinguiendo cómo las personas se adaptan y transforman su ambiente",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Compara su región con otra de América",
+        "Da ejemplos de adaptación",
+        "Da ejemplos de transformación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} comparar cómo se vive en su región y en otro lugar de América?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.10"
+      ]
+    },
+    {
+      "id": "hi4_autoridades",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Autoridades de Chile",
+      "description": "Distinguir actores de la organización política de Chile (Presidente, ministros, senadores, diputados y alcaldes), sus instituciones y cómo se eligen",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Nombra autoridades y su función",
+        "Distingue cargos elegidos y nombrados",
+        "Relaciona cargos e instituciones"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} quién elige al alcalde y qué hace?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.11"
+      ]
+    },
+    {
+      "id": "hi4_derechos",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Mis derechos en la vida diaria",
+      "description": "Reconocer sus derechos en la vida cotidiana: educación, alimentación, vivienda, recreación, salud, expresarse y ser protegido",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Nombra derechos",
+        "Da ejemplos cotidianos",
+        "Sabe a quién recurrir"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar derechos que tiene en su vida diaria?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.12"
+      ]
+    },
+    {
+      "id": "hi4_honestidad",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Honestidad: sin copia ni plagio",
+      "description": "Mantener una conducta honesta, evitando la copia y el plagio y reconociendo errores",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "No copia en pruebas",
+        "Cita lo que no es suyo",
+        "Reconoce errores"
+      ],
+      "assessmentPrompt": "¿Entiende {{name}} por qué copiar un trabajo de internet sin decirlo no es honesto?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.13"
+      ]
+    },
+    {
+      "id": "hi4_no_discriminacion",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Respeto sin discriminar",
+      "description": "Demostrar respeto por todas las personas sin discriminar por condiciones físicas, sociales, económicas, étnicas o culturales",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Incluye a otros en juegos",
+        "Rechaza burlas",
+        "Trata a todos con respeto"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} si ve que se burlan de un compañero?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.14"
+      ]
+    },
+    {
+      "id": "hi4_directiva_curso",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Directiva de curso",
+      "description": "Participar en elecciones de directiva de curso, asignando roles y funciones y valorando la buena convivencia",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Vota en elecciones de curso",
+        "Describe funciones de cada cargo",
+        "Cumple un rol asignado"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} qué hace la directiva de su curso?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.15"
+      ]
+    },
+    {
+      "id": "hi4_resolver_conflictos",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Resolver conflictos",
+      "description": "Resolver conflictos determinando la causa, proponiendo soluciones, dialogando, buscando un punto común y votando, con respeto y empatía",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Identifica la causa de un conflicto",
+        "Propone soluciones",
+        "Dialoga con respeto"
+      ],
+      "assessmentPrompt": "Cuando tiene un conflicto con un amigo, ¿puede {{name}} proponer una solución dialogando?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.16"
+      ]
+    },
+    {
+      "id": "hi4_proyecto_escolar",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Proyecto para la comunidad escolar",
+      "description": "Diseñar y participar en un proyecto grupal que solucione un problema de la comunidad escolar",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Identifica un problema",
+        "Planifica con su grupo",
+        "Ejecuta y evalúa"
+      ],
+      "assessmentPrompt": "¿Ha participado {{name}} en algún proyecto para mejorar algo de su colegio?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.17"
+      ]
+    },
+    {
+      "id": "hi4_argumentar",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Opinar con fundamentos",
+      "description": "Opinar y argumentar con fundamentos sobre temas de la asignatura u otros",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Expresa su opinión",
+        "Da razones",
+        "Usa ejemplos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dar su opinión sobre un tema y dar dos razones?",
+      "standards": [
+        "cl-bases-2012:HI04.OA.18"
+      ]
+    },
+    {
+      "id": "hi5_viajes_descubrimiento",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Viajes de descubrimiento",
+      "description": "Explicar los viajes de Colón, Magallanes y otros exploradores: objetivos, rutas, avances tecnológicos, dificultades y contexto europeo",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Traza rutas en un mapa",
+        "Explica objetivos de los viajes",
+        "Nombra avances de navegación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué Colón viajó hacia el oeste?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.01"
+      ]
+    },
+    {
+      "id": "hi5_conquista",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Conquista de América y de Chile",
+      "description": "Describir la conquista de América y de Chile: actores, expediciones, conflictos y fundación de ciudades, y el surgimiento de una nueva sociedad",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Nombra actores de la conquista",
+        "Describe expediciones a Chile",
+        "Explica la fundación de ciudades"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte quién fundó Santiago y en qué contexto?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.02"
+      ]
+    },
+    {
+      "id": "hi5_impacto_conquista",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Impacto de la conquista",
+      "description": "Analizar el impacto y las consecuencias de la conquista para Europa y para América en diversos ámbitos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Da consecuencias para América",
+        "Da consecuencias para Europa",
+        "Considera distintos ámbitos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar algo que cambió en América y algo que cambió en Europa con la conquista?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.03"
+      ]
+    },
+    {
+      "id": "hi5_efectos_indigenas",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Efectos de la conquista en los pueblos indígenas",
+      "description": "Investigar con fuentes dadas los efectos de la conquista sobre los pueblos indígenas americanos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Usa las fuentes entregadas",
+        "Identifica efectos",
+        "Comunica resultados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué pasó con los pueblos indígenas durante la conquista, según lo que investigó?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.04"
+      ]
+    },
+    {
+      "id": "hi5_vida_colonial",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Vida en la Colonia",
+      "description": "Describir la vida colonial en Chile: sociedad y grupos sociales, oficios, economía, costumbres, arte y celebraciones",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Describe grupos sociales",
+        "Nombra oficios coloniales",
+        "Describe costumbres"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} describir cómo vivía un niño en el Chile colonial?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.05"
+      ]
+    },
+    {
+      "id": "hi5_aspectos_colonia",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Dependencia, Iglesia y mestizaje",
+      "description": "Explicar aspectos centrales de la Colonia: la dependencia de la metrópoli, el rol de la Iglesia católica y el surgimiento de una sociedad mestiza",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Explica la dependencia de España",
+        "Describe el rol de la Iglesia",
+        "Explica el mestizaje"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué significa que Chile era una colonia de España?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.06"
+      ]
+    },
+    {
+      "id": "hi5_espanoles_mapuche",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Españoles y mapuche en la Colonia",
+      "description": "Explicar las relaciones entre españoles y mapuche: resistencia y guerra de Arauco, mestizaje, formas de trabajo, parlamentos e intercambio",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Describe la guerra de Arauco",
+        "Explica qué eran los parlamentos",
+        "Da ejemplos de intercambio"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué fue la guerra de Arauco y cómo también hubo intercambio?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.07"
+      ]
+    },
+    {
+      "id": "hi5_patrimonio_colonial",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Patrimonio colonial hoy",
+      "description": "Identificar en su entorno o en fotografías elementos del patrimonio colonial presentes hoy: edificios, arte y costumbres",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Reconoce un edificio colonial",
+        "Nombra costumbres coloniales vigentes",
+        "Explica su valor"
+      ],
+      "assessmentPrompt": "¿Conoce {{name}} alguna iglesia o casa colonial cerca o en fotos?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.08"
+      ]
+    },
+    {
+      "id": "hi5_zonas_chile",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Grandes zonas de Chile",
+      "description": "Caracterizar el Norte Grande, Norte Chico, Zona Central, Zona Sur y Zona Austral: clima, relieve, hidrografía, población y recursos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Caracteriza cada zona",
+        "Compara climas",
+        "Ubica las zonas en un mapa"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} describir en qué se diferencian el Norte Grande y la Zona Austral?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.09"
+      ]
+    },
+    {
+      "id": "hi5_recursos_chile",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Recursos naturales de Chile",
+      "description": "Reconocer y ubicar recursos naturales de Chile como cobre, hierro, recursos marítimos y forestales, diferenciar renovables y no renovables y explicar su cuidado",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Ubica recursos en un mapa",
+        "Clasifica recursos",
+        "Explica su importancia económica"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cuál es el principal mineral que exporta Chile y en qué zona está?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.10"
+      ]
+    },
+    {
+      "id": "hi5_trabajo_recursos",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "El trabajo da valor a los recursos",
+      "description": "Analizar cómo el trabajo, las ideas y los proyectos de las personas dan valor a los recursos naturales, como el riego o la elaboración de vinos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Da ejemplos de valor agregado",
+        "Explica una innovación",
+        "Relaciona recurso y trabajo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo la uva se convierte en un producto de más valor?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.11"
+      ]
+    },
+    {
+      "id": "hi5_riesgos_naturales",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Riesgos naturales de mi localidad",
+      "description": "Investigar, describir y ubicar los riesgos naturales de su localidad e identificar formas de protección de la comunidad",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Identifica riesgos locales",
+        "Ubica zonas de riesgo",
+        "Propone medidas"
+      ],
+      "assessmentPrompt": "¿Conoce {{name}} qué riesgos naturales hay donde vive y cómo prepararse?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.12"
+      ]
+    },
+    {
+      "id": "hi5_sujetos_derecho",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Todas las personas son sujetos de derecho",
+      "description": "Reconocer que todas las personas tienen derechos que deben ser respetados, sin depender de etnia, sexo, lugar de nacimiento u otras características",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Explica qué es ser sujeto de derecho",
+        "Da ejemplos de igualdad de derechos",
+        "Reconoce quién debe respetarlos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué todas las personas tienen los mismos derechos?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.13"
+      ]
+    },
+    {
+      "id": "hi5_derechos_deberes",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Derechos y deberes",
+      "description": "Reconocer que los derechos generan deberes y responsabilidades en las personas y en el Estado",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Relaciona un derecho con un deber",
+        "Da ejemplos",
+        "Explica el rol del Estado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dar un ejemplo de un derecho y el deber que trae consigo?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.14"
+      ]
+    },
+    {
+      "id": "hi5_esfuerzo_merito",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Esfuerzo y logros",
+      "description": "Reconocer que hay logros que dependen del esfuerzo, el mérito y el comportamiento de cada persona",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Da ejemplos de logros por esfuerzo",
+        "Valora el esfuerzo propio y ajeno",
+        "Distingue derechos de logros"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar algo que logró gracias a su esfuerzo?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.15"
+      ]
+    },
+    {
+      "id": "hi5_actitudes_civicas",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Actitudes cívicas",
+      "description": "Demostrar actitudes cívicas: honestidad, responsabilidad, respeto a los acuerdos y a la autoría, y respeto a todas las personas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Respeta acuerdos",
+        "Respeta la autoría de obras",
+        "Actúa con responsabilidad"
+      ],
+      "assessmentPrompt": "¿Entiende {{name}} por qué no se debe descargar música o películas pirateadas?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.16"
+      ]
+    },
+    {
+      "id": "hi5_directiva_curso",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Directiva y responsabilidades",
+      "description": "Participar en elecciones de directiva de curso y comprender las responsabilidades de cada cargo",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Vota informadamente",
+        "Explica responsabilidades",
+        "Cumple un cargo"
+      ],
+      "assessmentPrompt": "¿Podría {{name}} explicar qué responsabilidades tiene el presidente de curso?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.17"
+      ]
+    },
+    {
+      "id": "hi5_proyecto_escolar",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Proyecto escolar sostenible",
+      "description": "Diseñar y participar en un proyecto que solucione un problema escolar, como el gasto de agua o el cuidado del medioambiente",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Diagnostica un problema",
+        "Planifica",
+        "Evalúa resultados"
+      ],
+      "assessmentPrompt": "¿Ha propuesto {{name}} alguna idea para ahorrar agua o luz en el colegio?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.18"
+      ]
+    },
+    {
+      "id": "hi5_organizarse",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Organizarse para lograr metas comunes",
+      "description": "Explicar cómo las personas se organizan para resolver problemas y lograr metas: fundaciones, voluntariado, empresas y agrupaciones",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Da ejemplos de organizaciones",
+        "Explica sus fines",
+        "Relaciona con problemas reales"
+      ],
+      "assessmentPrompt": "¿Conoce {{name}} alguna organización que ayude a otros y qué hace?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.19"
+      ]
+    },
+    {
+      "id": "hi5_argumentar",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Opinar con fundamentos",
+      "description": "Opinar y argumentar con fundamentos sobre temas de la asignatura u otros",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Fundamenta su opinión",
+        "Usa evidencia",
+        "Escucha otras posturas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} defender una opinión usando datos o ejemplos?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.20"
+      ]
+    },
+    {
+      "id": "hi5_evaluar_soluciones",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Evaluar soluciones",
+      "description": "Evaluar posibles soluciones frente a un problema o proyecto y justificar su elección",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Compara alternativas",
+        "Considera ventajas y desventajas",
+        "Justifica su elección"
+      ],
+      "assessmentPrompt": "Frente a un problema familiar, ¿puede {{name}} comparar dos soluciones y decir cuál prefiere y por qué?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.21"
+      ]
+    },
+    {
+      "id": "hi5_informarse",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Informarse sobre actualidad",
+      "description": "Informarse y opinar sobre temas relevantes del país y el mundo por medio de periódicos y TIC",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Lee o ve noticias",
+        "Comenta un tema actual",
+        "Distingue fuentes"
+      ],
+      "assessmentPrompt": "¿Comenta {{name}} alguna noticia que le llamó la atención?",
+      "standards": [
+        "cl-bases-2012:HI05.OA.22"
+      ]
+    },
+    {
+      "id": "hi6_antecedentes_independencia",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Antecedentes de la independencia",
+      "description": "Explicar los antecedentes de la independencia de las colonias americanas y que la de Chile es parte de un proceso continental",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Nombra antecedentes internos y externos",
+        "Relaciona Chile con América",
+        "Explica causas múltiples"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué varias colonias americanas se independizaron más o menos al mismo tiempo?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.01"
+      ]
+    },
+    {
+      "id": "hi6_proceso_independencia",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Independencia de Chile",
+      "description": "Explicar el proceso de independencia de Chile: actores y bandos, hombres y mujeres destacados, avances y retrocesos y acontecimientos significativos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Ordena etapas del proceso",
+        "Nombra personajes de ambos sexos",
+        "Explica avances y retrocesos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar dos personas importantes de la independencia y qué hicieron?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.02"
+      ]
+    },
+    {
+      "id": "hi6_organizacion_republica",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Organización de la república",
+      "description": "Describir hitos y procesos de la organización de la república: dificultades, conservadores y liberales, la Constitución de 1833 y las reformas liberales",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica dificultades de organizar el país",
+        "Describe grupos en disputa",
+        "Nombra un hito"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué fue difícil organizar Chile después de la independencia?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.03"
+      ]
+    },
+    {
+      "id": "hi6_cultura_siglo_xix",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Cultura en el siglo XIX",
+      "description": "Investigar aspectos culturales del siglo XIX: avances en educación, instituciones e intelectuales y científicos nacionales y extranjeros",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Investiga a un intelectual",
+        "Nombra instituciones fundadas",
+        "Comunica hallazgos"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cuándo se fundó la Universidad de Chile o quién fue Andrés Bello?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.04"
+      ]
+    },
+    {
+      "id": "hi6_territorio_siglo_xix",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Conformación del territorio",
+      "description": "Describir cómo se conformó el territorio en el siglo XIX: colonizaciones europeas, Isla de Pascua, ocupación de la Araucanía, la Guerra del Pacífico y otros conflictos bélicos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Ubica cambios territoriales en un mapa",
+        "Explica cada proceso",
+        "Considera distintas perspectivas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo se incorporó Isla de Pascua a Chile?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.05"
+      ]
+    },
+    {
+      "id": "hi6_salitre",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Época del salitre y cuestión social",
+      "description": "Caracterizar el período de riqueza del salitre: expansión económica e inicio de la “cuestión social”",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica la riqueza del salitre",
+        "Describe la vida en las oficinas salitreras",
+        "Explica la cuestión social"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué fue la época del salitre y cómo vivían los trabajadores?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.06"
+      ]
+    },
+    {
+      "id": "hi6_democratizacion",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Democratización en el siglo XX",
+      "description": "Explicar la progresiva democratización del siglo XX: acceso creciente al voto, participación de la mujer y acceso a la educación y la cultura",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica la ampliación del voto",
+        "Describe el voto femenino",
+        "Relaciona educación y democracia"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} desde cuándo pueden votar las mujeres en Chile?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.07"
+      ]
+    },
+    {
+      "id": "hi6_visiones_quiebre",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Visiones sobre 1973 y la recuperación de la democracia",
+      "description": "Comparar diferentes visiones sobre el quiebre de la democracia, el régimen o dictadura militar y la recuperación democrática a fines del siglo XX, considerando actores, experiencias y puntos de vista",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Identifica distintos puntos de vista",
+        "Usa fuentes diversas",
+        "Explica la recuperación de la democracia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué distintas personas recuerdan de manera diferente ese período de la historia de Chile?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.08"
+      ]
+    },
+    {
+      "id": "hi6_cambio_continuidad",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Historia",
+      "name": "Cambio y continuidad",
+      "description": "Explicar con ejemplos qué aspectos se mantienen y cuáles han cambiado en la sociedad chilena a lo largo de su historia",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Da ejemplos de cambios",
+        "Da ejemplos de continuidades",
+        "Compara épocas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir algo que ha cambiado y algo que sigue igual desde la época de sus abuelos?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.09"
+      ]
+    },
+    {
+      "id": "hi6_territorio_tricontinental",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Chile tricontinental",
+      "description": "Identificar los elementos del territorio nacional, su localización en el mundo y su carácter tricontinental",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica qué es tricontinental",
+        "Ubica territorios en tres continentes",
+        "Nombra elementos del territorio"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué se dice que Chile es tricontinental?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.10"
+      ]
+    },
+    {
+      "id": "hi6_regiones",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Regiones de Chile",
+      "description": "Caracterizar las regiones político-administrativas con sus rasgos físicos y humanos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Nombra regiones y capitales",
+        "Caracteriza una región",
+        "Compara regiones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar su región y su capital, y describir cómo es?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.11"
+      ]
+    },
+    {
+      "id": "hi6_ambientes_naturales",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Ambientes naturales de Chile",
+      "description": "Comparar ambientes naturales de Chile (desértico, altiplánico, costero, mediterráneo, andino, lluvioso, patagónico y polar) por sus oportunidades y dificultades",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Compara ambientes",
+        "Explica oportunidades y dificultades",
+        "Relaciona con actividades humanas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué ventajas y dificultades tiene vivir en el desierto o en la Patagonia?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.12"
+      ]
+    },
+    {
+      "id": "hi6_mi_region",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Mi región y mi localidad",
+      "description": "Explicar las principales características físicas, humanas y económicas de su región y localidad",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe rasgos físicos",
+        "Describe la población",
+        "Nombra actividades económicas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar de qué viven las personas en su localidad?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.13"
+      ]
+    },
+    {
+      "id": "hi6_desastres_historia",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Geografía",
+      "name": "Desastres naturales en la historia",
+      "description": "Explicar cómo los desastres naturales han influido en el desarrollo de Chile, con ejemplos nacionales y regionales",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Da ejemplos de desastres",
+        "Explica sus efectos",
+        "Relaciona con medidas de prevención"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} qué cambió en Chile después de grandes terremotos?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.14"
+      ]
+    },
+    {
+      "id": "hi6_organizacion_democratica",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Organización democrática de Chile",
+      "description": "Explicar la división de poderes del Estado, la representación mediante cargos de elección popular y la importancia de la participación ciudadana",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica los tres poderes",
+        "Nombra cargos elegidos",
+        "Explica la importancia de votar"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué hacen el poder Ejecutivo, el Legislativo y el Judicial?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.15"
+      ]
+    },
+    {
+      "id": "hi6_constitucion",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "La Constitución",
+      "description": "Reconocer que la Constitución establece la organización política del país y garantiza derechos y libertades en un sistema democrático",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica qué es una Constitución",
+        "Relaciona Constitución y derechos",
+        "Da ejemplos de libertades"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar para qué sirve una Constitución?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.16"
+      ]
+    },
+    {
+      "id": "hi6_derechos_sociedad_justa",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Derechos y sociedad justa",
+      "description": "Comprender que los derechos de todas las personas son la base de una sociedad justa, con ejemplos de artículos de la Constitución y de la Declaración Universal de los Derechos Humanos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Cita un artículo de derechos",
+        "Explica su importancia",
+        "Relaciona derechos y justicia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué respetar los derechos de todos hace una sociedad más justa?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.17"
+      ]
+    },
+    {
+      "id": "hi6_deberes_bien_comun",
+      "type": "CONCEPTUAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Deberes y bien común",
+      "description": "Explicar que los derechos generan deberes en personas e instituciones y lo importante que es cumplirlos para la convivencia y el bien común",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Relaciona derechos y deberes",
+        "Explica el bien común",
+        "Da ejemplos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué significa el bien común con un ejemplo?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.18"
+      ]
+    },
+    {
+      "id": "hi6_proteger_derechos",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Proteger a las personas",
+      "description": "Proponer y fundamentar formas en que la sociedad puede proteger a las personas cuando no se respetan sus derechos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Propone formas de protección",
+        "Fundamenta su propuesta",
+        "Nombra instituciones de protección"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} proponer qué hacer si ve que no se respetan los derechos de alguien?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.19"
+      ]
+    },
+    {
+      "id": "hi6_actitudes_civicas",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Actitudes cívicas",
+      "description": "Demostrar actitudes cívicas: respeto a todas las personas, igualdad de derechos, escucha de opiniones distintas y responsabilidad",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Escucha opiniones distintas",
+        "Actúa con igualdad",
+        "Es responsable"
+      ],
+      "assessmentPrompt": "¿Escucha {{name}} con respeto a alguien que opina muy distinto?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.20"
+      ]
+    },
+    {
+      "id": "hi6_trabajo_equipo",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Trabajo en equipo",
+      "description": "Trabajar en equipo de manera efectiva: asignar roles, cumplir responsabilidades y tiempos, escuchar argumentos y llegar a acuerdos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Asume un rol",
+        "Cumple plazos",
+        "Llega a acuerdos"
+      ],
+      "assessmentPrompt": "En un trabajo grupal, ¿cumple {{name}} su parte a tiempo?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.21"
+      ]
+    },
+    {
+      "id": "hi6_elecciones_curso",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Elegir con responsabilidad",
+      "description": "Participar en elecciones de curso evaluando las propuestas de los candidatos y eligiendo personas responsables",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Compara propuestas",
+        "Fundamenta su voto",
+        "Valora la responsabilidad"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué votó por un compañero en la directiva?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.22"
+      ]
+    },
+    {
+      "id": "hi6_proyectos_sociales",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Proyectos de aporte social",
+      "description": "Participar en proyectos de aporte a la escuela y la comunidad, como voluntariado, con un plan y un presupuesto",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Sigue un plan",
+        "Administra un presupuesto",
+        "Evalúa resultados"
+      ],
+      "assessmentPrompt": "¿Ha participado {{name}} en alguna campaña solidaria?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.23"
+      ]
+    },
+    {
+      "id": "hi6_argumentar",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Opinar y argumentar",
+      "description": "Opinar y argumentar con fundamentos sobre temas de la asignatura u otros",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Argumenta con evidencia",
+        "Considera contraargumentos",
+        "Expresa con respeto"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} defender una idea y también reconocer un buen argumento contrario?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.24"
+      ]
+    },
+    {
+      "id": "hi6_evaluar_soluciones",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Evaluar soluciones",
+      "description": "Evaluar posibles soluciones frente a un problema o proyecto y justificar su elección",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Compara alternativas",
+        "Usa criterios",
+        "Justifica"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué criterios usó para elegir una solución?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.25"
+      ]
+    },
+    {
+      "id": "hi6_informarse",
+      "type": "PROCEDURAL",
+      "subject": "Historia, Geografía y Ciencias Sociales",
+      "domain": "Formación ciudadana",
+      "name": "Informarse y opinar",
+      "description": "Informarse y opinar sobre temas relevantes del país y el mundo usando periódicos y TIC",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Contrasta fuentes",
+        "Comenta noticias",
+        "Forma su opinión"
+      ],
+      "assessmentPrompt": "¿Compara {{name}} lo que dicen distintos medios sobre una noticia?",
+      "standards": [
+        "cl-bases-2012:HI06.OA.26"
       ]
     }
   ]
