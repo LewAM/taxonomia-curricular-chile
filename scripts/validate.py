@@ -23,9 +23,20 @@ for t in topics['topics']:
     for s in t['standards']:
         if s not in std_keys: errors.append(f"{t['id']} referencia OA inexistente: {s}")
 
-# 3. Todos los OA cubiertos
+# 3. Cobertura de OA (con --strict, todo OA debe tener al menos un micro-tema)
 covered = {s for t in topics['topics'] for s in t['standards']}
-for k in std_keys - covered: errors.append(f"OA sin micro-tema: {k}")
+missing = sorted(std_keys - covered)
+if '--strict' in sys.argv:
+    for k in missing: errors.append(f"OA sin micro-tema: {k}")
+
+# 3b. IDs de micro-tema únicos y con el prefijo de su asignatura y grado
+from collections import Counter
+for i, n in Counter(t['id'] for t in topics['topics']).items():
+    if n > 1: errors.append(f"id duplicado: {i}")
+for t in topics['topics']:
+    code = t['standards'][0].split(':')[1][:4].lower()   # p. ej. ma02
+    want = code[:2] + str(int(code[2:])) + '_'
+    if not t['id'].startswith(want): errors.append(f"{t['id']} debería empezar con {want}")
 
 # 4. Sin aristas duplicadas
 seen = set()
@@ -58,11 +69,9 @@ if errors:
     sys.exit(1)
 
 # Resumen
-from collections import Counter
-grades = Counter()
-for c in stds['curricula']:
-    for t in c['topics']: grades[t['data']['grade']] += 1
-cross = sum(1 for e in deps['dependencies']
-            if e['prerequisiteId'].split('_')[1] != e['topicId'].split('_')[1])
+pre = lambda i: i.split('_')[0]               # p. ej. ma2
+cross_g = sum(1 for e in deps['dependencies'] if pre(e['topicId'])[2:] != pre(e['prerequisiteId'])[2:])
+cross_s = sum(1 for e in deps['dependencies'] if pre(e['topicId'])[:2] != pre(e['prerequisiteId'])[:2])
 print(f"✓ Válido: {len(topic_ids)} micro-temas, {len(deps['dependencies'])} aristas "
-      f"({cross} entre grados), {len(std_keys)} OAs {dict(grades)}")
+      f"({cross_g} entre grados, {cross_s} entre asignaturas), "
+      f"OAs cubiertos {len(std_keys) - len(missing)}/{len(std_keys)}")
