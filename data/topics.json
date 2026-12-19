@@ -1,6 +1,6 @@
 {
   "version": "pilot-v0.1",
-  "topicCount": 182,
+  "topicCount": 337,
   "topics": [
     {
       "id": "ma1_conteo_1en1_20",
@@ -3460,6 +3460,2975 @@
       "assessmentPrompt": "En un gráfico circular de cómo se gasta el presupuesto familiar, ¿puede {{name}} decir en qué se gasta más?",
       "standards": [
         "cl-bases-2012:MA06.OA.24"
+      ]
+    },
+    {
+      "id": "le1_proposito_texto",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Los textos transmiten mensajes",
+      "description": "Reconocer que los textos escritos transmiten mensajes y que alguien los escribe con un propósito: avisar, contar, pedir, entretener",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Dice para qué sirve un letrero, una receta o un cuento",
+        "Distingue un texto de un dibujo",
+        "Pregunta “¿quién lo escribió y para qué?”"
+      ],
+      "assessmentPrompt": "Frente a un letrero en la calle, ¿puede {{name}} decir para qué crees que lo pusieron ahí?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.01"
+      ]
+    },
+    {
+      "id": "le1_palabras_espacios",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Las palabras se separan con espacios",
+      "description": "Reconocer que las palabras son unidades de significado separadas por espacios en lo escrito",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Cuenta las palabras de una oración breve",
+        "Señala dónde empieza y termina cada palabra",
+        "Separa palabras al escribir"
+      ],
+      "assessmentPrompt": "En la frase “mi perro come pan”, ¿puede {{name}} contar cuántas palabras hay?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.02"
+      ]
+    },
+    {
+      "id": "le1_conciencia_fonologica",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Conciencia fonológica",
+      "description": "Identificar los sonidos que forman las palabras: separar y juntar sílabas y fonemas, reconocer el sonido inicial y final, y crear rimas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Separa “ma-ri-po-sa” en sílabas con palmadas",
+        "Dice el primer sonido de “sol”",
+        "Junta los sonidos /p/ /a/ /n/ para formar “pan”"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir palabras que empiecen con el mismo sonido que “mesa”?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.03"
+      ]
+    },
+    {
+      "id": "le1_decodificacion_simple",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Leer sílabas directas",
+      "description": "Leer palabras con sílabas directas (consonante + vocal, como “ma-sa”) aplicando la correspondencia entre letras y sonidos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Lee palabras como “casa”, “pelota”, “luna”",
+        "Lee palabras nuevas que no ha visto antes",
+        "Corrige cuando lee un sonido equivocado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer en voz alta palabras como “mono”, “sopa” y “dedo”?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.04"
+      ]
+    },
+    {
+      "id": "le1_decodificacion_compleja",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Leer sílabas complejas y dígrafos",
+      "description": "Leer palabras con sílabas indirectas y complejas (“al”, “tra”) y con los dígrafos rr, ll, ch y qu, aisladas y en contexto",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Lee “perro”, “llave”, “chancho” y “queso”",
+        "Lee palabras con sílabas inversas como “árbol”",
+        "Lee estas palabras dentro de una oración"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer “la llama come queso” sin trabarse?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.04"
+      ]
+    },
+    {
+      "id": "le1_fluidez_inicial",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Primera fluidez lectora",
+      "description": "Leer textos breves en voz alta pronunciando cada palabra con precisión, respetando el punto seguido y aparte, aunque todavía lea palabra a palabra",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Lee un texto breve en voz alta completo",
+        "Hace una pausa en cada punto",
+        "Se autocorrige cuando se equivoca"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leerte un cuento corto en voz alta, haciendo una pausa en cada punto?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.05"
+      ]
+    },
+    {
+      "id": "le1_estrategias_comprension",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Estrategias de comprensión: conectar y visualizar",
+      "description": "Comprender textos relacionando lo leído con sus experiencias y conocimientos, e imaginando lo que el texto describe",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Cuenta una experiencia parecida a la del texto",
+        "Describe o dibuja lo que imagina",
+        "Explica qué sabía antes de leer"
+      ],
+      "assessmentPrompt": "Después de leer juntos, ¿puede {{name}} contarte algo de su vida que se parezca a lo que pasó en el cuento?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.06"
+      ]
+    },
+    {
+      "id": "le1_repertorio_literario",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Leer poemas e historias breves",
+      "description": "Leer de forma independiente y disfrutar poemas de autor y de la tradición oral, historias breves y textos con estructura predecible",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Elige un libro y lo lee solo",
+        "Recuerda versos o partes repetidas",
+        "Dice qué le gustó de un poema"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer solo un poema corto y decirte qué parte le gustó más?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.07",
+        "cl-bases-2012:LE01.OA.09"
+      ]
+    },
+    {
+      "id": "le1_comprension_narraciones",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Comprender narraciones",
+      "description": "Demostrar comprensión de narraciones de temas familiares: responder qué, quién, dónde, cuándo y por qué, y extraer información explícita e implícita",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Responde quién es el personaje y dónde ocurre",
+        "Explica por qué un personaje hizo algo",
+        "Recrea la historia con un dibujo o dramatización"
+      ],
+      "assessmentPrompt": "Después de un cuento, ¿puede {{name}} decirte quién era el personaje, qué le pasó y por qué?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.08"
+      ]
+    },
+    {
+      "id": "le1_textos_no_literarios",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Comprender textos informativos simples",
+      "description": "Leer y comprender cartas, notas, instrucciones y artículos informativos simples, extrayendo información y dando una opinión",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Sigue una instrucción escrita breve",
+        "Encuentra un dato en un texto informativo",
+        "Dice qué le pareció lo que leyó"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer una nota corta o una receta simple y decirte qué hay que hacer?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.10"
+      ]
+    },
+    {
+      "id": "le1_gusto_lectura_biblioteca",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Gusto por la lectura y la biblioteca",
+      "description": "Explorar libros y sus ilustraciones con gusto y asistir a la biblioteca para elegir, escuchar y leer textos de su interés",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Elige libros por su cuenta",
+        "Hojea libros mirando las ilustraciones",
+        "Pide ir a la biblioteca"
+      ],
+      "assessmentPrompt": "¿Tiene {{name}} un libro favorito que le guste mirar o leer una y otra vez?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.11",
+        "cl-bases-2012:LE01.OA.12"
+      ]
+    },
+    {
+      "id": "le1_experimentar_escritura",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Experimentar con la escritura",
+      "description": "Escribir como pueda para comunicar hechos, ideas y sentimientos, usando dibujos, letras y palabras",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Escribe un mensaje para alguien",
+        "Mezcla dibujos y palabras para contar algo",
+        "Lee en voz alta lo que escribió"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribirle un mensaje corto a un familiar contándole algo que le pasó?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.13"
+      ]
+    },
+    {
+      "id": "le1_escribir_oraciones",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Escribir oraciones completas",
+      "description": "Escribir oraciones completas que transmitan un mensaje, con sujeto y lo que hace o le pasa",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Escribe una oración sobre un dibujo",
+        "Completa una oración incompleta",
+        "Escribe dos oraciones seguidas sobre un tema"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir una oración completa sobre lo que hizo hoy?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.14"
+      ]
+    },
+    {
+      "id": "le1_letra_clara",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Letra clara y separación de palabras",
+      "description": "Escribir con letra legible, separando las palabras con un espacio para que otros puedan leerlo",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Deja espacio entre palabras",
+        "Forma bien las letras",
+        "Otra persona puede leer lo que escribió"
+      ],
+      "assessmentPrompt": "¿Puede otra persona leer sin ayuda una oración que escribió {{name}}?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.15"
+      ]
+    },
+    {
+      "id": "le1_vocabulario_nuevo",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Vocabulario nuevo",
+      "description": "Interesarse por las palabras desconocidas, averiguar su significado y usarlas al hablar y escribir",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Pregunta qué significa una palabra nueva",
+        "Usa una palabra aprendida en un cuento",
+        "Explica una palabra con sus propias palabras"
+      ],
+      "assessmentPrompt": "¿Usó {{name}} esta semana alguna palabra nueva que aprendió en un libro o en clases?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.16",
+        "cl-bases-2012:LE01.OA.19",
+        "cl-bases-2012:LE01.OA.24"
+      ]
+    },
+    {
+      "id": "le1_literatura_oral",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Disfrutar literatura narrada",
+      "description": "Comprender y disfrutar cuentos, poemas, fábulas y leyendas leídos o narrados por un adulto",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Escucha con atención un cuento completo",
+        "Recuerda lo principal de la historia",
+        "Pide que le lean más"
+      ],
+      "assessmentPrompt": "Después de escuchar una leyenda, ¿puede {{name}} contarte de qué se trataba?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.17"
+      ]
+    },
+    {
+      "id": "le1_textos_orales",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Comprender textos orales",
+      "description": "Comprender explicaciones, instrucciones y relatos orales, conectándolos con su experiencia y haciendo preguntas para saber más",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Sigue instrucciones orales de varios pasos",
+        "Pregunta cuando no entiende",
+        "Relaciona lo escuchado con algo que vivió"
+      ],
+      "assessmentPrompt": "Si le das a {{name}} tres instrucciones seguidas, ¿puede hacerlas en orden?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.18"
+      ]
+    },
+    {
+      "id": "le1_teatro_roles",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Teatro y juego de roles",
+      "description": "Disfrutar obras de teatro infantiles y representar distintos roles para expresarse y trabajar en equipo",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Representa un personaje en un juego dramático",
+        "Comenta una obra que vio",
+        "Coopera con otros en una representación"
+      ],
+      "assessmentPrompt": "¿Le gusta a {{name}} inventar escenas o hacer de personaje en sus juegos?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.20",
+        "cl-bases-2012:LE01.OA.25"
+      ]
+    },
+    {
+      "id": "le1_conversacion_grupal",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Conversar en grupo",
+      "description": "Participar en conversaciones grupales expresando sus ideas, escuchando con interés y respetando turnos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Espera su turno para hablar",
+        "Da su opinión sobre un cuento",
+        "Responde a lo que dijo otra persona"
+      ],
+      "assessmentPrompt": "En una conversación en la mesa, ¿espera {{name}} su turno y responde a lo que dicen los demás?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.21"
+      ]
+    },
+    {
+      "id": "le1_convenciones_sociales",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Saludar, presentarse y pedir con cortesía",
+      "description": "Interactuar según las convenciones sociales: presentarse, saludar, preguntar y usar por favor, gracias, perdón y permiso",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Se presenta diciendo su nombre",
+        "Pide las cosas por favor y da las gracias",
+        "Pide permiso para interrumpir"
+      ],
+      "assessmentPrompt": "Cuando llega una visita, ¿puede {{name}} saludar y presentarse?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.22"
+      ]
+    },
+    {
+      "id": "le1_exposicion_oral",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Hablar frente a otros",
+      "description": "Expresarse de forma coherente sobre temas de su interés, narrando o presentando información con vocabulario variado y volumen audible",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Cuenta una experiencia en orden",
+        "Habla con volumen que todos escuchan",
+        "Mira a quienes lo escuchan"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarle a la familia, en orden, cómo fue un paseo?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.23"
+      ]
+    },
+    {
+      "id": "le1_recitar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Recitar poemas, rimas y trabalenguas",
+      "description": "Recitar con entonación y expresión poemas, rimas, canciones, trabalenguas y adivinanzas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Recita un poema breve de memoria",
+        "Cambia la voz según lo que dice el texto",
+        "Dice un trabalenguas sin equivocarse"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} recitarte un poema o un trabalenguas que sepa?",
+      "standards": [
+        "cl-bases-2012:LE01.OA.26"
+      ]
+    },
+    {
+      "id": "le2_decodificacion_avanzada",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Leer palabras con hiatos, diptongos y grupos consonánticos",
+      "description": "Leer textos con hiatos y diptongos, grupos consonánticos (bl, pr, tr…) y las combinaciones ce-ci, que-qui, ge-gi, gue-gui, güe-güi",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lee “tren”, “blusa” y “piano” sin trabarse",
+        "Distingue “gue” de “güe” al leer",
+        "Lee estas palabras dentro de un texto"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer en voz alta “el pingüino juega en la nieve”?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.01"
+      ]
+    },
+    {
+      "id": "le2_fluidez",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Fluidez lectora",
+      "description": "Leer en voz alta con precisión y sin detenerse en cada palabra, respetando el punto seguido y aparte",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lee frases completas sin pausas entre palabras",
+        "Respeta los puntos",
+        "Se equivoca y se corrige pocas veces"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leerte un párrafo de corrido, sin detenerse en cada palabra?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.02"
+      ]
+    },
+    {
+      "id": "le2_estrategias_comprension",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Hacerse preguntas al leer",
+      "description": "Aplicar estrategias de comprensión: conectar con lo que sabe, visualizar y hacerse preguntas mientras lee",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Formula una pregunta mientras lee",
+        "Visualiza y describe una escena",
+        "Relaciona el texto con su experiencia"
+      ],
+      "assessmentPrompt": "Mientras leen juntos, ¿hace {{name}} preguntas sobre lo que va a pasar?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.03"
+      ]
+    },
+    {
+      "id": "le2_lectura_literaria",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Leer cuentos, fábulas, leyendas y poemas",
+      "description": "Leer de forma independiente un repertorio amplio de literatura: cuentos folclóricos y de autor, fábulas, leyendas y poemas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lee solo un cuento completo",
+        "Reconoce una fábula por su moraleja",
+        "Disfruta y comenta poemas"
+      ],
+      "assessmentPrompt": "¿Ha leído {{name}} solo algún cuento o leyenda últimamente? ¿Puede contártelo?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.04",
+        "cl-bases-2012:LE02.OA.06"
+      ]
+    },
+    {
+      "id": "le2_comprension_narraciones",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Secuencia y personajes",
+      "description": "Comprender narraciones reconstruyendo la secuencia de acciones y describiendo las características y sentimientos de los personajes",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Ordena los hechos principales de una historia",
+        "Describe cómo es y cómo se siente un personaje",
+        "Responde preguntas sobre información implícita"
+      ],
+      "assessmentPrompt": "Después de leer un cuento, ¿puede {{name}} contarlo en orden: qué pasó al principio, al medio y al final?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.05"
+      ]
+    },
+    {
+      "id": "le2_textos_no_literarios",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Textos informativos e ilustraciones",
+      "description": "Comprender cartas, instrucciones y artículos informativos, incluida la información que aportan ilustraciones y símbolos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Explica qué muestra una ilustración de un artículo",
+        "Sigue instrucciones con dibujos",
+        "Da su opinión sobre lo leído"
+      ],
+      "assessmentPrompt": "En una caja de juego o un instructivo, ¿puede {{name}} explicar qué indican los dibujos o símbolos?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.07"
+      ]
+    },
+    {
+      "id": "le2_habito_biblioteca",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Hábito lector y biblioteca",
+      "description": "Leer habitualmente diversos textos y usar la biblioteca para buscar información y elegir libros, cuidando el material",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lee por gusto varias veces a la semana",
+        "Encuentra un libro en la biblioteca",
+        "Cuida los libros prestados"
+      ],
+      "assessmentPrompt": "¿Lee {{name}} algo por gusto durante la semana, sin que nadie se lo pida?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.08",
+        "cl-bases-2012:LE02.OA.09"
+      ]
+    },
+    {
+      "id": "le2_buscar_informacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Buscar información en una fuente",
+      "description": "Buscar información sobre un tema en una fuente dada (una página web, una sección del diario, un capítulo) para una investigación",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Encuentra un dato específico en un texto dado",
+        "Anota lo que encontró",
+        "Dice de dónde sacó la información"
+      ],
+      "assessmentPrompt": "Si le pides a {{name}} averiguar qué comen los pingüinos en un libro o página, ¿puede encontrar el dato?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.10"
+      ]
+    },
+    {
+      "id": "le2_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Vocabulario: averiguar y usar palabras nuevas",
+      "description": "Averiguar el significado de palabras desconocidas y usar el vocabulario nuevo al escribir y al hablar",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Pregunta o busca qué significa una palabra",
+        "Usa palabras nuevas en sus textos",
+        "Usa palabras nuevas al hablar"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicarte el significado de una palabra nueva que aprendió?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.11",
+        "cl-bases-2012:LE02.OA.18",
+        "cl-bases-2012:LE02.OA.28"
+      ]
+    },
+    {
+      "id": "le2_escritura_frecuente",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Escribir con frecuencia",
+      "description": "Escribir con frecuencia y creatividad poemas, diarios de vida, anécdotas, cartas y recados para expresar sus ideas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Escribe un recado o carta breve",
+        "Lleva un diario o escribe anécdotas",
+        "Escribe un poema corto"
+      ],
+      "assessmentPrompt": "¿Escribe {{name}} por iniciativa propia, como un recado, una carta o un diario?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.12"
+      ]
+    },
+    {
+      "id": "le2_narraciones_escritas",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Escribir narraciones",
+      "description": "Escribir narraciones (experiencias, relatos, cuentos) con inicio, desarrollo y desenlace",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Escribe un cuento con principio, problema y final",
+        "Usa conectores como “después” o “al final”",
+        "Lee su cuento a otros"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un cuento corto que tenga un principio, un problema y un final?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.13"
+      ]
+    },
+    {
+      "id": "le2_articulos_informativos",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Escribir artículos informativos",
+      "description": "Escribir artículos breves para informar sobre un tema",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Escribe datos sobre un animal o lugar",
+        "Agrega un título",
+        "Ordena la información en oraciones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir tres datos que sepa sobre su animal favorito?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.14"
+      ]
+    },
+    {
+      "id": "le2_letra_clara",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Letra clara",
+      "description": "Escribir con letra legible y separando las palabras para que otros lean con facilidad",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Su letra es legible para otros",
+        "Separa las palabras",
+        "Mantiene el tamaño de las letras"
+      ],
+      "assessmentPrompt": "¿Puede alguien de la familia leer sin dificultad una página escrita por {{name}}?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.15"
+      ]
+    },
+    {
+      "id": "le2_planificar_escritura",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Planificar la escritura",
+      "description": "Generar ideas antes de escribir a partir de imágenes y conversaciones",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Hace una lluvia de ideas antes de escribir",
+        "Usa una imagen para inspirarse",
+        "Elige qué contar primero"
+      ],
+      "assessmentPrompt": "Antes de escribir una carta, ¿puede {{name}} decirte qué ideas va a poner?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.16"
+      ]
+    },
+    {
+      "id": "le2_revisar_editar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Revisar y editar",
+      "description": "Revisar y mejorar sus textos: oraciones con mayúscula y punto, vocabulario variado y cambios a partir de sugerencias",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Corrige mayúsculas y puntos",
+        "Cambia una palabra repetida",
+        "Mejora su texto con una sugerencia"
+      ],
+      "assessmentPrompt": "Si relees con {{name}} algo que escribió, ¿puede encontrar y arreglar un error?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.17"
+      ]
+    },
+    {
+      "id": "le2_sustantivos_adjetivos",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Artículos, sustantivos y adjetivos",
+      "description": "Comprender la función de artículos, sustantivos y adjetivos y combinarlos para precisar y enriquecer lo que escribe y dice",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Identifica el sustantivo y el adjetivo en “el perro feliz”",
+        "Agrega adjetivos para describir mejor",
+        "Reemplaza un sustantivo repetido"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} describir su juguete favorito usando al menos tres palabras que digan cómo es?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.19"
+      ]
+    },
+    {
+      "id": "le2_concordancia",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Género y número",
+      "description": "Identificar el género (masculino, femenino) y el número (singular, plural) de las palabras para que concuerden en sus escritos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Corrige “las perro” por “los perros”",
+        "Explica por qué cambia la palabra",
+        "Escribe frases con concordancia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} notar qué está mal en “la casas blanco” y arreglarlo?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.20"
+      ]
+    },
+    {
+      "id": "le2_ortografia",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Ortografía básica",
+      "description": "Escribir correctamente ce-ci, que-qui, ge-gi, gue-gui, güe-güi y r-rr-nr, con mayúscula al inicio y en nombres propios, punto final y signos de interrogación y exclamación",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Escribe “queso” y “guitarra” correctamente",
+        "Usa mayúscula en nombres de personas y lugares",
+        "Abre y cierra signos de pregunta"
+      ],
+      "assessmentPrompt": "Si le dictas a {{name}} “¿Quién trajo la guitarra?”, ¿lo escribe con mayúsculas y signos correctos?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.21"
+      ]
+    },
+    {
+      "id": "le2_literatura_oral",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Disfrutar literatura narrada",
+      "description": "Comprender y disfrutar cuentos, poemas, fábulas y leyendas completos leídos o narrados por un adulto",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Escucha con atención obras completas",
+        "Comenta lo que más le gustó",
+        "Relaciona historias parecidas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte la fábula que escuchó y qué enseña?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.22"
+      ]
+    },
+    {
+      "id": "le2_textos_orales",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Comprender textos orales y su propósito",
+      "description": "Comprender explicaciones, instrucciones y relatos orales, identificando su propósito y haciendo preguntas para aclarar dudas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Dice para qué le contaron algo",
+        "Hace preguntas para aclarar",
+        "Resume lo escuchado"
+      ],
+      "assessmentPrompt": "Después de escuchar una noticia o explicación, ¿puede {{name}} decir de qué se trataba y para qué servía?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.23"
+      ]
+    },
+    {
+      "id": "le2_teatro_roles",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Teatro y roles",
+      "description": "Disfrutar obras de teatro y representaciones, y asumir roles para expresarse y trabajar en equipo",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Participa en una dramatización",
+        "Comenta una obra de teatro",
+        "Trabaja en equipo en un juego de roles"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} actuar una escena de un cuento con otra persona?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.24",
+        "cl-bases-2012:LE02.OA.29"
+      ]
+    },
+    {
+      "id": "le2_conversacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Conversar manteniendo el foco",
+      "description": "Participar en conversaciones manteniendo el tema, formulando preguntas, mostrando interés y empatía",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Se mantiene en el tema de la conversación",
+        "Hace preguntas para aclarar",
+        "Responde con empatía a otro"
+      ],
+      "assessmentPrompt": "En una conversación familiar, ¿se mantiene {{name}} en el tema y hace preguntas?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.25"
+      ]
+    },
+    {
+      "id": "le2_convenciones",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Cortesía en distintas situaciones",
+      "description": "Interactuar con cortesía en diferentes situaciones: presentarse, saludar, preguntar y expresar opiniones y sentimientos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Presenta a un amigo a otra persona",
+        "Expresa una opinión con respeto",
+        "Usa fórmulas de cortesía sin que se lo recuerden"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} presentarte a un amigo nuevo?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.26"
+      ]
+    },
+    {
+      "id": "le2_exposicion_oral",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Exponer sobre un tema",
+      "description": "Expresarse de forma coherente y articulada sobre un tema, con frases descriptivas, vocabulario variado y buena pronunciación",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Presenta un tema con inicio y cierre",
+        "Usa frases que describen",
+        "Habla fuerte y claro"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarle a la familia algo que aprendió en el colegio, explicándolo con claridad?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.27"
+      ]
+    },
+    {
+      "id": "le2_recitar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Recitar con expresión",
+      "description": "Recitar con entonación y expresión poemas, rimas, canciones, trabalenguas y adivinanzas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Recita un poema más largo de memoria",
+        "Usa la voz para expresar emociones",
+        "Propone adivinanzas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} recitar un poema con emoción, cambiando la voz?",
+      "standards": [
+        "cl-bases-2012:LE02.OA.30"
+      ]
+    },
+    {
+      "id": "le3_fluidez",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Fluidez: coma, signos y velocidad",
+      "description": "Leer en voz alta de manera fluida textos variados, respetando la coma, el punto y los signos de exclamación e interrogación, con velocidad adecuada",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Hace la pausa de la coma",
+        "Cambia la entonación en preguntas y exclamaciones",
+        "Lee a un ritmo que se entiende"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leerte un diálogo de un cuento haciendo sonar distinto las preguntas y las exclamaciones?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.01"
+      ]
+    },
+    {
+      "id": "le3_estrategias_comprension",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Releer, recapitular y preguntar",
+      "description": "Aplicar estrategias de comprensión: releer lo que no entendió, visualizar, recapitular y formular preguntas sobre lo leído",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Relee cuando pierde el hilo",
+        "Resume lo leído hasta un punto",
+        "Formula preguntas sobre el texto"
+      ],
+      "assessmentPrompt": "A la mitad de un capítulo, ¿puede {{name}} resumirte lo que ha pasado hasta ahí?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.02"
+      ]
+    },
+    {
+      "id": "le3_lectura_literaria",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Mitos, novelas e historietas",
+      "description": "Leer con gusto y de forma habitual un repertorio amplio: poemas, cuentos, fábulas, leyendas, mitos, novelas breves e historietas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Lee una novela breve completa",
+        "Distingue un mito de una leyenda",
+        "Recomienda un libro"
+      ],
+      "assessmentPrompt": "¿Qué libro o historieta está leyendo {{name}} por gusto? ¿Puede recomendártelo?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.03",
+        "cl-bases-2012:LE03.OA.07"
+      ]
+    },
+    {
+      "id": "le3_comprension_narraciones",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Personajes y ambiente",
+      "description": "Profundizar la comprensión de narraciones: secuencia, descripción de personajes y del ambiente donde ocurre la acción",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Describe dónde y cuándo ocurre la historia",
+        "Describe a un personaje con detalles del texto",
+        "Infiere información implícita"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} describirte el lugar donde ocurre el cuento que está leyendo?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.04"
+      ]
+    },
+    {
+      "id": "le3_poesia_figurado",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Poemas y lenguaje figurado",
+      "description": "Comprender poemas e interpretar el lenguaje figurado, como comparaciones y personificaciones",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Explica qué quiere decir “sus ojos son dos luceros”",
+        "Encuentra una comparación en un poema",
+        "Dice qué siente al leer un poema"
+      ],
+      "assessmentPrompt": "Si un poema dice “la luna es un queso”, ¿puede {{name}} explicar qué quiere decir?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.05"
+      ]
+    },
+    {
+      "id": "le3_textos_no_literarios",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Biografías, noticias y relatos históricos",
+      "description": "Leer y comprender textos no literarios variados (biografías, noticias, relatos históricos, artículos) para aprender y formarse una opinión",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Extrae datos de una biografía",
+        "Identifica de qué trata una noticia",
+        "Da una opinión fundada"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer una noticia breve y contarte qué pasó, dónde y a quién?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.06"
+      ]
+    },
+    {
+      "id": "le3_biblioteca_investigacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Biblioteca e investigación",
+      "description": "Usar la biblioteca con diversos propósitos y buscar información sobre un tema en libros, internet, diarios, enciclopedias y atlas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Busca un tema en dos fuentes distintas",
+        "Toma notas de lo que encuentra",
+        "Usa la biblioteca para estudiar"
+      ],
+      "assessmentPrompt": "Si le piden investigar sobre un volcán chileno, ¿sabe {{name}} dónde buscar la información?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.08",
+        "cl-bases-2012:LE03.OA.09"
+      ]
+    },
+    {
+      "id": "le3_significado_claves",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Significado por contexto, raíces y afijos",
+      "description": "Deducir el significado de palabras desconocidas usando claves del contexto y el conocimiento de raíces, prefijos y sufijos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Deduce una palabra por lo que dice la oración",
+        "Explica que “in-” en “infeliz” significa “no”",
+        "Relaciona palabras de la misma familia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} adivinar qué significa “descontento” separando la palabra en partes?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.10"
+      ]
+    },
+    {
+      "id": "le3_diccionario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Usar el diccionario",
+      "description": "Encontrar palabras en un diccionario infantil o ilustrado usando el orden alfabético",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ordena palabras alfabéticamente",
+        "Encuentra una palabra en el diccionario",
+        "Elige la definición adecuada"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar la palabra “murciélago” en un diccionario?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.11"
+      ]
+    },
+    {
+      "id": "le3_escritura_frecuente",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Escribir con frecuencia, también sobre lo leído",
+      "description": "Escribir con frecuencia poemas, diarios, cuentos, cartas y comentarios sobre sus lecturas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Escribe un comentario sobre un libro",
+        "Escribe textos breves por iniciativa propia",
+        "Experimenta con distintos tipos de texto"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir unas líneas sobre qué le pareció el último libro que leyó?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.12"
+      ]
+    },
+    {
+      "id": "le3_narraciones_escritas",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Narraciones con conectores",
+      "description": "Escribir narraciones con una secuencia lógica de eventos, inicio, desarrollo y desenlace, usando conectores adecuados",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Usa conectores como “entonces”, “sin embargo”",
+        "Ordena los hechos con lógica",
+        "Escribe un desenlace que resuelve el problema"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un cuento corto usando palabras como “primero”, “luego” y “finalmente”?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.13"
+      ]
+    },
+    {
+      "id": "le3_articulos_parrafos",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Artículos informativos en párrafos",
+      "description": "Escribir artículos informativos organizando las ideas en párrafos y explicando el tema con información",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Escribe un párrafo por idea",
+        "Explica el tema con datos",
+        "Pone un título adecuado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir dos párrafos informando sobre un animal: uno sobre cómo es y otro sobre dónde vive?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.14"
+      ]
+    },
+    {
+      "id": "le3_textos_funcionales",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Cartas, instrucciones y afiches",
+      "description": "Escribir cartas, instrucciones, afiches y reportes con el formato adecuado y el mensaje claro",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Escribe una carta con saludo y despedida",
+        "Escribe instrucciones en orden",
+        "Diseña un afiche con mensaje claro"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir las instrucciones para preparar un sándwich, paso a paso?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.15"
+      ]
+    },
+    {
+      "id": "le3_letra_clara",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Letra clara",
+      "description": "Escribir con letra clara para que otros lean con facilidad",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Su letra es legible",
+        "Mantiene el orden en la página",
+        "Revisa la legibilidad de su texto"
+      ],
+      "assessmentPrompt": "¿Es fácil leer los cuadernos de {{name}}?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.16"
+      ]
+    },
+    {
+      "id": "le3_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Propósito y destinatario",
+      "description": "Planificar la escritura definiendo propósito y destinatario, y generar ideas con conversaciones, investigación o lluvia de ideas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Dice para qué y para quién escribe",
+        "Hace una lluvia de ideas",
+        "Ordena las ideas antes de escribir"
+      ],
+      "assessmentPrompt": "Antes de escribir una invitación, ¿puede {{name}} decir a quién va dirigida y qué debe incluir?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.17"
+      ]
+    },
+    {
+      "id": "le3_revisar_editar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Revisar párrafos y conectores",
+      "description": "Revisar y editar sus textos organizando las ideas en párrafos, usando conectores y vocabulario variado, y corrigiendo la ortografía",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Separa párrafos con punto aparte",
+        "Agrega conectores donde faltan",
+        "Corrige errores al releer"
+      ],
+      "assessmentPrompt": "Al releer un texto suyo, ¿puede {{name}} encontrar dónde empezar un nuevo párrafo?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.18"
+      ]
+    },
+    {
+      "id": "le3_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Usar vocabulario nuevo",
+      "description": "Incorporar el vocabulario nuevo de lo leído y escuchado al escribir y al hablar",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Usa palabras nuevas en sus textos",
+        "Las usa al conversar",
+        "Explica su significado"
+      ],
+      "assessmentPrompt": "¿Ha usado {{name}} al hablar alguna palabra nueva que aprendió leyendo?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.19",
+        "cl-bases-2012:LE03.OA.29"
+      ]
+    },
+    {
+      "id": "le3_sustantivos_adjetivos",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Enriquecer con adjetivos y sustantivos",
+      "description": "Reemplazar y combinar artículos, sustantivos y adjetivos para precisar y enriquecer sus textos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Cambia adjetivos para describir mejor",
+        "Evita repetir sustantivos",
+        "Explica qué función cumple un adjetivo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mejorar la frase “el perro grande” con adjetivos más precisos?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.20"
+      ]
+    },
+    {
+      "id": "le3_pronombres",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Pronombres",
+      "description": "Comprender la función de los pronombres y usarlos para referirse a un sustantivo sin repetirlo",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Reemplaza un nombre repetido por “él” o “ella”",
+        "Identifica a quién se refiere un pronombre",
+        "Usa pronombres en sus textos"
+      ],
+      "assessmentPrompt": "En “Juan tiene un gato. Juan quiere al gato”, ¿puede {{name}} decirlo sin repetir “Juan” y “gato”?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.21"
+      ]
+    },
+    {
+      "id": "le3_ortografia",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Ortografía de 3° básico",
+      "description": "Escribir correctamente aplicando lo aprendido: mayúsculas, punto, signos de interrogación y exclamación, coma en enumeraciones y combinaciones ortográficas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Usa coma en enumeraciones",
+        "Usa mayúsculas correctamente",
+        "Revisa su ortografía"
+      ],
+      "assessmentPrompt": "Si le dictas a {{name}} una lista de compras en una oración, ¿pone las comas entre los productos?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.22"
+      ]
+    },
+    {
+      "id": "le3_literatura_oral",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Mitos y leyendas narrados",
+      "description": "Comprender y disfrutar cuentos, poemas, fábulas, mitos y leyendas leídos o narrados por un adulto",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Comenta un mito escuchado",
+        "Compara dos leyendas",
+        "Disfruta obras completas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte un mito o leyenda que escuchó?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.23"
+      ]
+    },
+    {
+      "id": "le3_textos_orales",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Noticias, documentales y películas",
+      "description": "Comprender textos orales como noticias, documentales y películas para obtener información",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Resume un documental breve",
+        "Identifica el tema de una noticia",
+        "Formula preguntas sobre lo visto"
+      ],
+      "assessmentPrompt": "Después de ver un documental juntos, ¿puede {{name}} contarte tres cosas que aprendió?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.24"
+      ]
+    },
+    {
+      "id": "le3_teatro_personajes",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Teatro y caracterización de personajes",
+      "description": "Disfrutar obras de teatro y caracterizar personajes para expresarse y trabajar en equipo",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Caracteriza un personaje con voz y gestos",
+        "Comenta una obra",
+        "Colabora en una representación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} imitar a un personaje de un cuento con su voz y gestos?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.25",
+        "cl-bases-2012:LE03.OA.30"
+      ]
+    },
+    {
+      "id": "le3_conversacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Conversaciones con foco",
+      "description": "Participar en conversaciones manteniendo el foco, expresando ideas, preguntando y mostrando empatía",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Mantiene el tema",
+        "Pregunta para aclarar",
+        "Muestra empatía"
+      ],
+      "assessmentPrompt": "En una conversación familiar, ¿puede {{name}} dar su opinión y escuchar la de otros?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.26"
+      ]
+    },
+    {
+      "id": "le3_convenciones",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Convenciones sociales",
+      "description": "Interactuar con cortesía en diversas situaciones sociales",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Saluda y se presenta adecuadamente",
+        "Expresa opiniones con respeto",
+        "Usa fórmulas de cortesía"
+      ],
+      "assessmentPrompt": "¿Usa {{name}} por favor y gracias sin que se lo recuerden?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.27"
+      ]
+    },
+    {
+      "id": "le3_exposicion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Exponer con introducción y desarrollo",
+      "description": "Exponer temas organizando las ideas en introducción y desarrollo, con descripciones y ejemplos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Presenta el tema al comenzar",
+        "Da ejemplos",
+        "Usa vocabulario variado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicarte un tema del colegio empezando por decir de qué va a hablar?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.28"
+      ]
+    },
+    {
+      "id": "le3_recitar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Recitar poemas",
+      "description": "Recitar poemas con entonación y expresión",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Recita de memoria",
+        "Usa entonación expresiva",
+        "Mira al público"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} recitarte un poema con expresión?",
+      "standards": [
+        "cl-bases-2012:LE03.OA.31"
+      ]
+    },
+    {
+      "id": "le4_fluidez",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Fluidez con entonación",
+      "description": "Leer en voz alta de manera fluida, respetando la puntuación y con entonación y velocidad adecuadas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Lee con entonación según el sentido",
+        "Respeta todos los signos de puntuación",
+        "Mantiene un ritmo adecuado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leerte un texto en voz alta con una entonación que haga fácil entenderlo?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.01"
+      ]
+    },
+    {
+      "id": "le4_estrategias_comprension",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Estrategias de comprensión autónomas",
+      "description": "Elegir y aplicar estrategias de comprensión (releer, visualizar, recapitular, preguntar) de manera cada vez más autónoma",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Elige qué estrategia usar",
+        "Explica cómo entendió una parte difícil",
+        "Formula preguntas inferenciales"
+      ],
+      "assessmentPrompt": "Cuando una parte de un texto no se entiende, ¿qué hace {{name}} para entenderla?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.02"
+      ]
+    },
+    {
+      "id": "le4_lectura_literaria",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Lectura literaria habitual",
+      "description": "Leer habitualmente y con gusto un repertorio amplio de literatura, incluidas novelas, mitos e historietas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Lee novelas por capítulos",
+        "Comenta lo que lee",
+        "Elige libros según sus gustos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte de qué trata el libro que está leyendo y por qué lo eligió?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.03",
+        "cl-bases-2012:LE04.OA.07"
+      ]
+    },
+    {
+      "id": "le4_comprension_narraciones",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Consecuencias y comparación de personajes",
+      "description": "Comprender narraciones determinando las consecuencias de hechos y acciones, y describiendo y comparando personajes y ambientes",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Explica qué consecuencia tuvo una acción",
+        "Compara dos personajes",
+        "Describe distintos ambientes del relato"
+      ],
+      "assessmentPrompt": "En un cuento, ¿puede {{name}} explicar qué pasó a causa de lo que hizo el personaje?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.04"
+      ]
+    },
+    {
+      "id": "le4_poesia",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Interpretar poemas",
+      "description": "Comprender poemas e interpretar su lenguaje figurado",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Interpreta metáforas simples",
+        "Explica el tema del poema",
+        "Relaciona el poema con emociones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué siente o qué imagina al leer un poema?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.05"
+      ]
+    },
+    {
+      "id": "le4_textos_no_literarios",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Textos informativos y opinión",
+      "description": "Comprender textos no literarios variados, extrayendo información, relacionando ideas y formándose una opinión",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Extrae información relevante",
+        "Relaciona la información con imágenes y tablas",
+        "Fundamenta una opinión"
+      ],
+      "assessmentPrompt": "Después de leer un artículo, ¿puede {{name}} decir si está de acuerdo y por qué?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.06"
+      ]
+    },
+    {
+      "id": "le4_biblioteca_investigacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Buscar y clasificar información",
+      "description": "Buscar y clasificar información de diversas fuentes para investigar, usando la biblioteca con distintos propósitos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Clasifica la información por subtemas",
+        "Usa más de una fuente",
+        "Registra de dónde sacó cada dato"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} buscar información de un tema en dos fuentes y ordenarla?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.08",
+        "cl-bases-2012:LE04.OA.09"
+      ]
+    },
+    {
+      "id": "le4_estrategias_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Estrategias para palabras nuevas",
+      "description": "Determinar el significado de palabras nuevas usando el contexto para elegir la acepción adecuada, raíces y afijos, preguntando o consultando diccionarios e internet",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Elige la acepción correcta según el texto",
+        "Usa raíces y afijos",
+        "Consulta fuentes"
+      ],
+      "assessmentPrompt": "Si encuentra una palabra con varios significados, ¿puede {{name}} decir cuál corresponde en ese texto?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.10"
+      ]
+    },
+    {
+      "id": "le4_escritura_frecuente",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Escribir con frecuencia, también noticias",
+      "description": "Escribir con frecuencia textos variados, incluidos comentarios de lecturas y noticias",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Escribe una noticia breve",
+        "Comenta lecturas por escrito",
+        "Escribe por iniciativa propia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir una noticia breve sobre algo que pasó en el curso o en la casa?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.11"
+      ]
+    },
+    {
+      "id": "le4_narraciones_escritas",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Narraciones con descripciones y lenguaje expresivo",
+      "description": "Escribir narraciones con secuencia lógica, conectores, descripciones y un lenguaje expresivo",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Incluye descripciones de personajes y lugares",
+        "Usa lenguaje expresivo",
+        "Mantiene la coherencia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un cuento donde describa bien al personaje principal?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.12"
+      ]
+    },
+    {
+      "id": "le4_articulos",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Artículos con idea central por párrafo",
+      "description": "Escribir artículos informativos presentando el tema en una oración y desarrollando una idea central por párrafo con sus propias palabras",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Presenta el tema al comienzo",
+        "Desarrolla una idea por párrafo",
+        "Parafrasea en vez de copiar"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un artículo corto sin copiar, explicando con sus propias palabras?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.13"
+      ]
+    },
+    {
+      "id": "le4_textos_funcionales",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Cartas, afiches y noticias",
+      "description": "Escribir cartas, instrucciones, afiches, reportes y noticias con formato adecuado y mensaje claro",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Usa el formato de cada tipo de texto",
+        "Adapta el lenguaje al destinatario",
+        "Transmite el mensaje con claridad"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un afiche para invitar a una actividad familiar?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.14"
+      ]
+    },
+    {
+      "id": "le4_letra_clara",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Letra clara",
+      "description": "Escribir con letra clara y legible",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Letra legible",
+        "Orden en la página",
+        "Revisa su presentación"
+      ],
+      "assessmentPrompt": "¿Se entiende bien la letra de {{name}} en sus trabajos?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.15"
+      ]
+    },
+    {
+      "id": "le4_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Planificar",
+      "description": "Planificar la escritura definiendo propósito y destinatario y generando ideas con distintas estrategias",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Define propósito y destinatario",
+        "Usa esquemas para organizar ideas",
+        "Investiga antes de escribir"
+      ],
+      "assessmentPrompt": "Antes de escribir, ¿hace {{name}} un esquema o una lista de ideas?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.16"
+      ]
+    },
+    {
+      "id": "le4_revisar_editar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Revisar con vocabulario preciso",
+      "description": "Revisar y editar sus textos: párrafos, conectores, vocabulario preciso, ortografía y presentación",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Cambia palabras por otras más precisas",
+        "Revisa conectores y párrafos",
+        "Corrige ortografía"
+      ],
+      "assessmentPrompt": "Al revisar un texto suyo, ¿puede {{name}} cambiar una palabra por otra más precisa?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.17"
+      ]
+    },
+    {
+      "id": "le4_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Usar vocabulario nuevo",
+      "description": "Incorporar vocabulario nuevo al escribir y al hablar",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Usa palabras nuevas por escrito",
+        "Las usa oralmente",
+        "Las explica"
+      ],
+      "assessmentPrompt": "¿Usa {{name}} palabras nuevas al contar algo?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.18",
+        "cl-bases-2012:LE04.OA.28"
+      ]
+    },
+    {
+      "id": "le4_adverbios",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Adverbios",
+      "description": "Comprender la función de los adverbios (cómo, cuándo, dónde) y usarlos para precisar sus textos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Identifica adverbios en una oración",
+        "Agrega adverbios para precisar",
+        "Explica qué información aportan"
+      ],
+      "assessmentPrompt": "En “corrió rápidamente ayer”, ¿puede {{name}} decir qué palabras indican cómo y cuándo?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.19"
+      ]
+    },
+    {
+      "id": "le4_verbos",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Verbos y concordancia con el sujeto",
+      "description": "Comprender la función de los verbos y mantener la concordancia con el sujeto",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Identifica el verbo de una oración",
+        "Corrige “los niños juega”",
+        "Conjuga en distintos tiempos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar el error en “mis amigos va al parque”?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.20"
+      ]
+    },
+    {
+      "id": "le4_ortografia",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Ortografía: b-v, h y acentuación",
+      "description": "Escribir correctamente aplicando las reglas aprendidas y además b-v, h de uso frecuente y otras reglas del nivel",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Escribe bien palabras con b y v frecuentes",
+        "Usa h en palabras de uso común",
+        "Revisa su ortografía"
+      ],
+      "assessmentPrompt": "Si le dictas “había un hombre que volvía”, ¿lo escribe {{name}} con la ortografía correcta?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.21"
+      ]
+    },
+    {
+      "id": "le4_literatura_oral",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Capítulos de novelas narrados",
+      "description": "Disfrutar obras narradas o leídas por un adulto, incluidos capítulos de novelas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Sigue una novela leída por capítulos",
+        "Recuerda lo ocurrido",
+        "Anticipa lo que viene"
+      ],
+      "assessmentPrompt": "¿Disfruta {{name}} que le lean un capítulo de un libro antes de dormir?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.22"
+      ]
+    },
+    {
+      "id": "le4_textos_orales",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Testimonios y documentales",
+      "description": "Comprender textos orales variados, incluidos testimonios, para obtener información",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Resume un testimonio",
+        "Distingue hechos de opiniones",
+        "Formula preguntas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte lo que entendió de una entrevista o testimonio que escuchó?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.23"
+      ]
+    },
+    {
+      "id": "le4_teatro_personajes",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Teatro y caracterización",
+      "description": "Disfrutar el teatro y caracterizar personajes en equipo",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Caracteriza personajes",
+        "Comenta obras",
+        "Trabaja en equipo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} representar una escena con amigos?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.24",
+        "cl-bases-2012:LE04.OA.29"
+      ]
+    },
+    {
+      "id": "le4_conversacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Fundamentar opiniones",
+      "description": "Participar en conversaciones expresando y fundamentando sus opiniones, manteniendo el foco",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Da razones de su opinión",
+        "Mantiene el tema",
+        "Escucha y responde"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir su opinión sobre algo y explicar por qué piensa así?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.25"
+      ]
+    },
+    {
+      "id": "le4_convenciones",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Convenciones sociales",
+      "description": "Interactuar con cortesía en diferentes situaciones",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Adecua su trato",
+        "Usa fórmulas de cortesía",
+        "Expresa sentimientos con respeto"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cómo dirigirse a un adulto que no conoce?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.26"
+      ]
+    },
+    {
+      "id": "le4_exposicion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Exponer con introducción, desarrollo y cierre",
+      "description": "Exponer con introducción, desarrollo y cierre, ejemplos y vocabulario variado",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Tiene introducción, desarrollo y cierre",
+        "Usa ejemplos",
+        "Habla con claridad"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} presentar un tema con un inicio, un desarrollo y una conclusión?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.27"
+      ]
+    },
+    {
+      "id": "le4_recitar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Recitar poemas",
+      "description": "Recitar poemas con entonación y expresión",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Recita con expresión",
+        "Mantiene contacto visual",
+        "Memoriza poemas más largos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} recitar un poema completo de memoria?",
+      "standards": [
+        "cl-bases-2012:LE04.OA.30"
+      ]
+    },
+    {
+      "id": "le5_fluidez",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Fluidez automática y prosodia",
+      "description": "Leer de manera fluida decodificando automáticamente la mayoría de las palabras y respetando la prosodia que indican los signos de puntuación",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Lee sin esfuerzo visible la mayoría de las palabras",
+        "Ajusta pausas y entonación a la puntuación",
+        "Lee textos más largos sin perder el ritmo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leerte un párrafo de un libro de su edad sin trabarse y con buen ritmo?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.01"
+      ]
+    },
+    {
+      "id": "le5_estrategias_comprension",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Estrategias: preguntar e inferir",
+      "description": "Aplicar estrategias de comprensión como releer, formular preguntas, organizar la información y hacer inferencias",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Formula preguntas sobre lo leído",
+        "Organiza la información en esquemas",
+        "Infiere lo que el texto no dice"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decirte algo que entendió del texto aunque no estaba escrito directamente?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.02"
+      ]
+    },
+    {
+      "id": "le5_lectura_literaria",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Literatura y su valor cultural",
+      "description": "Leer habitualmente un repertorio amplio de literatura y reconocer su valor social y cultural",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Lee obras variadas por gusto",
+        "Relaciona una obra con su cultura de origen",
+        "Recomienda lecturas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contarte qué enseña o muestra de su cultura una leyenda que leyó?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.03",
+        "cl-bases-2012:LE05.OA.09"
+      ]
+    },
+    {
+      "id": "le5_analisis_narraciones",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Analizar narraciones",
+      "description": "Analizar narraciones interpretando el lenguaje figurado, opinando sobre las actitudes de los personajes con fundamentos y relacionando hechos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Opina sobre lo que hizo un personaje con razones del texto",
+        "Interpreta expresiones figuradas",
+        "Explica cómo cambia un personaje"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decirte si está de acuerdo con lo que hizo el personaje y por qué?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.04"
+      ]
+    },
+    {
+      "id": "le5_analisis_poemas",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Lenguaje poético",
+      "description": "Analizar poemas explicando cómo el lenguaje poético apela a los sentidos, sugiere estados de ánimo y crea imágenes",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Identifica imágenes sensoriales",
+        "Describe el estado de ánimo del poema",
+        "Explica una figura literaria"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué imágenes o sensaciones le provoca un poema?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.05"
+      ]
+    },
+    {
+      "id": "le5_textos_no_literarios",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Comprender textos informativos",
+      "description": "Comprender textos no literarios extrayendo información, relacionando ideas, interpretando gráficos y tablas y formándose una opinión",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Interpreta un gráfico dentro de un texto",
+        "Relaciona ideas de distintos párrafos",
+        "Fundamenta su opinión"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicarte un gráfico que aparece en una noticia?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.06"
+      ]
+    },
+    {
+      "id": "le5_evaluar_fuentes",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Evaluar críticamente la información",
+      "description": "Evaluar textos de distinta procedencia: quién es el emisor, cuál es su propósito, a quién se dirige y si la información es suficiente",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Identifica quién escribió y para qué",
+        "Detecta si falta información",
+        "Distingue hechos de opiniones"
+      ],
+      "assessmentPrompt": "Frente a una noticia en internet, ¿puede {{name}} decir quién la publicó y con qué intención?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.07"
+      ]
+    },
+    {
+      "id": "le5_sintetizar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Sintetizar ideas principales",
+      "description": "Sintetizar y registrar las ideas principales de textos para estudiar, investigar o recordar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Resume un texto en pocas oraciones",
+        "Hace esquemas o mapas conceptuales",
+        "Distingue ideas principales de detalles"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} resumir un capítulo de su libro de Historia en tres ideas?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.08"
+      ]
+    },
+    {
+      "id": "le5_biblioteca_investigacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Seleccionar información relevante",
+      "description": "Buscar y seleccionar la información más relevante sobre un tema en fuentes variadas, y usar la biblioteca con distintos propósitos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Descarta información que no sirve",
+        "Selecciona fuentes adecuadas",
+        "Usa la biblioteca para informarse"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} elegir, entre varios resultados de búsqueda, cuál sirve más para su tarea?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.10",
+        "cl-bases-2012:LE05.OA.11"
+      ]
+    },
+    {
+      "id": "le5_estrategias_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Estrategias de vocabulario",
+      "description": "Determinar el significado de palabras nuevas con claves del texto, raíces y afijos, preguntando o consultando fuentes",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Usa el contexto para elegir la acepción",
+        "Analiza la estructura de la palabra",
+        "Consulta fuentes confiables"
+      ],
+      "assessmentPrompt": "¿Qué hace {{name}} cuando encuentra una palabra que no conoce mientras lee?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.12"
+      ]
+    },
+    {
+      "id": "le5_escritura_frecuente",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Escribir con frecuencia, también blogs",
+      "description": "Escribir con frecuencia textos variados, incluidos blogs, para expresar ideas con creatividad",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Escribe textos por iniciativa propia",
+        "Experimenta con formatos digitales",
+        "Comparte lo que escribe"
+      ],
+      "assessmentPrompt": "¿Escribe {{name}} por gusto, por ejemplo un diario, poemas o un blog?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.13"
+      ]
+    },
+    {
+      "id": "le5_narraciones_escritas",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Narraciones con diálogo",
+      "description": "Escribir narraciones con estructura clara, conectores, descripciones y diálogo cuando corresponde",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Incluye diálogos con raya",
+        "Usa conectores variados",
+        "Describe personajes y lugares"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un cuento donde los personajes conversen?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.14"
+      ]
+    },
+    {
+      "id": "le5_articulos_fuentes",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Artículos con fuentes",
+      "description": "Escribir artículos informativos con una idea central por párrafo, agregando las fuentes utilizadas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Cita las fuentes al final",
+        "Desarrolla una idea por párrafo",
+        "Presenta el tema al inicio"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un artículo corto y anotar de dónde sacó la información?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.15"
+      ]
+    },
+    {
+      "id": "le5_comentarios_lecturas",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Comentar lecturas por escrito",
+      "description": "Escribir para compartir impresiones sobre sus lecturas, desarrollando un tema del texto y fundamentando con ejemplos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Elige un tema relevante del texto",
+        "Fundamenta con ejemplos",
+        "Expresa su impresión personal"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un párrafo sobre por qué le gustó o no un libro, con ejemplos?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.16"
+      ]
+    },
+    {
+      "id": "le5_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Planificar y organizar ideas",
+      "description": "Planificar textos estableciendo propósito y destinatario, generando ideas desde sus conocimientos e investigación y organizándolas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Hace un esquema antes de escribir",
+        "Organiza las ideas en orden",
+        "Investiga para generar ideas"
+      ],
+      "assessmentPrompt": "Antes de una tarea escrita, ¿organiza {{name}} sus ideas en un esquema?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.17"
+      ]
+    },
+    {
+      "id": "le5_revisar_editar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Revisar y desarrollar ideas",
+      "description": "Revisar y editar textos desarrollando las ideas con más información, vocabulario preciso y variado, y corrigiendo forma y ortografía",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Agrega información donde falta",
+        "Reemplaza palabras repetidas",
+        "Corrige ortografía y puntuación"
+      ],
+      "assessmentPrompt": "Al releer un texto, ¿agrega {{name}} información para que se entienda mejor?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.18"
+      ]
+    },
+    {
+      "id": "le5_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Vocabulario nuevo",
+      "description": "Incorporar vocabulario nuevo al escribir y al hablar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Usa palabras nuevas por escrito",
+        "Las usa oralmente",
+        "Las define"
+      ],
+      "assessmentPrompt": "¿Usa {{name}} en conversaciones palabras que aprendió leyendo?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.19",
+        "cl-bases-2012:LE05.OA.29"
+      ]
+    },
+    {
+      "id": "le5_sinonimos",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Matices entre sinónimos",
+      "description": "Distinguir matices entre sinónimos al leer, hablar y escribir",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Explica la diferencia entre “mirar” y “observar”",
+        "Elige el sinónimo más preciso",
+        "Reconoce matices en un texto"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar la diferencia entre “caminar” y “pasear”?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.20"
+      ]
+    },
+    {
+      "id": "le5_conjugacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Conjugar verbos regulares",
+      "description": "Conjugar correctamente los verbos regulares al escribir",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Conjuga en presente, pasado y futuro",
+        "Mantiene el tiempo verbal en un texto",
+        "Corrige conjugaciones erradas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir “yo camino” en pasado y en futuro?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.21"
+      ]
+    },
+    {
+      "id": "le5_ortografia",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Ortografía: c-s-z, raya y acento diacrítico",
+      "description": "Aplicar las reglas aprendidas además del uso de c, s y z, la raya para el diálogo y el acento diacrítico (tú/tu, él/el)",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Distingue “tú” de “tu”",
+        "Usa la raya en diálogos",
+        "Escribe bien palabras frecuentes con c, s y z"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cuándo “tu” lleva tilde y cuándo no?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.22"
+      ]
+    },
+    {
+      "id": "le5_literatura_oral",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Disfrutar obras narradas",
+      "description": "Disfrutar obras completas leídas o narradas por un adulto, incluidas novelas por capítulos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Sigue una historia larga",
+        "Comenta lo escuchado",
+        "Anticipa lo que viene"
+      ],
+      "assessmentPrompt": "¿Disfruta {{name}} escuchar audiolibros o que le lean?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.23"
+      ]
+    },
+    {
+      "id": "le5_textos_orales",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Entrevistas y relaciones entre ideas",
+      "description": "Comprender textos orales como entrevistas y testimonios, relacionando ideas y formulando preguntas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Relaciona ideas de una entrevista",
+        "Distingue hechos de opiniones",
+        "Formula preguntas pertinentes"
+      ],
+      "assessmentPrompt": "Después de escuchar una entrevista, ¿puede {{name}} decir qué opina la persona entrevistada?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.24"
+      ]
+    },
+    {
+      "id": "le5_apreciar_teatro",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Apreciar teatro y películas",
+      "description": "Apreciar obras de teatro y películas, discutiendo la historia y describiendo a los personajes por su forma de hablar y actuar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Comenta aspectos de una película",
+        "Describe a un personaje por cómo habla",
+        "Compara obras"
+      ],
+      "assessmentPrompt": "Después de ver una película, ¿puede {{name}} describirte a un personaje por cómo hablaba y actuaba?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.25"
+      ]
+    },
+    {
+      "id": "le5_dialogar_acuerdos",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Dialogar y buscar acuerdos",
+      "description": "Dialogar para desarrollar ideas y buscar acuerdos: mantener el foco, aceptar sugerencias y mostrar desacuerdo con respeto",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Busca acuerdos en una discusión",
+        "Expresa desacuerdo con respeto",
+        "Acepta sugerencias"
+      ],
+      "assessmentPrompt": "Si hay un desacuerdo en la familia sobre un plan, ¿puede {{name}} proponer una solución respetuosa?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.26"
+      ]
+    },
+    {
+      "id": "le5_convenciones",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Convenciones sociales",
+      "description": "Interactuar con cortesía en diversas situaciones, adecuándose al contexto",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Adecua su registro",
+        "Usa fórmulas de cortesía",
+        "Expresa sentimientos con respeto"
+      ],
+      "assessmentPrompt": "¿Cambia {{name}} su forma de hablar con un adulto desconocido y con sus amigos?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.27"
+      ]
+    },
+    {
+      "id": "le5_exposicion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Exposiciones claras y fundamentadas",
+      "description": "Exponer de manera clara, coherente y cohesiva, fundamentando con ejemplos y datos y usando material de apoyo",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Fundamenta con datos",
+        "Usa apoyo visual",
+        "Mantiene la coherencia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} presentarte un tema con datos y una imagen de apoyo?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.28"
+      ]
+    },
+    {
+      "id": "le5_produccion_oral",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Producir textos orales planificados",
+      "description": "Producir textos orales planificados: poemas, narraciones, noticias, testimonios y dramatizaciones",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Prepara un relato oral",
+        "Recita o dramatiza",
+        "Relata una noticia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} preparar y contarte una noticia como si fuera periodista?",
+      "standards": [
+        "cl-bases-2012:LE05.OA.30"
+      ]
+    },
+    {
+      "id": "le6_fluidez",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Fluidez lectora experta",
+      "description": "Leer de manera fluida textos variados con decodificación automática y prosodia adecuada",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Lee con fluidez textos largos",
+        "Respeta la prosodia",
+        "Lee en silencio con eficiencia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leerte un texto informativo de corrido y con buena entonación?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.01"
+      ]
+    },
+    {
+      "id": "le6_estrategias_comprension",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Estrategias de comprensión avanzadas",
+      "description": "Aplicar estrategias como releer, preguntar, organizar información en esquemas e inferir",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Hace esquemas de lo leído",
+        "Infiere intenciones",
+        "Monitorea su comprensión"
+      ],
+      "assessmentPrompt": "¿Hace {{name}} esquemas o subraya cuando estudia?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.02"
+      ]
+    },
+    {
+      "id": "le6_lectura_literaria",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Literatura y cultura",
+      "description": "Leer habitualmente literatura variada reconociendo su valor social y cultural",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Lee por gusto obras variadas",
+        "Relaciona obras con su contexto",
+        "Comparte lecturas"
+      ],
+      "assessmentPrompt": "¿Qué libro recomendaría {{name}} a un amigo y por qué?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.03",
+        "cl-bases-2012:LE06.OA.09"
+      ]
+    },
+    {
+      "id": "le6_analisis_narraciones",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Acciones principales y sus efectos",
+      "description": "Analizar narraciones identificando las acciones principales y explicando cómo influyen en la historia, y analizando personajes y narrador",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica cómo una acción cambia la historia",
+        "Analiza la evolución de un personaje",
+        "Relaciona el relato con su experiencia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué momento del libro cambió el rumbo de la historia?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.04"
+      ]
+    },
+    {
+      "id": "le6_analisis_poemas",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Analizar poemas",
+      "description": "Analizar cómo el lenguaje poético apela a los sentidos, sugiere estados de ánimo y crea imágenes",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Identifica figuras literarias",
+        "Explica el efecto del lenguaje",
+        "Relaciona forma y sentido"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar en una canción o poema una comparación o metáfora y explicarla?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.05"
+      ]
+    },
+    {
+      "id": "le6_textos_no_literarios",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Comprender textos informativos complejos",
+      "description": "Comprender textos no literarios relacionando información, interpretando elementos gráficos y formándose una opinión",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Integra texto e imágenes",
+        "Compara información",
+        "Fundamenta su opinión"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicarte una infografía?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.06"
+      ]
+    },
+    {
+      "id": "le6_evaluar_fuentes",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Evaluar información críticamente",
+      "description": "Evaluar textos de diversa procedencia: emisor, propósito, destinatario y suficiencia de la información",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Evalúa la confiabilidad de una fuente",
+        "Identifica el propósito",
+        "Detecta información incompleta"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir si una página de internet es confiable y por qué?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.07"
+      ]
+    },
+    {
+      "id": "le6_sintetizar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Sintetizar y ordenar ideas",
+      "description": "Sintetizar, registrar y ordenar las ideas principales de textos para estudiar o investigar",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Ordena ideas jerárquicamente",
+        "Resume con sus palabras",
+        "Usa organizadores gráficos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} hacer un mapa conceptual de lo que estudió?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.08"
+      ]
+    },
+    {
+      "id": "le6_biblioteca_investigacion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Comparar información de fuentes",
+      "description": "Buscar y comparar información de distintas fuentes para investigar, usando la biblioteca con diversos propósitos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Compara dos fuentes sobre un tema",
+        "Detecta contradicciones",
+        "Elige la fuente más confiable"
+      ],
+      "assessmentPrompt": "Si dos páginas dicen cosas distintas, ¿qué hace {{name}} para saber cuál tiene razón?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.10",
+        "cl-bases-2012:LE06.OA.11"
+      ]
+    },
+    {
+      "id": "le6_estrategias_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Lectura",
+      "name": "Estrategias de vocabulario",
+      "description": "Determinar el significado de palabras nuevas con claves contextuales, raíces y afijos y consulta de fuentes",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Usa claves contextuales",
+        "Analiza raíces y afijos",
+        "Consulta fuentes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} deducir qué significa “inmigrante” separando la palabra?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.12"
+      ]
+    },
+    {
+      "id": "le6_escritura_frecuente",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Escribir con frecuencia",
+      "description": "Escribir con frecuencia textos variados, incluidos blogs",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Escribe por iniciativa propia",
+        "Varía los formatos",
+        "Comparte lo que escribe"
+      ],
+      "assessmentPrompt": "¿Tiene {{name}} algún espacio donde escriba por gusto?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.13"
+      ]
+    },
+    {
+      "id": "le6_narraciones_escritas",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Narraciones coherentes",
+      "description": "Escribir narraciones con estructura clara, conectores, oraciones coherentes, descripciones y diálogo",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Mantiene la coherencia",
+        "Usa diálogo y descripción",
+        "Usa conectores variados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un relato de una experiencia personal que tenga un buen final?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.14"
+      ]
+    },
+    {
+      "id": "le6_articulos",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Artículos con estructura clara",
+      "description": "Escribir artículos informativos con estructura clara, una idea central por párrafo y fuentes",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Organiza introducción, desarrollo y conclusión",
+        "Cita fuentes",
+        "Usa sus propias palabras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un artículo con introducción, desarrollo y conclusión?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.15"
+      ]
+    },
+    {
+      "id": "le6_comentarios_lecturas",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Comentar lecturas con fundamentos",
+      "description": "Escribir comentarios sobre sus lecturas desarrollando un tema relevante y fundamentando con ejemplos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Desarrolla un tema del texto",
+        "Fundamenta con citas o ejemplos",
+        "Expresa su postura"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir qué tema importante trata un libro que leyó?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.16"
+      ]
+    },
+    {
+      "id": "le6_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Planificar textos",
+      "description": "Planificar textos estableciendo propósito, destinatario y organización de las ideas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Define propósito y destinatario",
+        "Organiza las ideas",
+        "Investiga antes"
+      ],
+      "assessmentPrompt": "¿Planifica {{name}} sus trabajos escritos antes de empezar?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.17"
+      ]
+    },
+    {
+      "id": "le6_revisar_editar",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Revisar: ejemplos, datos y justificaciones",
+      "description": "Revisar y editar agregando ejemplos, datos y justificaciones, con vocabulario preciso y correcciones de forma",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Agrega ejemplos y datos",
+        "Justifica sus ideas",
+        "Corrige forma y ortografía"
+      ],
+      "assessmentPrompt": "Al revisar un texto, ¿agrega {{name}} ejemplos o datos para fundamentar lo que dice?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.18"
+      ]
+    },
+    {
+      "id": "le6_vocabulario",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Vocabulario nuevo",
+      "description": "Incorporar vocabulario nuevo al escribir y al hablar",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Usa palabras nuevas por escrito",
+        "Las usa oralmente",
+        "Las define"
+      ],
+      "assessmentPrompt": "¿Ha incorporado {{name}} palabras nuevas a su forma de hablar?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.19",
+        "cl-bases-2012:LE06.OA.30"
+      ]
+    },
+    {
+      "id": "le6_recursos_expresivos",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Decir lo mismo de distintas maneras",
+      "description": "Ampliar la capacidad expresiva usando sinónimos, hipónimos e hiperónimos, locuciones y comparaciones",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Usa hiperónimos (“animal” por “perro”)",
+        "Reformula una idea de dos maneras",
+        "Usa comparaciones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir la misma idea de dos formas distintas?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.20"
+      ]
+    },
+    {
+      "id": "le6_participios",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Participios irregulares",
+      "description": "Usar correctamente los participios irregulares (roto, abierto, dicho, escrito, puesto, vuelto)",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Escribe “he escrito” y no “he escribido”",
+        "Corrige “rompido”",
+        "Usa participios en sus textos"
+      ],
+      "assessmentPrompt": "¿Dice {{name}} “se ha roto” y “he escrito” correctamente?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.21"
+      ]
+    },
+    {
+      "id": "le6_ortografia",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Escritura",
+      "name": "Ortografía de 6° básico",
+      "description": "Aplicar las reglas de ortografía literal, acentual y puntual aprendidas, más las del nivel, como la escritura de verbos con h",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Acentúa correctamente",
+        "Usa bien la puntuación",
+        "Escribe verbos con h correctamente"
+      ],
+      "assessmentPrompt": "¿Revisa {{name}} la ortografía de sus textos antes de entregarlos?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.22"
+      ]
+    },
+    {
+      "id": "le6_literatura_oral",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Disfrutar obras narradas",
+      "description": "Disfrutar obras completas narradas o leídas por un adulto",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Sigue historias largas",
+        "Comenta",
+        "Anticipa"
+      ],
+      "assessmentPrompt": "¿Escucha {{name}} audiolibros o podcasts de historias?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.23"
+      ]
+    },
+    {
+      "id": "le6_textos_orales",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Reportajes y entrevistas",
+      "description": "Comprender textos orales como reportajes y entrevistas, relacionando ideas y evaluando la información",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Relaciona ideas",
+        "Evalúa lo escuchado",
+        "Formula preguntas"
+      ],
+      "assessmentPrompt": "Después de un reportaje en la tele, ¿puede {{name}} resumir las ideas principales?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.24"
+      ]
+    },
+    {
+      "id": "le6_publicidad",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Evaluar mensajes publicitarios",
+      "description": "Evaluar críticamente la publicidad: identificar emisor, intención y destinatario, y reconocer estereotipos y recursos persuasivos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Identifica a quién se dirige un aviso",
+        "Explica qué quiere lograr el emisor",
+        "Detecta estereotipos"
+      ],
+      "assessmentPrompt": "Frente a un comercial, ¿puede {{name}} decir qué quiere lograr y a quién está dirigido?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.25"
+      ]
+    },
+    {
+      "id": "le6_apreciar_teatro",
+      "type": "CONCEPTUAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Apreciar teatro y películas",
+      "description": "Apreciar obras y películas describiendo cómo los actores usan la voz y los gestos para expresar emociones",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe recursos de los actores",
+        "Comenta la historia",
+        "Compara obras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo un actor mostró que su personaje estaba triste?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.26"
+      ]
+    },
+    {
+      "id": "le6_dialogar_acuerdos",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Dialogar y complementar ideas",
+      "description": "Dialogar complementando las ideas de otros, ofreciendo y aceptando sugerencias, y mostrando desacuerdo con respeto",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Complementa la idea de otro",
+        "Ofrece sugerencias",
+        "Busca acuerdos"
+      ],
+      "assessmentPrompt": "En un trabajo en grupo, ¿puede {{name}} sumar a la idea de otro en vez de solo imponer la suya?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.27"
+      ]
+    },
+    {
+      "id": "le6_convenciones",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Convenciones sociales",
+      "description": "Interactuar con cortesía y registro adecuado en diversas situaciones",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Adecua el registro",
+        "Usa cortesía",
+        "Se presenta adecuadamente"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} escribir un correo formal saludando y despidiéndose?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.28"
+      ]
+    },
+    {
+      "id": "le6_exposicion",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Exposiciones fundamentadas",
+      "description": "Exponer temas de forma clara, coherente y cohesiva, fundamentando con ejemplos y datos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Fundamenta con datos",
+        "Usa apoyo visual",
+        "Responde preguntas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} presentar un tema y responder preguntas al final?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.29"
+      ]
+    },
+    {
+      "id": "le6_produccion_oral",
+      "type": "PROCEDURAL",
+      "subject": "Lenguaje y Comunicación",
+      "domain": "Comunicación oral",
+      "name": "Producir textos orales",
+      "description": "Producir textos orales espontáneos o planificados: poemas, narraciones, noticias, testimonios y dramatizaciones",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Improvisa un relato",
+        "Prepara una dramatización",
+        "Relata una noticia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} improvisar una historia a partir de tres palabras al azar?",
+      "standards": [
+        "cl-bases-2012:LE06.OA.31"
       ]
     }
   ]

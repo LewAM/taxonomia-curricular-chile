@@ -1,7 +1,7 @@
 {
   "version": "pilot-v0.1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 331,
+  "edgeCount": 520,
   "dependencies": [
     {
       "topicId": "ma1_conteo_1en1_100",
@@ -1988,6 +1988,1140 @@
       "prerequisiteId": "ma6_porcentaje",
       "strength": "hard",
       "reason": "Cada sector representa un porcentaje del total"
+    },
+    {
+      "topicId": "le1_decodificacion_simple",
+      "prerequisiteId": "le1_conciencia_fonologica",
+      "strength": "hard",
+      "reason": "Leer exige unir letras con los sonidos que ya sabe distinguir"
+    },
+    {
+      "topicId": "le1_decodificacion_simple",
+      "prerequisiteId": "le1_palabras_espacios",
+      "strength": "soft",
+      "reason": "Saber dónde empieza y termina cada palabra facilita leerla"
+    },
+    {
+      "topicId": "le1_decodificacion_compleja",
+      "prerequisiteId": "le1_decodificacion_simple",
+      "strength": "hard",
+      "reason": "Las sílabas complejas y los dígrafos se agregan a las sílabas directas"
+    },
+    {
+      "topicId": "le1_fluidez_inicial",
+      "prerequisiteId": "le1_decodificacion_simple",
+      "strength": "hard",
+      "reason": "La fluidez parte de decodificar con seguridad"
+    },
+    {
+      "topicId": "le1_fluidez_inicial",
+      "prerequisiteId": "le1_decodificacion_compleja",
+      "strength": "soft",
+      "reason": "Leer textos reales exige también sílabas complejas"
+    },
+    {
+      "topicId": "le1_estrategias_comprension",
+      "prerequisiteId": "le1_literatura_oral",
+      "strength": "soft",
+      "reason": "Conectar y visualizar se practica primero escuchando cuentos"
+    },
+    {
+      "topicId": "le1_estrategias_comprension",
+      "prerequisiteId": "le1_proposito_texto",
+      "strength": "soft",
+      "reason": "Saber que el texto trae un mensaje orienta la comprensión"
+    },
+    {
+      "topicId": "le1_comprension_narraciones",
+      "prerequisiteId": "le1_fluidez_inicial",
+      "strength": "hard",
+      "reason": "Comprender lo que se lee solo requiere leer con fluidez"
+    },
+    {
+      "topicId": "le1_comprension_narraciones",
+      "prerequisiteId": "le1_estrategias_comprension",
+      "strength": "soft",
+      "reason": "Las estrategias ayudan a extraer lo implícito"
+    },
+    {
+      "topicId": "le1_comprension_narraciones",
+      "prerequisiteId": "le1_literatura_oral",
+      "strength": "soft",
+      "reason": "Comprender historias escuchadas precede a comprenderlas leyendo"
+    },
+    {
+      "topicId": "le1_repertorio_literario",
+      "prerequisiteId": "le1_fluidez_inicial",
+      "strength": "hard",
+      "reason": "Leer de forma independiente exige cierta fluidez"
+    },
+    {
+      "topicId": "le1_repertorio_literario",
+      "prerequisiteId": "le1_gusto_lectura_biblioteca",
+      "strength": "soft",
+      "reason": "El gusto por los libros impulsa a leer más"
+    },
+    {
+      "topicId": "le1_textos_no_literarios",
+      "prerequisiteId": "le1_fluidez_inicial",
+      "strength": "hard",
+      "reason": "Leer solo notas e instrucciones exige fluidez"
+    },
+    {
+      "topicId": "le1_textos_no_literarios",
+      "prerequisiteId": "le1_proposito_texto",
+      "strength": "hard",
+      "reason": "Cada texto informativo tiene un propósito distinto"
+    },
+    {
+      "topicId": "le1_experimentar_escritura",
+      "prerequisiteId": "le1_proposito_texto",
+      "strength": "soft",
+      "reason": "Escribir tiene sentido cuando se sabe que el texto comunica"
+    },
+    {
+      "topicId": "le1_escribir_oraciones",
+      "prerequisiteId": "le1_experimentar_escritura",
+      "strength": "hard",
+      "reason": "Las oraciones completas ordenan los primeros intentos de escribir"
+    },
+    {
+      "topicId": "le1_escribir_oraciones",
+      "prerequisiteId": "le1_decodificacion_simple",
+      "strength": "hard",
+      "reason": "Escribir palabras usa la misma correspondencia letra-sonido"
+    },
+    {
+      "topicId": "le1_escribir_oraciones",
+      "prerequisiteId": "le1_palabras_espacios",
+      "strength": "hard",
+      "reason": "Una oración escrita separa sus palabras"
+    },
+    {
+      "topicId": "le1_letra_clara",
+      "prerequisiteId": "le1_palabras_espacios",
+      "strength": "hard",
+      "reason": "Separar palabras con espacios es parte de escribir legible"
+    },
+    {
+      "topicId": "le1_vocabulario_nuevo",
+      "prerequisiteId": "le1_literatura_oral",
+      "strength": "soft",
+      "reason": "Los cuentos escuchados son la principal fuente de palabras nuevas"
+    },
+    {
+      "topicId": "le1_conversacion_grupal",
+      "prerequisiteId": "le1_literatura_oral",
+      "strength": "soft",
+      "reason": "Conversar sobre textos exige haberlos comprendido"
+    },
+    {
+      "topicId": "le1_exposicion_oral",
+      "prerequisiteId": "le1_convenciones_sociales",
+      "strength": "soft",
+      "reason": "Hablar frente a otros parte de saber dirigirse a ellos"
+    },
+    {
+      "topicId": "le1_exposicion_oral",
+      "prerequisiteId": "le1_vocabulario_nuevo",
+      "strength": "soft",
+      "reason": "Un vocabulario variado enriquece lo que cuenta"
+    },
+    {
+      "topicId": "le1_recitar",
+      "prerequisiteId": "le1_conciencia_fonologica",
+      "strength": "soft",
+      "reason": "Jugar con rimas y sonidos apoya la recitación"
+    },
+    {
+      "topicId": "le1_teatro_roles",
+      "prerequisiteId": "le1_literatura_oral",
+      "strength": "soft",
+      "reason": "Representar personajes parte de conocer las historias"
+    },
+    {
+      "topicId": "le2_decodificacion_avanzada",
+      "prerequisiteId": "le1_decodificacion_compleja",
+      "strength": "hard",
+      "reason": "Agrega hiatos, diptongos y grupos consonánticos a la decodificación"
+    },
+    {
+      "topicId": "le2_fluidez",
+      "prerequisiteId": "le1_fluidez_inicial",
+      "strength": "hard",
+      "reason": "Pasa de leer palabra a palabra a leer frases completas"
+    },
+    {
+      "topicId": "le2_fluidez",
+      "prerequisiteId": "le2_decodificacion_avanzada",
+      "strength": "soft",
+      "reason": "Leer textos reales sin detenerse exige decodificar sílabas complejas"
+    },
+    {
+      "topicId": "le2_estrategias_comprension",
+      "prerequisiteId": "le1_estrategias_comprension",
+      "strength": "hard",
+      "reason": "Agrega hacerse preguntas a conectar y visualizar"
+    },
+    {
+      "topicId": "le2_lectura_literaria",
+      "prerequisiteId": "le1_repertorio_literario",
+      "strength": "hard",
+      "reason": "Amplía el repertorio a fábulas, leyendas y cuentos de autor"
+    },
+    {
+      "topicId": "le2_lectura_literaria",
+      "prerequisiteId": "le2_fluidez",
+      "strength": "hard",
+      "reason": "Leer obras completas solo exige fluidez"
+    },
+    {
+      "topicId": "le2_comprension_narraciones",
+      "prerequisiteId": "le1_comprension_narraciones",
+      "strength": "hard",
+      "reason": "Agrega la secuencia y la descripción de personajes"
+    },
+    {
+      "topicId": "le2_comprension_narraciones",
+      "prerequisiteId": "le2_estrategias_comprension",
+      "strength": "soft",
+      "reason": "Las estrategias apoyan la comprensión de lo implícito"
+    },
+    {
+      "topicId": "le2_textos_no_literarios",
+      "prerequisiteId": "le1_textos_no_literarios",
+      "strength": "hard",
+      "reason": "Agrega la lectura de ilustraciones y símbolos"
+    },
+    {
+      "topicId": "le2_habito_biblioteca",
+      "prerequisiteId": "le1_gusto_lectura_biblioteca",
+      "strength": "hard",
+      "reason": "Convierte el gusto por los libros en un hábito"
+    },
+    {
+      "topicId": "le2_buscar_informacion",
+      "prerequisiteId": "le2_textos_no_literarios",
+      "strength": "hard",
+      "reason": "Buscar información exige comprender textos informativos"
+    },
+    {
+      "topicId": "le2_buscar_informacion",
+      "prerequisiteId": "le2_habito_biblioteca",
+      "strength": "soft",
+      "reason": "La biblioteca es un lugar para encontrar información"
+    },
+    {
+      "topicId": "le2_vocabulario",
+      "prerequisiteId": "le1_vocabulario_nuevo",
+      "strength": "hard",
+      "reason": "Continúa el hábito de averiguar y usar palabras nuevas"
+    },
+    {
+      "topicId": "le2_escritura_frecuente",
+      "prerequisiteId": "le1_escribir_oraciones",
+      "strength": "hard",
+      "reason": "Escribir textos breves parte de escribir oraciones completas"
+    },
+    {
+      "topicId": "le2_escritura_frecuente",
+      "prerequisiteId": "le1_experimentar_escritura",
+      "strength": "soft",
+      "reason": "Convierte la experimentación en práctica frecuente"
+    },
+    {
+      "topicId": "le2_narraciones_escritas",
+      "prerequisiteId": "le2_escritura_frecuente",
+      "strength": "hard",
+      "reason": "Escribir cuentos con estructura exige práctica escribiendo"
+    },
+    {
+      "topicId": "le2_narraciones_escritas",
+      "prerequisiteId": "le2_comprension_narraciones",
+      "strength": "soft",
+      "reason": "Conocer la estructura de los cuentos leídos ayuda a escribirlos"
+    },
+    {
+      "topicId": "le2_articulos_informativos",
+      "prerequisiteId": "le2_escritura_frecuente",
+      "strength": "hard",
+      "reason": "Exige práctica escribiendo oraciones"
+    },
+    {
+      "topicId": "le2_articulos_informativos",
+      "prerequisiteId": "le2_textos_no_literarios",
+      "strength": "soft",
+      "reason": "Leer artículos muestra cómo se escriben"
+    },
+    {
+      "topicId": "le2_letra_clara",
+      "prerequisiteId": "le1_letra_clara",
+      "strength": "hard",
+      "reason": "Consolida la caligrafía legible"
+    },
+    {
+      "topicId": "le2_planificar_escritura",
+      "prerequisiteId": "le2_escritura_frecuente",
+      "strength": "soft",
+      "reason": "Planificar tiene sentido cuando ya se escriben textos"
+    },
+    {
+      "topicId": "le2_revisar_editar",
+      "prerequisiteId": "le2_planificar_escritura",
+      "strength": "soft",
+      "reason": "Revisar completa el proceso que empieza al planificar"
+    },
+    {
+      "topicId": "le2_revisar_editar",
+      "prerequisiteId": "le2_ortografia",
+      "strength": "soft",
+      "reason": "Revisar incluye corregir la ortografía conocida"
+    },
+    {
+      "topicId": "le2_sustantivos_adjetivos",
+      "prerequisiteId": "le1_escribir_oraciones",
+      "strength": "hard",
+      "reason": "Las clases de palabras se reconocen dentro de oraciones"
+    },
+    {
+      "topicId": "le2_concordancia",
+      "prerequisiteId": "le2_sustantivos_adjetivos",
+      "strength": "hard",
+      "reason": "La concordancia relaciona artículos, sustantivos y adjetivos"
+    },
+    {
+      "topicId": "le2_ortografia",
+      "prerequisiteId": "le2_decodificacion_avanzada",
+      "strength": "hard",
+      "reason": "Escribir ce-ci y gue-gui usa lo aprendido al leerlas"
+    },
+    {
+      "topicId": "le2_ortografia",
+      "prerequisiteId": "le1_escribir_oraciones",
+      "strength": "hard",
+      "reason": "Mayúscula inicial y punto final son parte de la oración"
+    },
+    {
+      "topicId": "le2_literatura_oral",
+      "prerequisiteId": "le1_literatura_oral",
+      "strength": "hard",
+      "reason": "Continúa el disfrute de obras narradas"
+    },
+    {
+      "topicId": "le2_textos_orales",
+      "prerequisiteId": "le1_textos_orales",
+      "strength": "hard",
+      "reason": "Agrega identificar el propósito de lo escuchado"
+    },
+    {
+      "topicId": "le2_teatro_roles",
+      "prerequisiteId": "le1_teatro_roles",
+      "strength": "hard",
+      "reason": "Continúa la expresión dramática"
+    },
+    {
+      "topicId": "le2_conversacion",
+      "prerequisiteId": "le1_conversacion_grupal",
+      "strength": "hard",
+      "reason": "Agrega mantener el foco y la empatía"
+    },
+    {
+      "topicId": "le2_convenciones",
+      "prerequisiteId": "le1_convenciones_sociales",
+      "strength": "hard",
+      "reason": "Amplía la cortesía a nuevas situaciones"
+    },
+    {
+      "topicId": "le2_exposicion_oral",
+      "prerequisiteId": "le1_exposicion_oral",
+      "strength": "hard",
+      "reason": "Agrega frases descriptivas y mayor coherencia"
+    },
+    {
+      "topicId": "le2_exposicion_oral",
+      "prerequisiteId": "le2_vocabulario",
+      "strength": "soft",
+      "reason": "Un vocabulario variado mejora la exposición"
+    },
+    {
+      "topicId": "le2_recitar",
+      "prerequisiteId": "le1_recitar",
+      "strength": "hard",
+      "reason": "Agrega expresión a la recitación"
+    },
+    {
+      "topicId": "le3_fluidez",
+      "prerequisiteId": "le2_fluidez",
+      "strength": "hard",
+      "reason": "Agrega coma, signos y velocidad adecuada"
+    },
+    {
+      "topicId": "le3_estrategias_comprension",
+      "prerequisiteId": "le2_estrategias_comprension",
+      "strength": "hard",
+      "reason": "Agrega releer y recapitular"
+    },
+    {
+      "topicId": "le3_lectura_literaria",
+      "prerequisiteId": "le2_lectura_literaria",
+      "strength": "hard",
+      "reason": "Amplía a mitos, novelas e historietas"
+    },
+    {
+      "topicId": "le3_comprension_narraciones",
+      "prerequisiteId": "le2_comprension_narraciones",
+      "strength": "hard",
+      "reason": "Agrega la descripción del ambiente"
+    },
+    {
+      "topicId": "le3_poesia_figurado",
+      "prerequisiteId": "le2_lectura_literaria",
+      "strength": "hard",
+      "reason": "Interpreta los poemas que ya disfruta"
+    },
+    {
+      "topicId": "le3_textos_no_literarios",
+      "prerequisiteId": "le2_textos_no_literarios",
+      "strength": "hard",
+      "reason": "Amplía a biografías, noticias y relatos históricos"
+    },
+    {
+      "topicId": "le3_biblioteca_investigacion",
+      "prerequisiteId": "le2_buscar_informacion",
+      "strength": "hard",
+      "reason": "Busca en fuentes variadas, no solo en una dada"
+    },
+    {
+      "topicId": "le3_significado_claves",
+      "prerequisiteId": "le2_vocabulario",
+      "strength": "hard",
+      "reason": "Agrega estrategias para deducir significados"
+    },
+    {
+      "topicId": "le3_diccionario",
+      "prerequisiteId": "le2_vocabulario",
+      "strength": "hard",
+      "reason": "Agrega el diccionario como herramienta"
+    },
+    {
+      "topicId": "le3_escritura_frecuente",
+      "prerequisiteId": "le2_escritura_frecuente",
+      "strength": "hard",
+      "reason": "Agrega comentarios sobre lecturas"
+    },
+    {
+      "topicId": "le3_narraciones_escritas",
+      "prerequisiteId": "le2_narraciones_escritas",
+      "strength": "hard",
+      "reason": "Agrega conectores y secuencia lógica"
+    },
+    {
+      "topicId": "le3_articulos_parrafos",
+      "prerequisiteId": "le2_articulos_informativos",
+      "strength": "hard",
+      "reason": "Organiza la información en párrafos"
+    },
+    {
+      "topicId": "le3_textos_funcionales",
+      "prerequisiteId": "le2_escritura_frecuente",
+      "strength": "hard",
+      "reason": "Escribe textos con formatos propios"
+    },
+    {
+      "topicId": "le3_letra_clara",
+      "prerequisiteId": "le2_letra_clara",
+      "strength": "hard",
+      "reason": "Consolida la legibilidad"
+    },
+    {
+      "topicId": "le3_planificar",
+      "prerequisiteId": "le2_planificar_escritura",
+      "strength": "hard",
+      "reason": "Agrega propósito y destinatario"
+    },
+    {
+      "topicId": "le3_revisar_editar",
+      "prerequisiteId": "le2_revisar_editar",
+      "strength": "hard",
+      "reason": "Agrega párrafos y conectores a la revisión"
+    },
+    {
+      "topicId": "le3_vocabulario",
+      "prerequisiteId": "le2_vocabulario",
+      "strength": "hard",
+      "reason": "Continúa el uso de palabras nuevas"
+    },
+    {
+      "topicId": "le3_sustantivos_adjetivos",
+      "prerequisiteId": "le2_sustantivos_adjetivos",
+      "strength": "hard",
+      "reason": "Usa las clases de palabras para enriquecer textos"
+    },
+    {
+      "topicId": "le3_pronombres",
+      "prerequisiteId": "le2_sustantivos_adjetivos",
+      "strength": "hard",
+      "reason": "Un pronombre reemplaza a un sustantivo"
+    },
+    {
+      "topicId": "le3_ortografia",
+      "prerequisiteId": "le2_ortografia",
+      "strength": "hard",
+      "reason": "Suma reglas nuevas a las conocidas"
+    },
+    {
+      "topicId": "le3_literatura_oral",
+      "prerequisiteId": "le2_literatura_oral",
+      "strength": "hard",
+      "reason": "Agrega mitos"
+    },
+    {
+      "topicId": "le3_textos_orales",
+      "prerequisiteId": "le2_textos_orales",
+      "strength": "hard",
+      "reason": "Amplía a noticias, documentales y películas"
+    },
+    {
+      "topicId": "le3_teatro_personajes",
+      "prerequisiteId": "le2_teatro_roles",
+      "strength": "hard",
+      "reason": "Pasa de asumir roles a caracterizar personajes"
+    },
+    {
+      "topicId": "le3_conversacion",
+      "prerequisiteId": "le2_conversacion",
+      "strength": "hard",
+      "reason": "Continúa el desarrollo de la conversación"
+    },
+    {
+      "topicId": "le3_convenciones",
+      "prerequisiteId": "le2_convenciones",
+      "strength": "hard",
+      "reason": "Consolida la cortesía"
+    },
+    {
+      "topicId": "le3_exposicion",
+      "prerequisiteId": "le2_exposicion_oral",
+      "strength": "hard",
+      "reason": "Agrega organización en introducción y desarrollo"
+    },
+    {
+      "topicId": "le3_recitar",
+      "prerequisiteId": "le2_recitar",
+      "strength": "hard",
+      "reason": "Continúa la recitación expresiva"
+    },
+    {
+      "topicId": "le3_estrategias_comprension",
+      "prerequisiteId": "le3_fluidez",
+      "strength": "soft",
+      "reason": "Leer con fluidez libera atención para comprender"
+    },
+    {
+      "topicId": "le3_comprension_narraciones",
+      "prerequisiteId": "le3_estrategias_comprension",
+      "strength": "soft",
+      "reason": "Las estrategias apoyan las inferencias"
+    },
+    {
+      "topicId": "le3_poesia_figurado",
+      "prerequisiteId": "le3_significado_claves",
+      "strength": "soft",
+      "reason": "Las claves del contexto ayudan a interpretar imágenes"
+    },
+    {
+      "topicId": "le3_diccionario",
+      "prerequisiteId": "le3_significado_claves",
+      "strength": "soft",
+      "reason": "El diccionario confirma lo deducido del contexto"
+    },
+    {
+      "topicId": "le3_biblioteca_investigacion",
+      "prerequisiteId": "le3_textos_no_literarios",
+      "strength": "hard",
+      "reason": "Investigar exige comprender textos informativos"
+    },
+    {
+      "topicId": "le3_articulos_parrafos",
+      "prerequisiteId": "le3_biblioteca_investigacion",
+      "strength": "soft",
+      "reason": "La investigación entrega la información del artículo"
+    },
+    {
+      "topicId": "le3_revisar_editar",
+      "prerequisiteId": "le3_planificar",
+      "strength": "soft",
+      "reason": "Revisar compara el texto con lo planificado"
+    },
+    {
+      "topicId": "le3_revisar_editar",
+      "prerequisiteId": "le3_pronombres",
+      "strength": "soft",
+      "reason": "Revisar incluye evitar repeticiones"
+    },
+    {
+      "topicId": "le3_textos_funcionales",
+      "prerequisiteId": "le3_planificar",
+      "strength": "soft",
+      "reason": "El formato depende del propósito y del destinatario"
+    },
+    {
+      "topicId": "le4_fluidez",
+      "prerequisiteId": "le3_fluidez",
+      "strength": "hard",
+      "reason": "Agrega entonación"
+    },
+    {
+      "topicId": "le4_estrategias_comprension",
+      "prerequisiteId": "le3_estrategias_comprension",
+      "strength": "hard",
+      "reason": "Aplica las estrategias con más autonomía"
+    },
+    {
+      "topicId": "le4_lectura_literaria",
+      "prerequisiteId": "le3_lectura_literaria",
+      "strength": "hard",
+      "reason": "Consolida la lectura habitual"
+    },
+    {
+      "topicId": "le4_comprension_narraciones",
+      "prerequisiteId": "le3_comprension_narraciones",
+      "strength": "hard",
+      "reason": "Agrega consecuencias y comparación de personajes"
+    },
+    {
+      "topicId": "le4_poesia",
+      "prerequisiteId": "le3_poesia_figurado",
+      "strength": "hard",
+      "reason": "Profundiza la interpretación"
+    },
+    {
+      "topicId": "le4_textos_no_literarios",
+      "prerequisiteId": "le3_textos_no_literarios",
+      "strength": "hard",
+      "reason": "Agrega relacionar ideas y formar opinión"
+    },
+    {
+      "topicId": "le4_biblioteca_investigacion",
+      "prerequisiteId": "le3_biblioteca_investigacion",
+      "strength": "hard",
+      "reason": "Agrega clasificar la información"
+    },
+    {
+      "topicId": "le4_estrategias_vocabulario",
+      "prerequisiteId": "le3_significado_claves",
+      "strength": "hard",
+      "reason": "Agrega elegir la acepción según el contexto"
+    },
+    {
+      "topicId": "le4_estrategias_vocabulario",
+      "prerequisiteId": "le3_diccionario",
+      "strength": "hard",
+      "reason": "Amplía a enciclopedias e internet"
+    },
+    {
+      "topicId": "le4_escritura_frecuente",
+      "prerequisiteId": "le3_escritura_frecuente",
+      "strength": "hard",
+      "reason": "Agrega noticias"
+    },
+    {
+      "topicId": "le4_narraciones_escritas",
+      "prerequisiteId": "le3_narraciones_escritas",
+      "strength": "hard",
+      "reason": "Agrega descripciones y lenguaje expresivo"
+    },
+    {
+      "topicId": "le4_articulos",
+      "prerequisiteId": "le3_articulos_parrafos",
+      "strength": "hard",
+      "reason": "Agrega una idea central por párrafo"
+    },
+    {
+      "topicId": "le4_textos_funcionales",
+      "prerequisiteId": "le3_textos_funcionales",
+      "strength": "hard",
+      "reason": "Agrega noticias"
+    },
+    {
+      "topicId": "le4_letra_clara",
+      "prerequisiteId": "le3_letra_clara",
+      "strength": "hard",
+      "reason": "Consolida la legibilidad"
+    },
+    {
+      "topicId": "le4_planificar",
+      "prerequisiteId": "le3_planificar",
+      "strength": "hard",
+      "reason": "Consolida la planificación"
+    },
+    {
+      "topicId": "le4_revisar_editar",
+      "prerequisiteId": "le3_revisar_editar",
+      "strength": "hard",
+      "reason": "Agrega precisión del vocabulario"
+    },
+    {
+      "topicId": "le4_vocabulario",
+      "prerequisiteId": "le3_vocabulario",
+      "strength": "hard",
+      "reason": "Continúa el uso de palabras nuevas"
+    },
+    {
+      "topicId": "le4_adverbios",
+      "prerequisiteId": "le3_sustantivos_adjetivos",
+      "strength": "hard",
+      "reason": "Agrega otra clase de palabra que precisa"
+    },
+    {
+      "topicId": "le4_verbos",
+      "prerequisiteId": "le3_pronombres",
+      "strength": "hard",
+      "reason": "La concordancia verbal exige reconocer el sujeto"
+    },
+    {
+      "topicId": "le4_ortografia",
+      "prerequisiteId": "le3_ortografia",
+      "strength": "hard",
+      "reason": "Suma reglas nuevas"
+    },
+    {
+      "topicId": "le4_literatura_oral",
+      "prerequisiteId": "le3_literatura_oral",
+      "strength": "hard",
+      "reason": "Agrega novelas por capítulos"
+    },
+    {
+      "topicId": "le4_textos_orales",
+      "prerequisiteId": "le3_textos_orales",
+      "strength": "hard",
+      "reason": "Agrega testimonios"
+    },
+    {
+      "topicId": "le4_teatro_personajes",
+      "prerequisiteId": "le3_teatro_personajes",
+      "strength": "hard",
+      "reason": "Continúa la caracterización"
+    },
+    {
+      "topicId": "le4_conversacion",
+      "prerequisiteId": "le3_conversacion",
+      "strength": "hard",
+      "reason": "Agrega fundamentar opiniones"
+    },
+    {
+      "topicId": "le4_convenciones",
+      "prerequisiteId": "le3_convenciones",
+      "strength": "hard",
+      "reason": "Consolida la cortesía"
+    },
+    {
+      "topicId": "le4_exposicion",
+      "prerequisiteId": "le3_exposicion",
+      "strength": "hard",
+      "reason": "Agrega el cierre"
+    },
+    {
+      "topicId": "le4_recitar",
+      "prerequisiteId": "le3_recitar",
+      "strength": "hard",
+      "reason": "Continúa la recitación"
+    },
+    {
+      "topicId": "le4_comprension_narraciones",
+      "prerequisiteId": "le4_estrategias_comprension",
+      "strength": "soft",
+      "reason": "Inferir consecuencias se apoya en las estrategias"
+    },
+    {
+      "topicId": "le4_articulos",
+      "prerequisiteId": "le4_biblioteca_investigacion",
+      "strength": "soft",
+      "reason": "La información clasificada se convierte en párrafos"
+    },
+    {
+      "topicId": "le4_revisar_editar",
+      "prerequisiteId": "le4_verbos",
+      "strength": "soft",
+      "reason": "Revisar incluye la concordancia verbal"
+    },
+    {
+      "topicId": "le4_conversacion",
+      "prerequisiteId": "le4_textos_no_literarios",
+      "strength": "soft",
+      "reason": "Formarse una opinión al leer permite fundamentarla al hablar"
+    },
+    {
+      "topicId": "le5_fluidez",
+      "prerequisiteId": "le4_fluidez",
+      "strength": "hard",
+      "reason": "Lleva la fluidez a la decodificación automática"
+    },
+    {
+      "topicId": "le5_estrategias_comprension",
+      "prerequisiteId": "le4_estrategias_comprension",
+      "strength": "hard",
+      "reason": "Agrega organización de la información e inferencias"
+    },
+    {
+      "topicId": "le5_lectura_literaria",
+      "prerequisiteId": "le4_lectura_literaria",
+      "strength": "hard",
+      "reason": "Agrega el valor social y cultural"
+    },
+    {
+      "topicId": "le5_analisis_narraciones",
+      "prerequisiteId": "le4_comprension_narraciones",
+      "strength": "hard",
+      "reason": "Pasa de comprender a analizar"
+    },
+    {
+      "topicId": "le5_analisis_poemas",
+      "prerequisiteId": "le4_poesia",
+      "strength": "hard",
+      "reason": "Analiza el lenguaje poético"
+    },
+    {
+      "topicId": "le5_textos_no_literarios",
+      "prerequisiteId": "le4_textos_no_literarios",
+      "strength": "hard",
+      "reason": "Agrega gráficos y tablas"
+    },
+    {
+      "topicId": "le5_evaluar_fuentes",
+      "prerequisiteId": "le4_textos_no_literarios",
+      "strength": "hard",
+      "reason": "Evaluar exige comprender primero"
+    },
+    {
+      "topicId": "le5_sintetizar",
+      "prerequisiteId": "le4_biblioteca_investigacion",
+      "strength": "hard",
+      "reason": "Sintetizar organiza la información reunida"
+    },
+    {
+      "topicId": "le5_biblioteca_investigacion",
+      "prerequisiteId": "le4_biblioteca_investigacion",
+      "strength": "hard",
+      "reason": "Agrega seleccionar lo más relevante"
+    },
+    {
+      "topicId": "le5_estrategias_vocabulario",
+      "prerequisiteId": "le4_estrategias_vocabulario",
+      "strength": "hard",
+      "reason": "Consolida las estrategias"
+    },
+    {
+      "topicId": "le5_escritura_frecuente",
+      "prerequisiteId": "le4_escritura_frecuente",
+      "strength": "hard",
+      "reason": "Agrega formatos digitales"
+    },
+    {
+      "topicId": "le5_narraciones_escritas",
+      "prerequisiteId": "le4_narraciones_escritas",
+      "strength": "hard",
+      "reason": "Agrega el diálogo"
+    },
+    {
+      "topicId": "le5_articulos_fuentes",
+      "prerequisiteId": "le4_articulos",
+      "strength": "hard",
+      "reason": "Agrega las fuentes"
+    },
+    {
+      "topicId": "le5_comentarios_lecturas",
+      "prerequisiteId": "le4_escritura_frecuente",
+      "strength": "hard",
+      "reason": "Profundiza la escritura sobre lecturas"
+    },
+    {
+      "topicId": "le5_planificar",
+      "prerequisiteId": "le4_planificar",
+      "strength": "hard",
+      "reason": "Agrega organizar las ideas"
+    },
+    {
+      "topicId": "le5_revisar_editar",
+      "prerequisiteId": "le4_revisar_editar",
+      "strength": "hard",
+      "reason": "Agrega desarrollar las ideas"
+    },
+    {
+      "topicId": "le5_vocabulario",
+      "prerequisiteId": "le4_vocabulario",
+      "strength": "hard",
+      "reason": "Continúa el uso de palabras nuevas"
+    },
+    {
+      "topicId": "le5_sinonimos",
+      "prerequisiteId": "le4_vocabulario",
+      "strength": "hard",
+      "reason": "Matiza el vocabulario conocido"
+    },
+    {
+      "topicId": "le5_conjugacion",
+      "prerequisiteId": "le4_verbos",
+      "strength": "hard",
+      "reason": "Profundiza el uso de los verbos"
+    },
+    {
+      "topicId": "le5_ortografia",
+      "prerequisiteId": "le4_ortografia",
+      "strength": "hard",
+      "reason": "Suma reglas nuevas"
+    },
+    {
+      "topicId": "le5_literatura_oral",
+      "prerequisiteId": "le4_literatura_oral",
+      "strength": "hard",
+      "reason": "Continúa el disfrute de obras narradas"
+    },
+    {
+      "topicId": "le5_textos_orales",
+      "prerequisiteId": "le4_textos_orales",
+      "strength": "hard",
+      "reason": "Agrega entrevistas y relaciones entre ideas"
+    },
+    {
+      "topicId": "le5_apreciar_teatro",
+      "prerequisiteId": "le4_teatro_personajes",
+      "strength": "hard",
+      "reason": "Pasa de representar a analizar"
+    },
+    {
+      "topicId": "le5_dialogar_acuerdos",
+      "prerequisiteId": "le4_conversacion",
+      "strength": "hard",
+      "reason": "Agrega buscar acuerdos"
+    },
+    {
+      "topicId": "le5_convenciones",
+      "prerequisiteId": "le4_convenciones",
+      "strength": "hard",
+      "reason": "Consolida la cortesía"
+    },
+    {
+      "topicId": "le5_exposicion",
+      "prerequisiteId": "le4_exposicion",
+      "strength": "hard",
+      "reason": "Agrega fundamentación y apoyo"
+    },
+    {
+      "topicId": "le5_produccion_oral",
+      "prerequisiteId": "le4_recitar",
+      "strength": "hard",
+      "reason": "Amplía la expresión oral a varios géneros"
+    },
+    {
+      "topicId": "le5_evaluar_fuentes",
+      "prerequisiteId": "le5_biblioteca_investigacion",
+      "strength": "soft",
+      "reason": "Seleccionar información exige evaluar su procedencia"
+    },
+    {
+      "topicId": "le5_sintetizar",
+      "prerequisiteId": "le5_estrategias_comprension",
+      "strength": "soft",
+      "reason": "Organizar la información es una estrategia de comprensión"
+    },
+    {
+      "topicId": "le5_articulos_fuentes",
+      "prerequisiteId": "le5_sintetizar",
+      "strength": "soft",
+      "reason": "Las síntesis son la base del artículo"
+    },
+    {
+      "topicId": "le5_comentarios_lecturas",
+      "prerequisiteId": "le5_analisis_narraciones",
+      "strength": "soft",
+      "reason": "Comentar con fundamentos parte del análisis"
+    },
+    {
+      "topicId": "le5_narraciones_escritas",
+      "prerequisiteId": "le5_ortografia",
+      "strength": "soft",
+      "reason": "El diálogo escrito usa la raya"
+    },
+    {
+      "topicId": "le6_fluidez",
+      "prerequisiteId": "le5_fluidez",
+      "strength": "hard",
+      "reason": "Consolida la fluidez"
+    },
+    {
+      "topicId": "le6_estrategias_comprension",
+      "prerequisiteId": "le5_estrategias_comprension",
+      "strength": "hard",
+      "reason": "Consolida las estrategias"
+    },
+    {
+      "topicId": "le6_lectura_literaria",
+      "prerequisiteId": "le5_lectura_literaria",
+      "strength": "hard",
+      "reason": "Continúa la lectura habitual"
+    },
+    {
+      "topicId": "le6_analisis_narraciones",
+      "prerequisiteId": "le5_analisis_narraciones",
+      "strength": "hard",
+      "reason": "Agrega el efecto de las acciones en la historia"
+    },
+    {
+      "topicId": "le6_analisis_poemas",
+      "prerequisiteId": "le5_analisis_poemas",
+      "strength": "hard",
+      "reason": "Profundiza el análisis poético"
+    },
+    {
+      "topicId": "le6_textos_no_literarios",
+      "prerequisiteId": "le5_textos_no_literarios",
+      "strength": "hard",
+      "reason": "Agrega textos más complejos"
+    },
+    {
+      "topicId": "le6_evaluar_fuentes",
+      "prerequisiteId": "le5_evaluar_fuentes",
+      "strength": "hard",
+      "reason": "Profundiza la evaluación"
+    },
+    {
+      "topicId": "le6_sintetizar",
+      "prerequisiteId": "le5_sintetizar",
+      "strength": "hard",
+      "reason": "Agrega ordenar las ideas"
+    },
+    {
+      "topicId": "le6_biblioteca_investigacion",
+      "prerequisiteId": "le5_biblioteca_investigacion",
+      "strength": "hard",
+      "reason": "Agrega comparar fuentes"
+    },
+    {
+      "topicId": "le6_estrategias_vocabulario",
+      "prerequisiteId": "le5_estrategias_vocabulario",
+      "strength": "hard",
+      "reason": "Consolida las estrategias"
+    },
+    {
+      "topicId": "le6_escritura_frecuente",
+      "prerequisiteId": "le5_escritura_frecuente",
+      "strength": "hard",
+      "reason": "Continúa la escritura frecuente"
+    },
+    {
+      "topicId": "le6_narraciones_escritas",
+      "prerequisiteId": "le5_narraciones_escritas",
+      "strength": "hard",
+      "reason": "Agrega coherencia"
+    },
+    {
+      "topicId": "le6_articulos",
+      "prerequisiteId": "le5_articulos_fuentes",
+      "strength": "hard",
+      "reason": "Agrega estructura completa"
+    },
+    {
+      "topicId": "le6_comentarios_lecturas",
+      "prerequisiteId": "le5_comentarios_lecturas",
+      "strength": "hard",
+      "reason": "Profundiza la fundamentación"
+    },
+    {
+      "topicId": "le6_planificar",
+      "prerequisiteId": "le5_planificar",
+      "strength": "hard",
+      "reason": "Consolida la planificación"
+    },
+    {
+      "topicId": "le6_revisar_editar",
+      "prerequisiteId": "le5_revisar_editar",
+      "strength": "hard",
+      "reason": "Agrega ejemplos, datos y justificaciones"
+    },
+    {
+      "topicId": "le6_vocabulario",
+      "prerequisiteId": "le5_vocabulario",
+      "strength": "hard",
+      "reason": "Continúa el uso de palabras nuevas"
+    },
+    {
+      "topicId": "le6_recursos_expresivos",
+      "prerequisiteId": "le5_sinonimos",
+      "strength": "hard",
+      "reason": "Amplía de sinónimos a otros recursos"
+    },
+    {
+      "topicId": "le6_participios",
+      "prerequisiteId": "le5_conjugacion",
+      "strength": "hard",
+      "reason": "Agrega las formas irregulares"
+    },
+    {
+      "topicId": "le6_ortografia",
+      "prerequisiteId": "le5_ortografia",
+      "strength": "hard",
+      "reason": "Suma reglas nuevas"
+    },
+    {
+      "topicId": "le6_literatura_oral",
+      "prerequisiteId": "le5_literatura_oral",
+      "strength": "hard",
+      "reason": "Continúa"
+    },
+    {
+      "topicId": "le6_textos_orales",
+      "prerequisiteId": "le5_textos_orales",
+      "strength": "hard",
+      "reason": "Agrega reportajes"
+    },
+    {
+      "topicId": "le6_publicidad",
+      "prerequisiteId": "le5_evaluar_fuentes",
+      "strength": "hard",
+      "reason": "Aplica la evaluación crítica a la publicidad"
+    },
+    {
+      "topicId": "le6_apreciar_teatro",
+      "prerequisiteId": "le5_apreciar_teatro",
+      "strength": "hard",
+      "reason": "Agrega recursos actorales"
+    },
+    {
+      "topicId": "le6_dialogar_acuerdos",
+      "prerequisiteId": "le5_dialogar_acuerdos",
+      "strength": "hard",
+      "reason": "Agrega complementar ideas"
+    },
+    {
+      "topicId": "le6_convenciones",
+      "prerequisiteId": "le5_convenciones",
+      "strength": "hard",
+      "reason": "Consolida"
+    },
+    {
+      "topicId": "le6_exposicion",
+      "prerequisiteId": "le5_exposicion",
+      "strength": "hard",
+      "reason": "Consolida la exposición"
+    },
+    {
+      "topicId": "le6_produccion_oral",
+      "prerequisiteId": "le5_produccion_oral",
+      "strength": "hard",
+      "reason": "Agrega la producción espontánea"
+    },
+    {
+      "topicId": "le6_articulos",
+      "prerequisiteId": "le6_biblioteca_investigacion",
+      "strength": "soft",
+      "reason": "Comparar fuentes da solidez al artículo"
+    },
+    {
+      "topicId": "le6_publicidad",
+      "prerequisiteId": "le6_recursos_expresivos",
+      "strength": "soft",
+      "reason": "Reconocer recursos del lenguaje ayuda a detectar la persuasión"
     }
   ]
 }
