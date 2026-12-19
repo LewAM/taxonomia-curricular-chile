@@ -10,7 +10,7 @@
       "sourceUrl": "https://www.curriculumnacional.cl/curriculum/1o-6o-basico/matematica/1-basico",
       "textIncluded": true,
       "license": "Official Chilean government curriculum, publicly published by Mineduc via curriculumnacional.cl.",
-      "topicCount": 31,
+      "topicCount": 42,
       "topics": [
         {
           "key": "cl-bases-2012:MA01.OA.01",
@@ -328,7 +328,7 @@
             "domain": "Números y operaciones",
             "subject": "Matemática",
             "grade": "2° básico",
-            "description": "Demostrar que comprende la adición y la sustracción en el ámbito del 0 al 100: usando un lenguaje cotidiano y matemático para describir acciones desde su propia experiencia; resolviendo problemas con una variedad de representaciones concretas y pictóricas; registrando el proceso en forma simbólica; aplicando los resultados de las adiciones y sustracciones de los números del 0 a 20 sin realizar cálculos; aplicando el algoritmo de la adición y sustracción sin considerar reserva; creando problemas matemáticos en contextos familiares y resolviéndolos."
+            "description": "Demostrar que comprende la adición y la sustracción en el ámbito del 0 al 100: usando un lenguaje cotidiano y matemático para describir acciones desde su propia experiencia; resolviendo problemas con una variedad de representaciones concretas y pictóricas, de manera manual y/o usando software educativo; registrando el proceso en forma simbólica; aplicando los resultados de las adiciones y las sustracciones de los números del 0 a 20 sin realizar cálculos; aplicando el algoritmo de la adición y la sustracción sin considerar reserva; creando problemas matemáticos en contextos familiares y resolviéndolos"
           }
         },
         {
@@ -351,6 +351,127 @@
             "subject": "Matemática",
             "grade": "2° básico",
             "description": "Demostrar que comprende la multiplicación: usando representaciones concretas y pictóricas; expresando una multiplicación como una adición de sumandos iguales; usando la distributividad como estrategia para construir las tablas del 2, del 5 y del 10; resolviendo problemas que involucren las tablas del 2, del 5 y del 10."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.12",
+          "code": "MA02 OA 12",
+          "data": {
+            "title": "Patrones numéricos",
+            "domain": "Patrones y álgebra",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Crear, representar y continuar una variedad de patrones numéricos y completar los elementos faltantes, de manera manual y/o usando software educativo."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.13",
+          "code": "MA02 OA 13",
+          "data": {
+            "title": "Igualdad y desigualdad hasta 20",
+            "domain": "Patrones y álgebra",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Demostrar, explicar y registrar la igualdad y la desigualdad en forma concreta y pictórica del 0 al 20, usando el símbolo igual (=) y los símbolos no igual (>, <)."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.14",
+          "code": "MA02 OA 14",
+          "data": {
+            "title": "Posición de objetos y personas",
+            "domain": "Geometría",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Representar y describir la posición de objetos y personas con relación a sí mismos y a otros objetos y personas, incluyendo derecha e izquierda y usando material concreto y dibujos."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.15",
+          "code": "MA02 OA 15",
+          "data": {
+            "title": "Figuras 2D",
+            "domain": "Geometría",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Describir, comparar y construir figuras 2D (triángulos, cuadrados, rectángulos y círculos) con material concreto."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.16",
+          "code": "MA02 OA 16",
+          "data": {
+            "title": "Figuras 3D",
+            "domain": "Geometría",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Describir, comparar y construir figuras 3D (cubos, paralelepípedos, esferas y conos) con diversos materiales."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.17",
+          "code": "MA02 OA 17",
+          "data": {
+            "title": "Calendario",
+            "domain": "Medición",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Identificar días, semanas, meses y fechas en el calendario."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.18",
+          "code": "MA02 OA 18",
+          "data": {
+            "title": "Horas en relojes digitales",
+            "domain": "Medición",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Leer horas y medias horas en relojes digitales, en el contexto de la resolución de problemas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.19",
+          "code": "MA02 OA 19",
+          "data": {
+            "title": "Longitud en cm y m",
+            "domain": "Medición",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Determinar la longitud de objetos, usando unidades de medidas no estandarizadas y unidades estandarizadas (cm y m), en el contexto de la resolución de problemas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.20",
+          "code": "MA02 OA 20",
+          "data": {
+            "title": "Recolectar datos de juegos",
+            "domain": "Datos y probabilidades",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Recolectar y registrar datos para responder preguntas estadísticas sobre juegos con monedas y dados, usando bloques y tablas de conteo y pictogramas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.21",
+          "code": "MA02 OA 21",
+          "data": {
+            "title": "Registrar juegos aleatorios",
+            "domain": "Datos y probabilidades",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Registrar en tablas y gráficos de barra simple, resultados de juegos aleatorios con dados y monedas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.22",
+          "code": "MA02 OA 22",
+          "data": {
+            "title": "Pictogramas y gráficos de barra",
+            "domain": "Datos y probabilidades",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Construir, leer e interpretar pictogramas con escala y gráficos de barra simple."
           }
         }
       ]

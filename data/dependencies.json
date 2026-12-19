@@ -1,7 +1,7 @@
 {
   "version": "pilot-v0.1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 71,
+  "edgeCount": 108,
   "dependencies": [
     {
       "topicId": "mt_cl_conteo_1en1_100",
@@ -428,6 +428,228 @@
       "prerequisiteId": "mt_cl2_conteo_1000",
       "strength": "soft",
       "reason": "Recitar las tablas del 2, 5 y 10 se apoya en el conteo a saltos extendido"
+    },
+    {
+      "topicId": "mt_cl2_patrones_100",
+      "prerequisiteId": "mt_cl_patrones_numericos",
+      "strength": "hard",
+      "reason": "Extiende al ámbito del 100 los patrones numéricos que aprendió hasta 20"
+    },
+    {
+      "topicId": "mt_cl2_patrones_100",
+      "prerequisiteId": "mt_cl2_conteo_1000",
+      "strength": "soft",
+      "reason": "Contar a saltos de 2, 5 y 10 ya es seguir un patrón numérico"
+    },
+    {
+      "topicId": "mt_cl2_patrones_100",
+      "prerequisiteId": "mt_cl2_lectura_100",
+      "strength": "soft",
+      "reason": "Para continuar un patrón hasta 100 debe leer y escribir esos números"
+    },
+    {
+      "topicId": "mt_cl2_patrones_faltantes",
+      "prerequisiteId": "mt_cl2_patrones_100",
+      "strength": "hard",
+      "reason": "Completar un hueco exige deducir la regla, algo que se aprende continuando patrones"
+    },
+    {
+      "topicId": "mt_cl2_igualdad_20",
+      "prerequisiteId": "mt_cl_igualdad_balanza",
+      "strength": "hard",
+      "reason": "Profundiza la idea de igualdad como equilibrio de la balanza"
+    },
+    {
+      "topicId": "mt_cl2_igualdad_20",
+      "prerequisiteId": "mt_cl_simbolo_igual",
+      "strength": "hard",
+      "reason": "Usa el = como \"lo mismo a ambos lados\", ahora con operaciones en los dos lados"
+    },
+    {
+      "topicId": "mt_cl2_igualdad_20",
+      "prerequisiteId": "mt_cl_composicion_20",
+      "strength": "soft",
+      "reason": "Ver que 8 + 5 = 10 + 3 se apoya en descomponer números hasta 20"
+    },
+    {
+      "topicId": "mt_cl2_mayor_menor",
+      "prerequisiteId": "mt_cl_comparacion",
+      "strength": "hard",
+      "reason": "Los símbolos > y < registran comparaciones de cantidades que ya sabe hacer"
+    },
+    {
+      "topicId": "mt_cl2_mayor_menor",
+      "prerequisiteId": "mt_cl2_igualdad_20",
+      "strength": "soft",
+      "reason": "La desigualdad se entiende como la balanza que no queda equilibrada"
+    },
+    {
+      "topicId": "mt_cl2_derecha_izquierda",
+      "prerequisiteId": "mt_cl_posicion_espacial",
+      "strength": "hard",
+      "reason": "Agrega derecha e izquierda, y el punto de vista de otros, al vocabulario de posición"
+    },
+    {
+      "topicId": "mt_cl2_figuras_2d",
+      "prerequisiteId": "mt_cl_figuras_2d",
+      "strength": "hard",
+      "reason": "Pasa de reconocer las figuras 2D a describirlas por lados y vértices"
+    },
+    {
+      "topicId": "mt_cl2_figuras_2d",
+      "prerequisiteId": "mt_cl_lineas",
+      "strength": "soft",
+      "reason": "Distinguir líneas rectas y curvas ayuda a describir lados rectos y el borde del círculo"
+    },
+    {
+      "topicId": "mt_cl2_figuras_3d",
+      "prerequisiteId": "mt_cl_figuras_3d",
+      "strength": "hard",
+      "reason": "Pasa de reconocer figuras 3D a describirlas y construirlas"
+    },
+    {
+      "topicId": "mt_cl2_figuras_3d",
+      "prerequisiteId": "mt_cl_relacion_2d_3d",
+      "strength": "hard",
+      "reason": "Describir caras exige reconocer en ellas figuras 2D"
+    },
+    {
+      "topicId": "mt_cl2_figuras_3d",
+      "prerequisiteId": "mt_cl2_figuras_2d",
+      "strength": "soft",
+      "reason": "Describir caras es más fácil si ya describe figuras 2D por lados y vértices"
+    },
+    {
+      "topicId": "mt_cl2_calendario",
+      "prerequisiteId": "mt_cl_secuencia_temporal",
+      "strength": "hard",
+      "reason": "El calendario organiza días, semanas y meses que ya sabe nombrar y ordenar"
+    },
+    {
+      "topicId": "mt_cl2_calendario",
+      "prerequisiteId": "mt_cl_conteo_1en1_100",
+      "strength": "soft",
+      "reason": "Contar días hasta una fecha requiere contar con seguridad hasta 31 y más"
+    },
+    {
+      "topicId": "mt_cl2_hora_digital",
+      "prerequisiteId": "mt_cl2_lectura_100",
+      "strength": "hard",
+      "reason": "Leer 7:30 exige leer números de dos dígitos"
+    },
+    {
+      "topicId": "mt_cl2_hora_digital",
+      "prerequisiteId": "mt_cl_duracion_eventos",
+      "strength": "soft",
+      "reason": "La noción de duración da sentido a las horas y medias horas"
+    },
+    {
+      "topicId": "mt_cl2_hora_digital",
+      "prerequisiteId": "mt_cl2_dobles_mitades",
+      "strength": "soft",
+      "reason": "La media hora se entiende mejor sabiendo que 30 es la mitad de 60"
+    },
+    {
+      "topicId": "mt_cl2_medir_no_estandar",
+      "prerequisiteId": "mt_cl_longitud",
+      "strength": "hard",
+      "reason": "Medir con unidades parte de comparar longitudes alineando un punto de inicio"
+    },
+    {
+      "topicId": "mt_cl2_medir_no_estandar",
+      "prerequisiteId": "mt_cl_conteo_1en1_100",
+      "strength": "hard",
+      "reason": "Medir es contar cuántas veces cabe la unidad"
+    },
+    {
+      "topicId": "mt_cl2_medir_cm_m",
+      "prerequisiteId": "mt_cl2_medir_no_estandar",
+      "strength": "hard",
+      "reason": "Repetir una unidad sin huecos es la idea que hay detrás de la regla"
+    },
+    {
+      "topicId": "mt_cl2_medir_cm_m",
+      "prerequisiteId": "mt_cl2_lectura_100",
+      "strength": "hard",
+      "reason": "Leer la regla y la huincha exige leer números hasta 100"
+    },
+    {
+      "topicId": "mt_cl2_medir_cm_m",
+      "prerequisiteId": "mt_cl2_adicion_sustraccion_100",
+      "strength": "soft",
+      "reason": "Los problemas de longitud se resuelven sumando o restando medidas"
+    },
+    {
+      "topicId": "mt_cl2_datos_juegos",
+      "prerequisiteId": "mt_cl_recolectar_datos",
+      "strength": "hard",
+      "reason": "Aplica a juegos de azar la recolección con bloques y tablas de conteo"
+    },
+    {
+      "topicId": "mt_cl2_datos_juegos",
+      "prerequisiteId": "mt_cl_construir_pictogramas",
+      "strength": "soft",
+      "reason": "Puede mostrar sus registros en pictogramas, que ya sabe construir"
+    },
+    {
+      "topicId": "mt_cl2_datos_juegos",
+      "prerequisiteId": "mt_cl2_conteo_1000",
+      "strength": "soft",
+      "reason": "Agrupar marcas de a 5 en la tabla de conteo se lee contando a saltos"
+    },
+    {
+      "topicId": "mt_cl2_azar",
+      "prerequisiteId": "mt_cl2_datos_juegos",
+      "strength": "hard",
+      "reason": "Reconocer el azar exige haber lanzado y registrado resultados reales"
+    },
+    {
+      "topicId": "mt_cl2_graficos_barra",
+      "prerequisiteId": "mt_cl_leer_pictogramas",
+      "strength": "soft",
+      "reason": "La barra reemplaza la fila de dibujos: misma lógica de lectura"
+    },
+    {
+      "topicId": "mt_cl2_graficos_barra",
+      "prerequisiteId": "mt_cl_recolectar_datos",
+      "strength": "hard",
+      "reason": "Un gráfico de barras se construye desde una tabla de conteo"
+    },
+    {
+      "topicId": "mt_cl2_graficos_barra",
+      "prerequisiteId": "mt_cl2_orden_100",
+      "strength": "soft",
+      "reason": "Comparar barras es comparar cantidades"
+    },
+    {
+      "topicId": "mt_cl2_graficos_barra",
+      "prerequisiteId": "mt_cl2_azar",
+      "strength": "soft",
+      "reason": "Los resultados de juegos de azar son un contexto natural para el primer gráfico de barras"
+    },
+    {
+      "topicId": "mt_cl2_pictograma_escala",
+      "prerequisiteId": "mt_cl_leer_pictogramas",
+      "strength": "hard",
+      "reason": "Extiende la lectura de pictogramas a dibujos que valen más de uno"
+    },
+    {
+      "topicId": "mt_cl2_pictograma_escala",
+      "prerequisiteId": "mt_cl_construir_pictogramas",
+      "strength": "hard",
+      "reason": "Construir con escala parte de saber construir pictogramas simples"
+    },
+    {
+      "topicId": "mt_cl2_pictograma_escala",
+      "prerequisiteId": "mt_cl2_conteo_1000",
+      "strength": "hard",
+      "reason": "Leer un pictograma con escala es contar a saltos de 2, 5 o 10"
+    },
+    {
+      "topicId": "mt_cl2_pictograma_escala",
+      "prerequisiteId": "mt_cl2_multiplicacion",
+      "strength": "soft",
+      "reason": "Leer íconos que valen 5 es sumar sumandos iguales, como en la multiplicación"
     }
   ]
 }

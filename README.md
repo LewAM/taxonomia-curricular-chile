@@ -11,10 +11,10 @@ prerrequisitos pedagógicos con razones explícitas.
 | Celda | OAs | Micro-temas | Estado |
 |---|---|---|---|
 | Matemática 1° básico (5 ejes) | 20 | 34 | ✅ completo, QA pendiente |
-| Matemática 2° básico (Números) | 11 | 15 | ✅ piloto entre-grados |
-| Matemática 2° (otros ejes) → 6° | — | — | ⏳ vía PIPELINE.md |
+| Matemática 2° básico (5 ejes) | 22 | 30 | ✅ completo, QA pendiente |
+| Matemática 3° → 6° y demás asignaturas | — | — | ⏳ vía PIPELINE.md |
 
-**49 micro-temas · 71 aristas (18 entre grados) · 31 OAs verificados**
+**64 micro-temas · 108 aristas (39 entre grados) · 42 OAs verificados**
 
 ## Estructura
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Mapa 3D — Matemática 1° Básico (Chile)</title>
+<title>Mapa 3D — Matemática 1° y 2° Básico (Chile)</title>
 <style>
   :root{
     --bg:#070B14; --ink:#EAF0FA; --ink-soft:#8FA0BC; --panel:#0E1524;
@@ -89,7 +89,7 @@
 <div id="labels"></div>
 
 <header>
-  <h1>Mapa 3D · Matemática 1° Básico</h1>
+  <h1>Mapa 3D · Matemática 1° y 2° Básico</h1>
   <div class="sub">__SUBTITLE__</div>
   <div class="toolbar" id="chips"></div>
 </header>
@@ -390,7 +390,7 @@ function renderQA(){
 }
 document.getElementById('copyQA').addEventListener('click',()=>{
   const ids=Object.keys(flags);
-  const txt='NOTAS QA — Taxonomía Matemática 1° Básico\n'+new Date().toLocaleDateString('es-CL')+'\n\n'+
+  const txt='NOTAS QA — Taxonomía Matemática 1° y 2° Básico\n'+new Date().toLocaleDateString('es-CL')+'\n\n'+
     (ids.length?ids.map(id=>`• ${byId[id].name} [${byId[id].oas.map(o=>'OA '+o).join(', ')}]\n  ${flags[id]||'(sin nota)'}`).join('\n\n'):'(sin marcas)');
   navigator.clipboard.writeText(txt).then(()=>{
     const b=document.getElementById('copyQA');b.textContent='✓ Copiado';setTimeout(()=>b.textContent='Copiar notas',1600);

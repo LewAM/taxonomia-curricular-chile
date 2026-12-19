@@ -1,6 +1,6 @@
 {
   "version": "pilot-v0.1",
-  "topicCount": 49,
+  "topicCount": 64,
   "topics": [
     {
       "id": "mt_cl_conteo_1en1_20",
@@ -932,6 +932,292 @@
       "assessmentPrompt": "Si {{name}} sabe que 5×5=25, ¿puede deducir 6×5 sin contar desde cero, y resolver un problema con la tabla del 5?",
       "standards": [
         "cl-bases-2012:MA02.OA.11"
+      ]
+    },
+    {
+      "id": "mt_cl2_patrones_100",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Patrones numéricos hasta 100",
+      "description": "Crear, representar y continuar patrones numéricos crecientes y decrecientes hasta 100, con material, dibujos o en una tabla de 100, describiendo la regla con palabras",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Continúa una secuencia como 35, 40, 45… y dice la regla (\"suma 5\")",
+        "Crea su propio patrón numérico y explica cómo sigue",
+        "Representa un patrón pintando casillas en una tabla del 1 al 100"
+      ],
+      "assessmentPrompt": "Si {{name}} ve la secuencia 90, 80, 70…, ¿puede decir los tres números que siguen y explicar la regla?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.12"
+      ]
+    },
+    {
+      "id": "mt_cl2_patrones_faltantes",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Elementos faltantes en un patrón",
+      "description": "Encontrar los números que faltan en un patrón numérico, deduciendo la regla a partir de los números que sí aparecen, también cuando el hueco está al inicio o en el medio",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Completa 12, 14, __, 18, __ y explica cómo lo supo",
+        "Encuentra el número que falta al inicio de un patrón (__, 30, 40, 50)",
+        "Detecta y corrige un número equivocado dentro de un patrón"
+      ],
+      "assessmentPrompt": "En la secuencia 25, __, 35, 40, __, ¿puede {{name}} decir qué números faltan y por qué?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.12"
+      ]
+    },
+    {
+      "id": "mt_cl2_igualdad_20",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Igualdad y desigualdad hasta 20",
+      "description": "Mostrar con material concreto y dibujos cuándo dos expresiones valen lo mismo y cuándo no (8 + 5 y 10 + 3), y registrar las igualdades con el símbolo =",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Usa una balanza o cubos para mostrar que 9 + 4 vale lo mismo que 10 + 3",
+        "Registra una igualdad con dos operaciones a cada lado del símbolo =",
+        "Explica por qué 6 + 6 = 13 es falso"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar con porotos o fichas que 7 + 5 es lo mismo que 10 + 2, y escribirlo con el signo igual?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.13"
+      ]
+    },
+    {
+      "id": "mt_cl2_mayor_menor",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Símbolos mayor que y menor que",
+      "description": "Registrar desigualdades hasta 20 con los símbolos > y <, leyéndolos correctamente y relacionándolos con la balanza desequilibrada",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Escribe > o < entre dos números o expresiones hasta 20",
+        "Lee en voz alta \"15 > 9\" como \"15 es mayor que 9\"",
+        "Relaciona el lado más pesado de la balanza con el lado mayor del símbolo"
+      ],
+      "assessmentPrompt": "Si le muestras a {{name}} 12 __ 17, ¿puede poner el símbolo correcto (> o <) y leer la frase completa?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.13"
+      ]
+    },
+    {
+      "id": "mt_cl2_derecha_izquierda",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Derecha e izquierda desde otros puntos de vista",
+      "description": "Describir y representar la posición de objetos y personas usando derecha e izquierda, tanto desde su propio cuerpo como desde el punto de vista de otra persona u objeto, con material concreto y dibujos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Sigue instrucciones como \"pon el lápiz a la derecha del cuaderno\"",
+        "Indica qué mano es la derecha de una persona que está frente a él o ella",
+        "Dibuja una escena siguiendo indicaciones de posición"
+      ],
+      "assessmentPrompt": "Si estás frente a {{name}}, ¿puede decir cuál es tu mano derecha? ¿Y dejar un juguete a la izquierda de una taza?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.14"
+      ]
+    },
+    {
+      "id": "mt_cl2_figuras_2d",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Describir y construir figuras 2D",
+      "description": "Describir y comparar triángulos, cuadrados, rectángulos y círculos según sus lados y vértices, y construirlos con material concreto (palitos, lana, plasticina)",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Cuenta lados y vértices de un triángulo, un cuadrado y un rectángulo",
+        "Explica en qué se parecen y en qué se diferencian un cuadrado y un rectángulo",
+        "Construye un triángulo y un cuadrado con palitos de helado o bombillas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} armar un cuadrado y un rectángulo con palitos y explicar en qué se diferencian?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.15"
+      ]
+    },
+    {
+      "id": "mt_cl2_figuras_3d",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Describir y construir figuras 3D",
+      "description": "Describir y comparar cubos, paralelepípedos, esferas y conos según sus caras, aristas y vértices, si ruedan o no, y construirlos con diversos materiales",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra la forma de las caras de un cubo y de una caja de leche (paralelepípedo)",
+        "Separa figuras que ruedan de figuras que no ruedan y explica por qué",
+        "Construye un cubo con plasticina y palitos o con una red de papel"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en qué se parece y en qué se diferencia un dado de una caja de cereal?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.16"
+      ]
+    },
+    {
+      "id": "mt_cl2_calendario",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Uso del calendario",
+      "description": "Identificar días, semanas, meses y fechas en un calendario: encontrar una fecha, saber qué día de la semana cae y contar días o semanas que faltan para un evento",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Encuentra en el calendario la fecha de su cumpleaños o de las Fiestas Patrias",
+        "Dice qué día de la semana es una fecha dada",
+        "Cuenta cuántos días faltan para una fecha importante"
+      ],
+      "assessmentPrompt": "Con un calendario, ¿puede {{name}} encontrar el 18 de septiembre y decir qué día de la semana cae?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.17"
+      ]
+    },
+    {
+      "id": "mt_cl2_hora_digital",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Hora y media hora en reloj digital",
+      "description": "Leer horas en punto y medias horas en relojes digitales (7:00, 7:30) y usarlas para resolver problemas cotidianos de horarios",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lee 3:00 como \"las tres\" y 3:30 como \"las tres y media\"",
+        "Relaciona una hora digital con una actividad del día (almuerzo, salida del colegio)",
+        "Resuelve problemas simples como \"la película empieza a las 5:00 y dura media hora, ¿a qué hora termina?\""
+      ],
+      "assessmentPrompt": "Si el microondas o el celular marca 6:30, ¿puede {{name}} decir qué hora es con palabras?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.18"
+      ]
+    },
+    {
+      "id": "mt_cl2_medir_no_estandar",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Medir con unidades no estandarizadas",
+      "description": "Medir longitudes repitiendo una misma unidad no estandarizada (clips, cuartas, pasos, lápices) sin dejar espacios ni superponerla, y comparar medidas hechas con unidades distintas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Mide el largo de la mesa con clips puestos uno tras otro, sin huecos",
+        "Explica por qué la medida cambia si se usan pasos de un adulto o de un niño",
+        "Compara dos objetos según cuántas unidades mide cada uno"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} medir el largo de la cama con sus cuartas y explicar por qué tú obtienes un número distinto?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.19"
+      ]
+    },
+    {
+      "id": "mt_cl2_medir_cm_m",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Medir en centímetros y metros",
+      "description": "Medir longitudes en centímetros con regla y en metros con huincha, partiendo desde el cero, eligiendo la unidad adecuada y resolviendo problemas de longitud",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Mide un lápiz con la regla partiendo desde el 0 y dice la medida en cm",
+        "Decide si conviene medir una sala en cm o en m",
+        "Resuelve problemas como \"una cinta mide 20 cm y otra 35 cm, ¿cuánto más larga es la segunda?\""
+      ],
+      "assessmentPrompt": "¿Puede {{name}} medir un lápiz con una regla, empezando desde el cero, y decir cuántos centímetros mide?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.19"
+      ]
+    },
+    {
+      "id": "mt_cl2_datos_juegos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Recolectar datos de juegos con dados y monedas",
+      "description": "Plantear preguntas estadísticas sobre juegos con monedas y dados (¿qué número sale más?), recolectar los resultados y registrarlos con bloques, tablas de conteo y pictogramas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lanza un dado varias veces y anota cada resultado en una tabla de conteo",
+        "Usa marcas agrupadas de a 5 en la tabla de conteo",
+        "Responde la pregunta inicial mirando su registro"
+      ],
+      "assessmentPrompt": "Si {{name}} lanza una moneda 20 veces, ¿puede anotar los resultados en una tabla de conteo y decir qué salió más?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.20"
+      ]
+    },
+    {
+      "id": "mt_cl2_azar",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Resultados de juegos de azar",
+      "description": "Reconocer que en un juego de azar no se puede saber con certeza qué saldrá, identificar todos los resultados posibles de un dado o una moneda y registrar en tablas cuántas veces salió cada uno",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra todos los resultados posibles al lanzar una moneda o un dado",
+        "Explica que no puede saber de antemano qué número saldrá",
+        "Registra en una tabla cuántas veces salió cada cara del dado"
+      ],
+      "assessmentPrompt": "Antes de lanzar un dado, ¿puede {{name}} decir todos los números que podrían salir, y explicar por qué no puede adivinar cuál saldrá?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.21"
+      ]
+    },
+    {
+      "id": "mt_cl2_graficos_barra",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Gráficos de barra simple",
+      "description": "Construir, leer e interpretar gráficos de barra simple a partir de tablas, comparando la altura de las barras para responder preguntas sobre los datos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Construye un gráfico de barras con los resultados de un juego registrados en una tabla",
+        "Lee cuántos datos representa cada barra usando el eje",
+        "Responde \"¿cuál salió más?\" y \"¿cuántos más?\" comparando barras"
+      ],
+      "assessmentPrompt": "Con un gráfico de barras de las frutas favoritas del curso, ¿puede {{name}} decir cuál fue la más elegida y por cuántos votos le ganó a otra?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.21",
+        "cl-bases-2012:MA02.OA.22"
+      ]
+    },
+    {
+      "id": "mt_cl2_pictograma_escala",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Pictogramas con escala",
+      "description": "Construir, leer e interpretar pictogramas en que cada dibujo representa más de un dato (por ejemplo, cada ícono vale 2 o 5), contando a saltos para leerlos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lee un pictograma donde cada dibujo vale 2 y dice el total de una categoría",
+        "Interpreta medio dibujo cuando cada ícono vale 2",
+        "Construye un pictograma con escala a partir de una tabla"
+      ],
+      "assessmentPrompt": "Si en un pictograma cada pelota vale 5 niños, ¿puede {{name}} decir cuántos niños hay en una fila con 4 pelotas?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.22"
       ]
     }
   ]
