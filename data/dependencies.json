@@ -1,0 +1,433 @@
+{
+  "version": "pilot-v0.1",
+  "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
+  "edgeCount": 71,
+  "dependencies": [
+    {
+      "topicId": "mt_cl_conteo_1en1_100",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "hard",
+      "reason": "La secuencia hasta 100 extiende la secuencia hasta 20 ya dominada"
+    },
+    {
+      "topicId": "mt_cl_conteo_atras",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "hard",
+      "reason": "Recorrer la secuencia hacia atrás requiere dominar la secuencia hacia adelante"
+    },
+    {
+      "topicId": "mt_cl_conteo_saltos",
+      "prerequisiteId": "mt_cl_conteo_1en1_100",
+      "strength": "hard",
+      "reason": "Contar a saltos hasta 100 requiere conocer la secuencia completa de 1 en 1"
+    },
+    {
+      "topicId": "mt_cl_ordinales",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "hard",
+      "reason": "Nombrar posiciones (primero a décimo) se apoya en la secuencia de conteo"
+    },
+    {
+      "topicId": "mt_cl_lectura_escritura_20",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "hard",
+      "reason": "Leer y escribir numerales requiere conocer los nombres y el orden de los números"
+    },
+    {
+      "topicId": "mt_cl_copisi_20",
+      "prerequisiteId": "mt_cl_lectura_escritura_20",
+      "strength": "hard",
+      "reason": "La representación simbólica del modelo COPISI usa numerales leídos y escritos"
+    },
+    {
+      "topicId": "mt_cl_comparacion",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "soft",
+      "reason": "Comparar por correspondencia uno a uno no exige contar, pero contar refuerza la comparación"
+    },
+    {
+      "topicId": "mt_cl_orden_20",
+      "prerequisiteId": "mt_cl_comparacion",
+      "strength": "hard",
+      "reason": "Ordenar una serie es comparar repetidamente pares de números"
+    },
+    {
+      "topicId": "mt_cl_orden_20",
+      "prerequisiteId": "mt_cl_lectura_escritura_20",
+      "strength": "soft",
+      "reason": "Ordenar numerales escritos requiere leerlos, aunque se puede ordenar con material concreto"
+    },
+    {
+      "topicId": "mt_cl_estimacion",
+      "prerequisiteId": "mt_cl_comparacion",
+      "strength": "hard",
+      "reason": "Estimar con un referente es comparar la cantidad desconocida con un grupo conocido"
+    },
+    {
+      "topicId": "mt_cl_estimacion",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "hard",
+      "reason": "Verificar una estimación requiere contar la cantidad real"
+    },
+    {
+      "topicId": "mt_cl_composicion_10",
+      "prerequisiteId": "mt_cl_copisi_20",
+      "strength": "hard",
+      "reason": "Componer y descomponer se trabaja transitando entre lo concreto, pictórico y simbólico"
+    },
+    {
+      "topicId": "mt_cl_composicion_20",
+      "prerequisiteId": "mt_cl_composicion_10",
+      "strength": "hard",
+      "reason": "Las descomposiciones hasta 20 extienden las relaciones parte-todo hasta 10"
+    },
+    {
+      "topicId": "mt_cl_concepto_adicion",
+      "prerequisiteId": "mt_cl_composicion_10",
+      "strength": "hard",
+      "reason": "La suma formaliza la acción de componer dos partes en un todo"
+    },
+    {
+      "topicId": "mt_cl_concepto_sustraccion",
+      "prerequisiteId": "mt_cl_composicion_10",
+      "strength": "hard",
+      "reason": "La resta formaliza la acción de separar un todo en partes"
+    },
+    {
+      "topicId": "mt_cl_concepto_sustraccion",
+      "prerequisiteId": "mt_cl_concepto_adicion",
+      "strength": "soft",
+      "reason": "Entender primero el juntar facilita entender el quitar como acción contraria"
+    },
+    {
+      "topicId": "mt_cl_completar_10",
+      "prerequisiteId": "mt_cl_composicion_20",
+      "strength": "hard",
+      "reason": "Completar 10 usa descomposiciones del tipo 10 más un resto"
+    },
+    {
+      "topicId": "mt_cl_completar_10",
+      "prerequisiteId": "mt_cl_concepto_adicion",
+      "strength": "hard",
+      "reason": "Es una estrategia de cálculo para sumas, requiere el concepto de adición"
+    },
+    {
+      "topicId": "mt_cl_dobles",
+      "prerequisiteId": "mt_cl_concepto_adicion",
+      "strength": "hard",
+      "reason": "Los dobles son sumas memorizadas; requieren comprender qué es sumar"
+    },
+    {
+      "topicId": "mt_cl_unidades_decenas",
+      "prerequisiteId": "mt_cl_composicion_20",
+      "strength": "hard",
+      "reason": "Ver 17 como 10 y 7 es una descomposición aditiva especial usando el 10"
+    },
+    {
+      "topicId": "mt_cl_problemas_aditivos",
+      "prerequisiteId": "mt_cl_concepto_adicion",
+      "strength": "hard",
+      "reason": "Elegir y aplicar la suma en contexto requiere el concepto de adición"
+    },
+    {
+      "topicId": "mt_cl_problemas_aditivos",
+      "prerequisiteId": "mt_cl_concepto_sustraccion",
+      "strength": "hard",
+      "reason": "Elegir y aplicar la resta en contexto requiere el concepto de sustracción"
+    },
+    {
+      "topicId": "mt_cl_operaciones_inversas",
+      "prerequisiteId": "mt_cl_concepto_adicion",
+      "strength": "hard",
+      "reason": "Ver la resta como inversa requiere dominar la suma"
+    },
+    {
+      "topicId": "mt_cl_operaciones_inversas",
+      "prerequisiteId": "mt_cl_concepto_sustraccion",
+      "strength": "hard",
+      "reason": "Ver la relación inversa requiere dominar la resta"
+    },
+    {
+      "topicId": "mt_cl_patrones_numericos",
+      "prerequisiteId": "mt_cl_patrones_repetitivos",
+      "strength": "hard",
+      "reason": "La idea de regularidad de los patrones repetitivos se extiende a los numéricos"
+    },
+    {
+      "topicId": "mt_cl_patrones_numericos",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "hard",
+      "reason": "Continuar patrones numéricos crecientes y decrecientes requiere dominar la secuencia"
+    },
+    {
+      "topicId": "mt_cl_conteo_saltos",
+      "prerequisiteId": "mt_cl_patrones_numericos",
+      "strength": "soft",
+      "reason": "Contar de 2 en 2 o de 5 en 5 es aplicar un patrón numérico creciente"
+    },
+    {
+      "topicId": "mt_cl_igualdad_balanza",
+      "prerequisiteId": "mt_cl_comparacion",
+      "strength": "hard",
+      "reason": "Ver la igualdad como equilibrio requiere saber comparar cantidades"
+    },
+    {
+      "topicId": "mt_cl_simbolo_igual",
+      "prerequisiteId": "mt_cl_igualdad_balanza",
+      "strength": "hard",
+      "reason": "El símbolo = registra la igualdad comprendida primero como equilibrio"
+    },
+    {
+      "topicId": "mt_cl_simbolo_igual",
+      "prerequisiteId": "mt_cl_lectura_escritura_20",
+      "strength": "hard",
+      "reason": "Registrar igualdades de forma simbólica requiere escribir numerales"
+    },
+    {
+      "topicId": "mt_cl_concepto_adicion",
+      "prerequisiteId": "mt_cl_simbolo_igual",
+      "strength": "soft",
+      "reason": "Escribir frases numéricas como 5+3=8 usa el símbolo igual, aunque suelen trabajarse en paralelo"
+    },
+    {
+      "topicId": "mt_cl_relacion_2d_3d",
+      "prerequisiteId": "mt_cl_figuras_2d",
+      "strength": "hard",
+      "reason": "Reconocer las caras de un cuerpo requiere identificar las figuras 2D"
+    },
+    {
+      "topicId": "mt_cl_relacion_2d_3d",
+      "prerequisiteId": "mt_cl_figuras_3d",
+      "strength": "hard",
+      "reason": "Relacionar caras con cuerpos requiere identificar las figuras 3D"
+    },
+    {
+      "topicId": "mt_cl_lineas",
+      "prerequisiteId": "mt_cl_figuras_2d",
+      "strength": "soft",
+      "reason": "Distinguir rectas y curvas se apoya en observar los bordes de figuras conocidas"
+    },
+    {
+      "topicId": "mt_cl_duracion_eventos",
+      "prerequisiteId": "mt_cl_comparacion",
+      "strength": "soft",
+      "reason": "Comparar duraciones ('dura más que') transfiere el lenguaje de comparación de cantidades"
+    },
+    {
+      "topicId": "mt_cl_secuencia_temporal",
+      "prerequisiteId": "mt_cl_ordinales",
+      "strength": "soft",
+      "reason": "Secuenciar días y meses usa nociones de orden y posición en una serie"
+    },
+    {
+      "topicId": "mt_cl_longitud",
+      "prerequisiteId": "mt_cl_comparacion",
+      "strength": "soft",
+      "reason": "Comparar longitudes ('más largo que') transfiere el lenguaje comparativo"
+    },
+    {
+      "topicId": "mt_cl_recolectar_datos",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "hard",
+      "reason": "Registrar y totalizar respuestas requiere contar"
+    },
+    {
+      "topicId": "mt_cl_leer_pictogramas",
+      "prerequisiteId": "mt_cl_conteo_1en1_20",
+      "strength": "hard",
+      "reason": "Leer un pictograma requiere contar los dibujos de cada categoría"
+    },
+    {
+      "topicId": "mt_cl_leer_pictogramas",
+      "prerequisiteId": "mt_cl_comparacion",
+      "strength": "hard",
+      "reason": "Responder cuál categoría tiene más o menos requiere comparar cantidades"
+    },
+    {
+      "topicId": "mt_cl_construir_pictogramas",
+      "prerequisiteId": "mt_cl_recolectar_datos",
+      "strength": "hard",
+      "reason": "Construir un pictograma requiere datos recolectados y registrados"
+    },
+    {
+      "topicId": "mt_cl_construir_pictogramas",
+      "prerequisiteId": "mt_cl_leer_pictogramas",
+      "strength": "hard",
+      "reason": "Para construir un pictograma correcto hay que saber cómo se lee"
+    },
+    {
+      "topicId": "mt_cl2_conteo_1000",
+      "prerequisiteId": "mt_cl_conteo_saltos",
+      "strength": "hard",
+      "reason": "Los saltos de 2, 5 y 10 hasta 100 se extienden al ámbito del 1.000"
+    },
+    {
+      "topicId": "mt_cl2_conteo_1000",
+      "prerequisiteId": "mt_cl_conteo_atras",
+      "strength": "hard",
+      "reason": "Contar hacia atrás a saltos requiere dominar el conteo regresivo"
+    },
+    {
+      "topicId": "mt_cl2_lectura_100",
+      "prerequisiteId": "mt_cl_lectura_escritura_20",
+      "strength": "hard",
+      "reason": "La lectura y escritura de numerales se extiende del 20 al 100"
+    },
+    {
+      "topicId": "mt_cl2_lectura_100",
+      "prerequisiteId": "mt_cl_conteo_1en1_100",
+      "strength": "hard",
+      "reason": "Leer números hasta 100 requiere conocer la secuencia completa"
+    },
+    {
+      "topicId": "mt_cl2_lectura_100",
+      "prerequisiteId": "mt_cl_copisi_20",
+      "strength": "hard",
+      "reason": "El tránsito concreto-pictórico-simbólico se extiende al nuevo ámbito"
+    },
+    {
+      "topicId": "mt_cl2_orden_100",
+      "prerequisiteId": "mt_cl_orden_20",
+      "strength": "hard",
+      "reason": "Ordenar hasta 100 extiende las estrategias de orden hasta 20"
+    },
+    {
+      "topicId": "mt_cl2_estimacion_100",
+      "prerequisiteId": "mt_cl_estimacion",
+      "strength": "hard",
+      "reason": "La estimación con referente se extiende a cantidades mayores"
+    },
+    {
+      "topicId": "mt_cl2_composicion_100",
+      "prerequisiteId": "mt_cl_composicion_20",
+      "strength": "hard",
+      "reason": "Las relaciones parte-todo hasta 20 se extienden al ámbito del 100"
+    },
+    {
+      "topicId": "mt_cl2_dobles_mitades",
+      "prerequisiteId": "mt_cl_dobles",
+      "strength": "hard",
+      "reason": "Las mitades invierten los dobles ya memorizados en 1° básico"
+    },
+    {
+      "topicId": "mt_cl2_compensacion",
+      "prerequisiteId": "mt_cl_concepto_adicion",
+      "strength": "hard",
+      "reason": "Compensar requiere comprender qué conserva una suma"
+    },
+    {
+      "topicId": "mt_cl2_compensacion",
+      "prerequisiteId": "mt_cl_composicion_20",
+      "strength": "soft",
+      "reason": "Transformar 18+2 en 20+2−2 usa descomposiciones aditivas"
+    },
+    {
+      "topicId": "mt_cl2_reversibilidad",
+      "prerequisiteId": "mt_cl_operaciones_inversas",
+      "strength": "hard",
+      "reason": "Usar la reversibilidad como cálculo aplica la relación inversa comprendida en 1°"
+    },
+    {
+      "topicId": "mt_cl2_valor_posicional",
+      "prerequisiteId": "mt_cl_unidades_decenas",
+      "strength": "hard",
+      "reason": "El valor posicional hasta 100 extiende el agrupamiento de a 10 iniciado con números hasta 20"
+    },
+    {
+      "topicId": "mt_cl2_cero",
+      "prerequisiteId": "mt_cl_concepto_adicion",
+      "strength": "hard",
+      "reason": "Entender el efecto del 0 requiere el concepto de agregar"
+    },
+    {
+      "topicId": "mt_cl2_cero",
+      "prerequisiteId": "mt_cl_concepto_sustraccion",
+      "strength": "hard",
+      "reason": "Entender el efecto del 0 requiere el concepto de quitar"
+    },
+    {
+      "topicId": "mt_cl2_adicion_sustraccion_100",
+      "prerequisiteId": "mt_cl_problemas_aditivos",
+      "strength": "hard",
+      "reason": "La resolución de problemas hasta 100 extiende la de 1° básico hasta 20"
+    },
+    {
+      "topicId": "mt_cl2_familia_operaciones",
+      "prerequisiteId": "mt_cl_operaciones_inversas",
+      "strength": "hard",
+      "reason": "La familia de operaciones formaliza la relación inversa comprendida en 1°"
+    },
+    {
+      "topicId": "mt_cl2_multiplicacion",
+      "prerequisiteId": "mt_cl_conteo_saltos",
+      "strength": "hard",
+      "reason": "Contar a saltos de 2, 5 y 10 es la semilla de las tablas de multiplicar"
+    },
+    {
+      "topicId": "mt_cl2_orden_100",
+      "prerequisiteId": "mt_cl2_lectura_100",
+      "strength": "hard",
+      "reason": "Ordenar numerales hasta 100 requiere leerlos"
+    },
+    {
+      "topicId": "mt_cl2_estimacion_100",
+      "prerequisiteId": "mt_cl2_lectura_100",
+      "strength": "soft",
+      "reason": "Expresar la estimación requiere manejar números hasta 100"
+    },
+    {
+      "topicId": "mt_cl2_composicion_100",
+      "prerequisiteId": "mt_cl2_lectura_100",
+      "strength": "soft",
+      "reason": "Componer hasta 100 usa la representación de esos números"
+    },
+    {
+      "topicId": "mt_cl2_valor_posicional",
+      "prerequisiteId": "mt_cl2_composicion_100",
+      "strength": "soft",
+      "reason": "Ver 47 como 40 y 7 es la descomposición canónica del valor posicional"
+    },
+    {
+      "topicId": "mt_cl2_adicion_sustraccion_100",
+      "prerequisiteId": "mt_cl2_valor_posicional",
+      "strength": "hard",
+      "reason": "Operar hasta 100 requiere comprender decenas y unidades"
+    },
+    {
+      "topicId": "mt_cl2_algoritmo",
+      "prerequisiteId": "mt_cl2_adicion_sustraccion_100",
+      "strength": "hard",
+      "reason": "El algoritmo formaliza operaciones ya comprendidas"
+    },
+    {
+      "topicId": "mt_cl2_algoritmo",
+      "prerequisiteId": "mt_cl2_valor_posicional",
+      "strength": "hard",
+      "reason": "Alinear columnas es aplicar el valor posicional"
+    },
+    {
+      "topicId": "mt_cl2_familia_operaciones",
+      "prerequisiteId": "mt_cl2_adicion_sustraccion_100",
+      "strength": "soft",
+      "reason": "Las familias se aplican en cálculos y problemas del nuevo ámbito"
+    },
+    {
+      "topicId": "mt_cl2_multiplicacion",
+      "prerequisiteId": "mt_cl2_adicion_sustraccion_100",
+      "strength": "hard",
+      "reason": "La suma iterada requiere dominar la adición"
+    },
+    {
+      "topicId": "mt_cl2_tablas",
+      "prerequisiteId": "mt_cl2_multiplicacion",
+      "strength": "hard",
+      "reason": "Construir tablas requiere el concepto de multiplicación"
+    },
+    {
+      "topicId": "mt_cl2_tablas",
+      "prerequisiteId": "mt_cl2_conteo_1000",
+      "strength": "soft",
+      "reason": "Recitar las tablas del 2, 5 y 10 se apoya en el conteo a saltos extendido"
+    }
+  ]
+}

@@ -1,0 +1,938 @@
+{
+  "version": "pilot-v0.1",
+  "topicCount": 49,
+  "topics": [
+    {
+      "id": "mt_cl_conteo_1en1_20",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Conteo de 1 en 1 hasta 20",
+      "description": "Contar objetos y recitar la secuencia numérica de 1 en 1 hasta 20, hacia adelante, empezando desde cualquier número; correspondencia uno a uno entre número y objeto",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Recita la secuencia del 0 al 20 sin omitir números",
+        "Cuenta un grupo de hasta 20 objetos tocando cada uno una sola vez",
+        "Continúa la secuencia empezando desde un número distinto de 0 (p. ej., desde el 7)"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar un grupo de hasta 20 objetos, tocando cada uno una sola vez, y continuar contando desde un número que no sea el 0?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.01"
+      ]
+    },
+    {
+      "id": "mt_cl_conteo_1en1_100",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Conteo de 1 en 1 hasta 100",
+      "description": "Extender la secuencia numérica de 1 en 1 hasta 100, hacia adelante, cruzando las decenas (29→30, 59→60), empezando desde cualquier número menor que 100",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Cuenta de 1 en 1 por tramos, por ejemplo del 47 al 63",
+        "Cruza correctamente las decenas al contar (39→40, 69→70)",
+        "Identifica y corrige un error u omisión en una secuencia dada"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar de 1 en 1 desde el 47 hasta el 63 sin equivocarse al pasar del 49 al 50?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.01"
+      ]
+    },
+    {
+      "id": "mt_cl_conteo_atras",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Conteo hacia atrás",
+      "description": "Contar hacia atrás de 1 en 1 desde cualquier número hasta 100; comprender que la secuencia se puede recorrer en ambos sentidos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Cuenta hacia atrás de 1 en 1 desde 20 hasta 0",
+        "Cuenta hacia atrás por tramos, por ejemplo del 85 al 70",
+        "Dice el número anterior a un número dado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar hacia atrás desde el 20 hasta el 0, y decir qué número viene antes del 15?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.01"
+      ]
+    },
+    {
+      "id": "mt_cl_conteo_saltos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Conteo a saltos (2, 5 y 10)",
+      "description": "Contar de 2 en 2, de 5 en 5 y de 10 en 10 hasta 100, hacia adelante y hacia atrás; base del agrupamiento y del futuro concepto de multiplicación",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Cuenta de 2 en 2 hasta 20 y de 5 en 5 hasta 50, partiendo de 0",
+        "Cuenta de 10 en 10 hasta 100",
+        "Cuenta monedas de $1, $5 y $10 agrupándolas por valor"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar de 5 en 5 hasta 50 y de 10 en 10 hasta 100, por ejemplo contando monedas?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.01"
+      ]
+    },
+    {
+      "id": "mt_cl_ordinales",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Números ordinales del 1º al 10º",
+      "description": "Usar los números para indicar posición en una serie (primero, segundo… décimo) y distinguir entre cantidad (tres) y posición (tercero)",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Identifica el elemento que ocupa una posición dada en una fila (p. ej., el cuarto)",
+        "Nombra la posición de un elemento en una serie de hasta 10",
+        "Explica la diferencia entre 'tres autos' y 'el tercer auto'"
+      ],
+      "assessmentPrompt": "Si {{name}} ve una fila de juguetes, ¿puede señalar cuál está en el quinto lugar y decir en qué posición está su favorito?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.02"
+      ]
+    },
+    {
+      "id": "mt_cl_lectura_escritura_20",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Lectura y escritura de números hasta 20",
+      "description": "Leer numerales del 0 al 20 y escribirlos; asociar el nombre del número, el símbolo y la cantidad que representa",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Lee en voz alta numerales del 0 al 20 presentados en desorden",
+        "Escribe el numeral que corresponde a una cantidad dada de objetos",
+        "Empareja tarjetas de numerales con tarjetas de cantidades"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer los números del 0 al 20 en desorden y escribir el número que corresponde a una cantidad de objetos?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.03"
+      ]
+    },
+    {
+      "id": "mt_cl_copisi_20",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Representación concreta, pictórica y simbólica hasta 20",
+      "description": "Representar una misma cantidad de tres formas: con material concreto (fichas, cubos), con dibujos y con símbolos; transitar entre representaciones en ambos sentidos (modelo COPISI)",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Representa un número dado con fichas, con un dibujo y con el numeral",
+        "Dice qué número representa un dibujo o un grupo de fichas",
+        "Pasa de una representación a otra en cualquier dirección"
+      ],
+      "assessmentPrompt": "Si le pides el número 14, ¿puede {{name}} mostrarlo con fichas, dibujarlo y escribirlo, y reconocerlo cuando otro lo muestra de esas formas?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.03"
+      ]
+    },
+    {
+      "id": "mt_cl_comparacion",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Comparación de cantidades",
+      "description": "Comparar dos cantidades usando 'más que', 'menos que' e 'igual que', apoyándose en la correspondencia uno a uno con material concreto",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Usa la comparación uno a uno para decidir cuál grupo tiene más",
+        "Usa correctamente las expresiones mayor, menor e igual",
+        "Explica con material concreto por qué una cantidad es mayor que otra"
+      ],
+      "assessmentPrompt": "Ante dos grupos de objetos, ¿puede {{name}} decir cuál tiene más, cuál tiene menos, y mostrar cómo lo sabe emparejando los objetos?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.04"
+      ]
+    },
+    {
+      "id": "mt_cl_orden_20",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Orden de números hasta 20",
+      "description": "Ordenar conjuntos de números del 0 al 20 de menor a mayor y de mayor a menor",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Ordena de menor a mayor un grupo de hasta cinco números entre 0 y 20",
+        "Ordena de mayor a menor el mismo tipo de grupo",
+        "Ubica un número dado entre dos números de una secuencia ordenada"
+      ],
+      "assessmentPrompt": "Si le das los números 12, 3, 17, 8 en tarjetas, ¿puede {{name}} ordenarlos de menor a mayor y también al revés?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.04"
+      ]
+    },
+    {
+      "id": "mt_cl_estimacion",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Estimación de cantidades con referente",
+      "description": "Estimar cuántos objetos hay (hasta 20) sin contarlos uno a uno, usando un grupo de tamaño conocido como referente para comparar",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Estima una cantidad usando como referente un grupo conocido (p. ej., un grupo de 5)",
+        "Da estimaciones razonables (no exactas pero cercanas) para cantidades hasta 20",
+        "Verifica su estimación contando y compara ambos resultados"
+      ],
+      "assessmentPrompt": "Si {{name}} ve un puñado de porotos junto a un grupo de 5 porotos, ¿puede estimar cuántos hay aproximadamente antes de contarlos?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.05"
+      ]
+    },
+    {
+      "id": "mt_cl_composicion_10",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Composición y descomposición aditiva hasta 10",
+      "description": "Separar un número hasta 10 en dos partes y volver a juntarlas (7 es 3 y 4, también 5 y 2); descubrir que hay varias descomposiciones posibles",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Encuentra más de una descomposición en dos grupos para un conjunto de hasta 10 elementos",
+        "Representa composiciones y descomposiciones de manera pictórica",
+        "Compone y descompone cantidades hasta 10 de manera simbólica"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar al menos dos maneras distintas de separar 8 fichas en dos grupos y decir qué números forman el 8?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.06"
+      ]
+    },
+    {
+      "id": "mt_cl_composicion_20",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Composición y descomposición aditiva hasta 20",
+      "description": "Extender la composición y descomposición aditiva a números hasta 20, incluyendo descomposiciones que usan el 10 como puente (14 es 10 y 4)",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Encuentra varias descomposiciones en dos grupos para conjuntos de hasta 20 elementos",
+        "Representa composiciones y descomposiciones hasta 20 de manera pictórica y simbólica",
+        "Descompone números entre 11 y 19 como 10 más un resto"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} descomponer el 15 de varias maneras, incluyendo como 10 y 5?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.06"
+      ]
+    },
+    {
+      "id": "mt_cl_completar_10",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Estrategia de completar 10",
+      "description": "Calcular mentalmente usando el 10 como puente: para 8+5, tomar 2 del 5 para completar 10 y luego sumar los 3 restantes",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Identifica cuánto le falta a un número para llegar a 10",
+        "Aplica la estrategia de completar 10 en sumas con resultado entre 11 y 20",
+        "Explica con material concreto o dibujo por qué funciona la estrategia"
+      ],
+      "assessmentPrompt": "Para calcular 8+5, ¿puede {{name}} explicar que primero completa el 10 con 2 y luego agrega los 3 que quedan?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.07"
+      ]
+    },
+    {
+      "id": "mt_cl_dobles",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Dobles y conteo como cálculo mental",
+      "description": "Usar dobles conocidos (6+6=12) y el conteo hacia adelante o atrás como estrategias de cálculo mental para sumas y restas hasta 20",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Recuerda los dobles hasta 10+10",
+        "Usa un doble conocido para resolver casos cercanos (6+7 es 6+6 y 1 más)",
+        "Suma o resta contando hacia adelante o hacia atrás desde el número mayor"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir rápidamente cuánto es 7+7, y usar eso para calcular 7+8?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.07"
+      ]
+    },
+    {
+      "id": "mt_cl_unidades_decenas",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Unidades y decenas: agrupar de a 10",
+      "description": "Agrupar objetos de a 10 para determinar unidades y decenas en números del 0 al 20; primera aproximación al valor posicional (17 es 1 decena y 7 unidades)",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Agrupa una colección de hasta 20 objetos en grupos de 10 y sueltos",
+        "Indica cuántas decenas y unidades tiene un número entre 0 y 20",
+        "Representa un número con material de base 10 de manera concreta y pictórica"
+      ],
+      "assessmentPrompt": "Con 17 fichas, ¿puede {{name}} armar un grupo de 10 y decir que 17 tiene 1 decena y 7 unidades?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.08"
+      ]
+    },
+    {
+      "id": "mt_cl_concepto_adicion",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Concepto de adición (juntar y agregar)",
+      "description": "Comprender la suma como juntar dos grupos o agregar elementos a un grupo, describiéndola con lenguaje cotidiano y representándola de forma concreta, pictórica y simbólica hasta 20",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe con sus palabras situaciones de juntar o agregar",
+        "Representa una suma con material concreto, con un dibujo y con la frase numérica",
+        "Escribe la frase numérica que corresponde a una situación aditiva simple"
+      ],
+      "assessmentPrompt": "Ante la situación 'tenía 5 láminas y me regalaron 3', ¿puede {{name}} representarla con fichas, dibujarla y escribir 5+3=8?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.09"
+      ]
+    },
+    {
+      "id": "mt_cl_concepto_sustraccion",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Concepto de sustracción (quitar y separar)",
+      "description": "Comprender la resta como quitar elementos de un grupo o separar un grupo en partes, describiéndola con lenguaje cotidiano y representándola de forma concreta, pictórica y simbólica hasta 20",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe con sus palabras situaciones de quitar o separar",
+        "Representa una resta con material concreto, con un dibujo y con la frase numérica",
+        "Escribe la frase numérica que corresponde a una situación de sustracción simple"
+      ],
+      "assessmentPrompt": "Ante la situación 'tenía 9 galletas y me comí 4', ¿puede {{name}} representarla con material, dibujarla y escribir 9-4=5?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.09"
+      ]
+    },
+    {
+      "id": "mt_cl_problemas_aditivos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Resolución y creación de problemas aditivos",
+      "description": "Resolver problemas de suma y resta hasta 20 en contextos familiares, eligiendo la operación correcta, y crear problemas propios a partir de una operación dada",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Decide si un problema en contexto se resuelve sumando o restando",
+        "Resuelve problemas aditivos hasta 20 y expresa la respuesta en el contexto",
+        "Inventa un problema que corresponda a una suma o resta dada"
+      ],
+      "assessmentPrompt": "Si le cuentas un problema cotidiano con números hasta 20, ¿puede {{name}} elegir la operación, resolverlo e inventar un problema propio para 12-5?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.09"
+      ]
+    },
+    {
+      "id": "mt_cl_operaciones_inversas",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Adición y sustracción como operaciones inversas",
+      "description": "Comprender que la suma y la resta se deshacen mutuamente (si 3+4=7, entonces 7-4=3), usando la relación entre las partes y el todo, de manera concreta, pictórica y simbólica",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "A partir de una suma dada, escribe las restas relacionadas (familia de operaciones)",
+        "Muestra con material concreto que restar deshace lo que la suma hizo",
+        "Usa una suma conocida para resolver una resta relacionada"
+      ],
+      "assessmentPrompt": "Si {{name}} sabe que 6+3=9, ¿puede decir sin calcular cuánto es 9-3 y explicar por qué?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.10"
+      ]
+    },
+    {
+      "id": "mt_cl_patrones_repetitivos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Patrones repetitivos",
+      "description": "Reconocer, describir, crear y continuar patrones que se repiten (sonidos, figuras, colores, ritmos): identificar el núcleo que se repite y predecir qué viene después",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Continúa un patrón repetitivo dado con objetos, sonidos o dibujos",
+        "Identifica y describe el núcleo que se repite (p. ej., rojo-azul-azul)",
+        "Crea un patrón repetitivo propio y lo explica"
+      ],
+      "assessmentPrompt": "Si {{name}} ve la secuencia círculo-cuadrado-círculo-cuadrado, ¿puede decir qué figura sigue y crear un patrón propio?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.11"
+      ]
+    },
+    {
+      "id": "mt_cl_patrones_numericos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Patrones numéricos hasta 20",
+      "description": "Reconocer, describir, crear y continuar patrones numéricos crecientes y decrecientes hasta el 20 (2, 4, 6… o 20, 18, 16…), identificando la regla del patrón",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Continúa un patrón numérico creciente o decreciente hasta 20",
+        "Describe la regla de un patrón numérico (p. ej., 'va de 2 en 2')",
+        "Detecta y corrige un error en un patrón numérico dado"
+      ],
+      "assessmentPrompt": "Ante la secuencia 3, 6, 9, 12…, ¿puede {{name}} decir qué número sigue y explicar la regla?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.11"
+      ]
+    },
+    {
+      "id": "mt_cl_igualdad_balanza",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Igualdad y desigualdad como equilibrio",
+      "description": "Comprender la igualdad como equilibrio y la desigualdad como desequilibrio usando una balanza: dos cantidades son iguales cuando la balanza queda nivelada",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Predice si una balanza quedará equilibrada al comparar dos cantidades",
+        "Explica una desigualdad como desequilibrio ('este lado pesa más porque tiene más')",
+        "Agrega o quita elementos para equilibrar una balanza"
+      ],
+      "assessmentPrompt": "Con una balanza y fichas, ¿puede {{name}} explicar por qué se inclina y qué haría para equilibrarla?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.12"
+      ]
+    },
+    {
+      "id": "mt_cl_simbolo_igual",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Registro con el símbolo igual (=)",
+      "description": "Registrar igualdades y desigualdades de manera simbólica usando el símbolo =, entendiéndolo como 'lo mismo en ambos lados' y no como 'aquí va la respuesta'",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Escribe igualdades verdaderas hasta 20 usando el símbolo =",
+        "Decide si una igualdad escrita es verdadera o falsa (p. ej., 6+2 = 5+3)",
+        "Explica que = significa que ambos lados valen lo mismo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir si 6+2 = 5+3 es verdadero y explicar que el símbolo = significa 'vale lo mismo', no 'la respuesta es'?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.12"
+      ]
+    },
+    {
+      "id": "mt_cl_posicion_espacial",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Posición y ubicación espacial",
+      "description": "Describir la posición de objetos y personas en relación a sí mismo y a otros, usando lenguaje común: derecha, izquierda, arriba, abajo, delante, detrás, entre",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe dónde está un objeto respecto de sí mismo usando derecha e izquierda",
+        "Sigue instrucciones de posición ('ponte a la izquierda de la silla')",
+        "Describe la posición de un objeto respecto de otro objeto"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué hay a su derecha y a su izquierda, y ubicar un juguete 'detrás de' o 'entre' otros objetos?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.13"
+      ]
+    },
+    {
+      "id": "mt_cl_figuras_3d",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Figuras 3D del entorno",
+      "description": "Identificar figuras 3D en objetos del entorno (cubos, esferas, cilindros, conos, prismas): una pelota es una esfera, un dado es un cubo, un tarro es un cilindro",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra la figura 3D que corresponde a objetos cotidianos",
+        "Encuentra en su entorno ejemplos de al menos tres figuras 3D distintas",
+        "Agrupa objetos concretos según su forma 3D"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mirar alrededor y encontrar algo con forma de esfera, de cubo y de cilindro?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.14"
+      ]
+    },
+    {
+      "id": "mt_cl_figuras_2d",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Figuras 2D del entorno",
+      "description": "Identificar figuras 2D (círculo, cuadrado, triángulo, rectángulo) en el entorno y en representaciones, reconociéndolas en distintos tamaños y orientaciones",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra círculo, cuadrado, triángulo y rectángulo al verlos",
+        "Reconoce una figura 2D aunque esté girada o sea de distinto tamaño",
+        "Encuentra figuras 2D en objetos y dibujos del entorno"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} señalar en la casa cosas con forma de círculo, cuadrado, triángulo y rectángulo, incluso si están de lado?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.14"
+      ]
+    },
+    {
+      "id": "mt_cl_relacion_2d_3d",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Relación entre figuras 2D y 3D",
+      "description": "Relacionar figuras 2D con figuras 3D usando material concreto: descubrir que las caras de un cubo son cuadrados, que un cilindro tiene círculos, estampando o calcando caras",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Identifica qué figura 2D aparece al estampar la cara de una figura 3D",
+        "Dice qué figuras 2D forman las caras de un cubo o un prisma",
+        "Empareja figuras 3D con las figuras 2D de sus caras"
+      ],
+      "assessmentPrompt": "Si {{name}} moja la cara de un dado en pintura y la estampa, ¿puede anticipar que aparecerá un cuadrado?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.14"
+      ]
+    },
+    {
+      "id": "mt_cl_lineas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Líneas rectas y curvas",
+      "description": "Identificar líneas rectas y curvas en el entorno y dibujarlas, distinguiendo ambos tipos en objetos, letras y figuras",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Distingue entre líneas rectas y curvas en dibujos y objetos",
+        "Dibuja líneas rectas y líneas curvas a mano",
+        "Identifica qué tipo de líneas forman una figura dada"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar una línea recta y una curva, y decir cuáles letras de su nombre tienen curvas?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.15"
+      ]
+    },
+    {
+      "id": "mt_cl_duracion_eventos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Comparación de duración de eventos",
+      "description": "Comparar cuánto duran eventos cotidianos usando unidades no estandarizadas (palmadas, pasos, canciones): decidir qué actividad dura más o menos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Compara la duración de dos actividades y dice cuál dura más",
+        "Usa una unidad no estandarizada (palmadas, una canción) para medir duración",
+        "Ordena tres eventos cotidianos de más corto a más largo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué dura más — lavarse los dientes o ver una película — y proponer cómo comprobarlo contando palmadas?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.16"
+      ]
+    },
+    {
+      "id": "mt_cl_secuencia_temporal",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Secuencia temporal: días, meses y fechas",
+      "description": "Usar lenguaje cotidiano para secuenciar eventos en el tiempo: antes, después, ayer, hoy, mañana; los días de la semana, los meses del año y fechas significativas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra los días de la semana en orden y el día anterior y siguiente a uno dado",
+        "Nombra los meses del año en orden y ubica fechas significativas (su cumpleaños, fiestas patrias)",
+        "Ordena eventos de su día usando antes y después"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} recitar los días de la semana, decir qué día viene después del jueves y en qué mes está su cumpleaños?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.17"
+      ]
+    },
+    {
+      "id": "mt_cl_longitud",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Comparación de longitudes",
+      "description": "Identificar y comparar la longitud de objetos usando palabras como largo y corto, alineando los objetos desde un mismo punto de partida para comparar",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Usa correctamente largo, corto, más largo que y más corto que",
+        "Alinea dos objetos desde el mismo punto para comparar su longitud",
+        "Ordena tres o más objetos del más corto al más largo"
+      ],
+      "assessmentPrompt": "Con tres lápices distintos, ¿puede {{name}} ordenarlos del más corto al más largo, alineándolos bien para comparar?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.18"
+      ]
+    },
+    {
+      "id": "mt_cl_recolectar_datos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Recolección y registro de datos",
+      "description": "Formular preguntas estadísticas simples sobre sí mismo y el entorno ('¿cuál es tu color favorito?'), recolectar respuestas y registrarlas con bloques y tablas de conteo",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Formula una pregunta simple para encuestar a su familia o curso",
+        "Registra respuestas usando marcas de conteo o bloques",
+        "Dice cuántos respondieron cada opción a partir de su registro"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} preguntar a la familia su fruta favorita, anotar las respuestas con rayitas y decir cuál ganó?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.19"
+      ]
+    },
+    {
+      "id": "mt_cl_leer_pictogramas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Lectura e interpretación de pictogramas",
+      "description": "Leer pictogramas (gráficos donde cada dibujo representa un dato) y responder preguntas a partir de ellos: cuál tiene más, cuál tiene menos, cuántos hay",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Dice cuántos elementos representa cada categoría de un pictograma",
+        "Identifica la categoría con más y con menos en un pictograma",
+        "Responde preguntas de comparación a partir de un pictograma"
+      ],
+      "assessmentPrompt": "Ante un pictograma de mascotas del curso, ¿puede {{name}} decir cuál mascota es la más común y cuántos niños tienen gato?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.20"
+      ]
+    },
+    {
+      "id": "mt_cl_construir_pictogramas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Construcción de pictogramas",
+      "description": "Construir pictogramas a partir de datos recolectados: elegir un dibujo por dato, organizar las categorías y representar las cantidades correctamente",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Construye un pictograma a partir de una tabla de conteo",
+        "Usa un dibujo por cada dato, alineado por categoría",
+        "Responde preguntas usando el pictograma que construyó"
+      ],
+      "assessmentPrompt": "Con los datos de su encuesta, ¿puede {{name}} armar un pictograma con un dibujo por respuesta y explicar qué muestra?",
+      "standards": [
+        "cl-bases-2012:MA01.OA.19",
+        "cl-bases-2012:MA01.OA.20"
+      ]
+    },
+    {
+      "id": "mt_cl2_conteo_1000",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Conteo hasta 1.000 a saltos",
+      "description": "Contar de 2 en 2, de 5 en 5, de 10 en 10 y de 100 en 100 hasta 1.000, hacia adelante y hacia atrás, desde cualquier número",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Cuenta de 100 en 100 hasta 1.000 y de 10 en 10 cruzando centenas",
+        "Cuenta hacia atrás a saltos desde un número dado",
+        "Cuenta monedas de $1, $5, $10, $50 y $100 hasta $500"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar de 100 en 100 hasta 1.000, y de 10 en 10 desde 370 hasta 450?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.01"
+      ]
+    },
+    {
+      "id": "mt_cl2_lectura_100",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Lectura y representación hasta 100",
+      "description": "Leer y escribir números del 0 al 100 en cifras y palabras, y representarlos de forma concreta, pictórica y simbólica",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lee y escribe números hasta 100 en cifras y en palabras",
+        "Representa un número hasta 100 con material multibase y dibujos",
+        "Pasa entre representaciones en cualquier dirección"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer el 87, escribirlo en palabras y armarlo con material de decenas y unidades?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.02"
+      ]
+    },
+    {
+      "id": "mt_cl2_orden_100",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Comparación y orden hasta 100",
+      "description": "Comparar y ordenar números del 0 al 100 de menor a mayor y viceversa, usando material concreto y monedas nacionales",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Ordena grupos de números hasta 100 en ambas direcciones",
+        "Compara cantidades de dinero con monedas chilenas",
+        "Ubica un número entre dos números dados hasta 100"
+      ],
+      "assessmentPrompt": "Con precios de $35, $80 y $52, ¿puede {{name}} ordenarlos de menor a mayor y decir cuál moneda chilena se acerca a cada uno?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.03"
+      ]
+    },
+    {
+      "id": "mt_cl2_estimacion_100",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Estimación hasta 100",
+      "description": "Estimar cantidades hasta 100 en situaciones concretas usando un referente conocido",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Estima cantidades hasta 100 usando un grupo referente (p. ej., de 10)",
+        "Da estimaciones razonables y las verifica contando por agrupación",
+        "Explica cómo usó el referente para estimar"
+      ],
+      "assessmentPrompt": "Ante un frasco de porotos y un grupo visible de 10, ¿puede {{name}} estimar cuántos hay en total de forma razonable?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.04"
+      ]
+    },
+    {
+      "id": "mt_cl2_composicion_100",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Composición y descomposición hasta 100",
+      "description": "Componer y descomponer números hasta 100 de manera aditiva, incluyendo descomposiciones en decenas y unidades (47 es 40 y 7, también 30 y 17)",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Descompone un número hasta 100 de más de una manera",
+        "Compone números a partir de decenas y unidades dadas",
+        "Representa composiciones de forma concreta, pictórica y simbólica"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} descomponer el 64 de dos maneras distintas, incluyendo 60 y 4?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.05"
+      ]
+    },
+    {
+      "id": "mt_cl2_dobles_mitades",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Dobles y mitades",
+      "description": "Usar dobles y mitades como estrategia de cálculo mental hasta 20 (para 5+6, pensar 6+6−1; la mitad de 16 es 8)",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Calcula usando dobles cercanos (6+7 como 6+6+1)",
+        "Encuentra la mitad de números pares hasta 20",
+        "Explica la estrategia usada"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular 7+8 usando el doble de 7, y decir cuál es la mitad de 14?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.06"
+      ]
+    },
+    {
+      "id": "mt_cl2_compensacion",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Compensación: uno más uno menos",
+      "description": "Aplicar las estrategias \"uno más uno menos\" y \"dos más dos menos\": transformar un cálculo en otro equivalente más fácil (18+2 como 20+2−2)",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Transforma sumas en cálculos equivalentes más simples",
+        "Aplica compensación en sustracciones hasta 20",
+        "Explica por qué el resultado no cambia"
+      ],
+      "assessmentPrompt": "Para calcular 9+6, ¿puede {{name}} pensar 10+6−1 y explicar por qué da lo mismo?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.06"
+      ]
+    },
+    {
+      "id": "mt_cl2_reversibilidad",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Reversibilidad como cálculo mental",
+      "description": "Usar la reversibilidad de las operaciones para calcular mentalmente: resolver 13−9 pensando cuánto hay que sumarle a 9 para llegar a 13",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Resuelve restas pensándolas como sumas incompletas",
+        "Elige entre restar o completar según el cálculo",
+        "Explica la relación entre ambas formas"
+      ],
+      "assessmentPrompt": "Para 15−8, ¿puede {{name}} resolverlo preguntándose cuánto le falta al 8 para llegar a 15?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.06"
+      ]
+    },
+    {
+      "id": "mt_cl2_valor_posicional",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Valor posicional hasta 100",
+      "description": "Identificar unidades y decenas en números hasta 100 y comprender que el valor de un dígito depende de su posición (el 7 de 71 vale 70)",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Indica decenas y unidades de cualquier número hasta 100",
+        "Explica que el mismo dígito vale distinto según su posición",
+        "Representa números con material multibase según su valor posicional"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué el 7 en 71 vale 70 pero en 17 vale solo 7?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.07"
+      ]
+    },
+    {
+      "id": "mt_cl2_cero",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "El cero en la adición y sustracción",
+      "description": "Demostrar y explicar que sumar o restar 0 no cambia un número (el cero como elemento neutro), de forma concreta, pictórica y simbólica",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Demuestra con material que agregar 0 no cambia la cantidad",
+        "Resuelve sumas y restas con 0 sin calcular",
+        "Explica con sus palabras el efecto del cero"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir sin calcular cuánto es 46+0 y 46−0, y explicar por qué?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.08"
+      ]
+    },
+    {
+      "id": "mt_cl2_adicion_sustraccion_100",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Adición y sustracción hasta 100",
+      "description": "Comprender y aplicar la suma y la resta en el ámbito 0–100: representar situaciones, registrar simbólicamente, resolver y crear problemas en contextos familiares",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Resuelve problemas aditivos hasta 100 con representaciones variadas",
+        "Registra el proceso de forma simbólica",
+        "Crea problemas propios hasta 100 y los resuelve"
+      ],
+      "assessmentPrompt": "Ante 'juntamos $45 y nos regalaron $30', ¿puede {{name}} representarlo, resolverlo y escribir la operación?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.09"
+      ]
+    },
+    {
+      "id": "mt_cl2_algoritmo",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Algoritmo vertical sin reserva",
+      "description": "Aplicar el algoritmo escrito de la adición y sustracción sin reserva: alinear unidades con unidades y decenas con decenas, y operar columna por columna",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Alinea correctamente los números por valor posicional",
+        "Suma y resta hasta 100 con el algoritmo, sin reserva",
+        "Detecta errores de alineación en cálculos dados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} resolver 34+52 en vertical, alineando decenas con decenas y unidades con unidades?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.09"
+      ]
+    },
+    {
+      "id": "mt_cl2_familia_operaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Familia de operaciones",
+      "description": "Usar la familia de operaciones (con 3, 4 y 7: 3+4=7, 4+3=7, 7−3=4, 7−4=3) para calcular y resolver problemas, formalizando la relación inversa entre suma y resta",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Escribe la familia completa de operaciones para 3 números dados",
+        "Usa una operación conocida de la familia para resolver otra",
+        "Aplica familias de operaciones en resolución de problemas"
+      ],
+      "assessmentPrompt": "Con los números 6, 9 y 15, ¿puede {{name}} escribir las cuatro operaciones de la familia?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.10"
+      ]
+    },
+    {
+      "id": "mt_cl2_multiplicacion",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Concepto de multiplicación",
+      "description": "Comprender la multiplicación como adición de sumandos iguales (3×5 es 5+5+5), con representaciones concretas y pictóricas de grupos iguales",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Representa una multiplicación con grupos iguales de objetos",
+        "Expresa una multiplicación como suma iterada y viceversa",
+        "Explica qué significan los dos factores en una situación"
+      ],
+      "assessmentPrompt": "Ante 4 bolsas con 5 dulces cada una, ¿puede {{name}} escribirlo como 5+5+5+5 y como 4×5?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.11"
+      ]
+    },
+    {
+      "id": "mt_cl2_tablas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Tablas del 2, del 5 y del 10",
+      "description": "Construir las tablas del 2, 5 y 10 usando la distributividad (6×5 como 5×5 más un 5 más) y resolver problemas que las involucren",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Construye las tablas del 2, 5 y 10 a partir de sumas o tablas conocidas",
+        "Usa una fila conocida para derivar la siguiente",
+        "Resuelve problemas que involucran las tablas del 2, 5 y 10"
+      ],
+      "assessmentPrompt": "Si {{name}} sabe que 5×5=25, ¿puede deducir 6×5 sin contar desde cero, y resolver un problema con la tabla del 5?",
+      "standards": [
+        "cl-bases-2012:MA02.OA.11"
+      ]
+    }
+  ]
+}

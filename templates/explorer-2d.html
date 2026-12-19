@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa de Aprendizaje — Matemática 1° Básico (Chile)</title>
+<style>
+  :root{
+    --paper:#FAFBFD; --grid:#DDE7F3; --ink:#1D2B3F; --ink-soft:#5A6B82;
+    --numeros:#2E6FE0; --patrones:#7A3FBF; --geometria:#0E9488;
+    --medicion:#DD8800; --datos:#D14D7A; --flag:#C93030;
+    --sheet:#FFFFFF; --line:#B9C7DA;
+    --disp:"Seravek","Trebuchet MS","Segoe UI",system-ui,sans-serif;
+    --body:system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:var(--body);color:var(--ink);background:var(--paper);
+    background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                     linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+    background-size:26px 26px;
+    -webkit-tap-highlight-color:transparent;
+  }
+  header{
+    position:sticky;top:0;z-index:30;background:rgba(250,251,253,.92);
+    backdrop-filter:blur(6px);border-bottom:2px solid var(--ink);
+    padding:12px 16px 10px;
+  }
+  header h1{font-family:var(--disp);font-size:1.05rem;font-weight:700;letter-spacing:.01em}
+  header .sub{font-size:.72rem;color:var(--ink-soft);margin-top:2px}
+  .toolbar{display:flex;gap:6px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
+  .toolbar::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;border:1.5px solid var(--ink);background:#fff;color:var(--ink);
+    border-radius:999px;padding:5px 12px;font-size:.72rem;font-weight:600;
+    font-family:var(--disp);cursor:pointer;display:flex;align-items:center;gap:6px;
+  }
+  .chip .dot{width:9px;height:9px;border-radius:50%}
+  .chip.active{color:#fff}
+  .chip.qa{border-color:var(--flag);color:var(--flag)}
+  .chip.qa.haslags{background:var(--flag);color:#fff}
+  #canvasWrap{overflow:auto;-webkit-overflow-scrolling:touch}
+  svg{display:block;touch-action:pan-x pan-y}
+  .edge{fill:none;stroke:var(--line);stroke-width:1.6px}
+  .edge.hard{stroke:#8CA2BE}
+  .edge.soft{stroke-dasharray:5 4}
+  .edge.lit{stroke:var(--ink);stroke-width:2.4px}
+  .edge.dim{opacity:.12}
+  .node{cursor:pointer}
+  .node rect{
+    rx:12;stroke-width:2;fill:#fff;
+    filter:drop-shadow(0 1.5px 0 rgba(29,43,63,.28));
+  }
+  .node text{font-family:var(--disp);font-size:11px;font-weight:600;fill:var(--ink)}
+  .node .oatag{font-family:var(--mono);font-size:8.5px;fill:var(--ink-soft);font-weight:400}
+  .node.dim{opacity:.18}
+  .node.flagged rect{stroke:var(--flag);stroke-dasharray:6 3}
+  .node .flagmark{font-size:11px}
+  .roottag{font-family:var(--mono);font-size:8px;fill:#fff;font-weight:700;letter-spacing:.06em}
+  .legend{padding:10px 16px 90px;font-size:.7rem;color:var(--ink-soft);display:flex;gap:14px;flex-wrap:wrap}
+  .legend span{display:inline-flex;align-items:center;gap:5px}
+  .legend .sw{width:22px;height:0;border-top:2px solid #8CA2BE}
+  .legend .sw.soft{border-top-style:dashed}
+  /* Bottom sheet */
+  #sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--sheet);
+    border-top:2.5px solid var(--ink);border-radius:18px 18px 0 0;
+    max-height:72vh;overflow-y:auto;padding:14px 18px 26px;
+    transform:translateY(105%);transition:transform .28s cubic-bezier(.3,.9,.3,1);
+    box-shadow:0 -8px 30px rgba(29,43,63,.18);
+  }
+  #sheet.open{transform:translateY(0)}
+  @media (prefers-reduced-motion:reduce){#sheet{transition:none}}
+  #sheet .grab{width:38px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 12px}
+  #sheet .eje{font-family:var(--mono);font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  #sheet h2{font-family:var(--disp);font-size:1.2rem;margin:4px 0 2px}
+  #sheet .codes{font-family:var(--mono);font-size:.7rem;color:var(--ink-soft);margin-bottom:10px}
+  #sheet p.desc{font-size:.86rem;line-height:1.45;margin-bottom:14px}
+  #sheet h3{font-family:var(--disp);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin:14px 0 6px}
+  #sheet ul{list-style:none}
+  #sheet ul li{font-size:.83rem;line-height:1.4;padding:4px 0 4px 18px;position:relative}
+  #sheet ul li::before{content:"·";position:absolute;left:4px;font-weight:700}
+  .prereq{border-left:3px solid var(--line);padding:6px 10px;margin:6px 0;font-size:.8rem;border-radius:0 8px 8px 0;background:#F4F7FB;cursor:pointer}
+  .prereq b{font-family:var(--disp)}
+  .prereq .why{color:var(--ink-soft);font-size:.75rem;margin-top:2px}
+  .prereq .str{font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.05em;padding:1px 6px;border-radius:6px;color:#fff;margin-left:6px}
+  .str.hard{background:var(--ink)} .str.soft{background:#8CA2BE}
+  .prompt{background:#FFF8E8;border:1.5px dashed var(--medicion);border-radius:10px;padding:10px 12px;font-size:.83rem;line-height:1.45;font-style:italic}
+  .flagrow{margin-top:16px;border-top:1.5px solid var(--grid);padding-top:14px}
+  .flagbtn{
+    width:100%;border:2px solid var(--flag);background:#fff;color:var(--flag);
+    font-family:var(--disp);font-weight:700;font-size:.85rem;border-radius:12px;
+    padding:10px;cursor:pointer;
+  }
+  .flagbtn.on{background:var(--flag);color:#fff}
+  .flagnote{width:100%;margin-top:8px;border:1.5px solid var(--line);border-radius:10px;
+    padding:8px 10px;font-family:var(--body);font-size:.83rem;min-height:64px;display:none;background:#FFF5F5}
+  .flagnote.show{display:block}
+  #closeSheet{position:absolute;top:10px;right:14px;border:none;background:none;font-size:1.3rem;color:var(--ink-soft);cursor:pointer;padding:6px}
+  /* QA panel */
+  #qaPanel{display:none;padding:16px;max-width:680px;margin:0 auto}
+  #qaPanel.show{display:block}
+  #qaPanel h2{font-family:var(--disp);font-size:1.05rem;margin-bottom:10px}
+  #qaPanel .qaitem{background:#fff;border:1.5px solid var(--flag);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:.83rem}
+  #qaPanel .qaitem b{font-family:var(--disp)}
+  #qaPanel .empty{color:var(--ink-soft);font-size:.85rem;padding:20px 0}
+  .copybtn{border:2px solid var(--ink);background:var(--ink);color:#fff;font-family:var(--disp);
+    font-weight:700;border-radius:12px;padding:10px 16px;font-size:.85rem;cursor:pointer;margin-top:6px}
+  .warn{font-size:.7rem;color:var(--ink-soft);margin-top:10px;line-height:1.4}
+  :focus-visible{outline:3px solid var(--numeros);outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Mapa de Aprendizaje · Matemática 1° Básico</h1>
+  <div class="sub">__SUBTITLE__</div>
+  <div class="toolbar" id="chips"></div>
+</header>
+
+<div id="canvasWrap"><svg id="svg" role="img" aria-label="Mapa de prerrequisitos de matemática de primero básico"></svg></div>
+
+<div class="legend">
+  <span><span class="sw"></span> prerrequisito firme</span>
+  <span><span class="sw soft"></span> prerrequisito de apoyo</span>
+  <span>🚩 marcado para revisión</span>
+</div>
+
+<div id="qaPanel">
+  <h2>Notas de revisión QA</h2>
+  <div id="qaList"></div>
+  <button class="copybtn" id="copyQA">Copiar notas</button>
+  <div class="warn">Las marcas viven solo en esta sesión: copia tus notas antes de cerrar la página.</div>
+</div>
+
+<div id="sheet" role="dialog" aria-modal="false">
+  <div class="grab"></div>
+  <button id="closeSheet" aria-label="Cerrar">✕</button>
+  <div id="sheetBody"></div>
+</div>
+
+<script>
+/* ============ DATA (generated from cl-taxonomy-pilot v0.2) ============ */
+const EJES = {
+  "Números y operaciones":{c:"#2E6FE0",short:"Números"},
+  "Patrones y álgebra":{c:"#7A3FBF",short:"Patrones"},
+  "Geometría":{c:"#0E9488",short:"Geometría"},
+  "Medición":{c:"#DD8800",short:"Medición"},
+  "Datos y probabilidades":{c:"#D14D7A",short:"Datos"}
+};
+const TOPICS = __TOPICS__;
+const EDGES = __EDGES__;
+/* ====================================================================== */
+
+const byId = Object.fromEntries(TOPICS.map(t=>[t.id,t]));
+const flags = {}; // id -> note
+
+/* ---- layering: longest path from roots ---- */
+const preds = {}, succs = {};
+TOPICS.forEach(t=>{preds[t.id]=[];succs[t.id]=[]});
+EDGES.forEach(e=>{preds[e.t].push(e);succs[e.p].push(e)});
+const depth = {};
+function calcDepth(id){
+  if(depth[id]!==undefined) return depth[id];
+  const ps = preds[id];
+  depth[id] = ps.length ? Math.max(...ps.map(e=>calcDepth(e.p)))+1 : 0;
+  return depth[id];
+}
+TOPICS.forEach(t=>calcDepth(t.id));
+const maxDepth = Math.max(...Object.values(depth));
+const layers = Array.from({length:maxDepth+1},()=>[]);
+TOPICS.forEach(t=>layers[depth[t.id]].push(t));
+// order within layer: group by eje, then by average x of prerequisites (barycenter-ish)
+const ejeOrder = Object.keys(EJES);
+layers.forEach(l=>l.sort((a,b)=>ejeOrder.indexOf(a.domain)-ejeOrder.indexOf(b.domain)));
+
+/* ---- geometry ---- */
+const NW=138, NH=52, GX=20, GY=88, PAD=26, TOP=30;
+const maxPerLayer = Math.max(...layers.map(l=>l.length));
+const W = Math.max(maxPerLayer*(NW+GX)+PAD*2, 360);
+const H = (maxDepth+1)*(NH+GY)-GY+TOP+PAD;
+const pos = {};
+layers.forEach((l,li)=>{
+  const rowW = l.length*(NW+GX)-GX;
+  const x0 = (W-rowW)/2;
+  l.forEach((t,i)=>{ pos[t.id] = {x:x0+i*(NW+GX), y:TOP+li*(NH+GY)}; });
+});
+// barycenter pass to reduce crossings, keeping eje grouping loose
+for(let pass=0;pass<2;pass++){
+  layers.forEach((l,li)=>{
+    if(li===0) return;
+    l.sort((a,b)=>{
+      const bx=t=>{const ps=preds[t.id];return ps.length?ps.reduce((s,e)=>s+pos[e.p].x,0)/ps.length:pos[t.id].x};
+      return bx(a)-bx(b);
+    });
+    const rowW=l.length*(NW+GX)-GX, x0=(W-rowW)/2;
+    l.forEach((t,i)=>{pos[t.id].x=x0+i*(NW+GX)});
+  });
+}
+
+/* ---- render ---- */
+const svg=document.getElementById('svg');
+svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+svg.setAttribute('width',W); svg.setAttribute('height',H);
+const NS='http://www.w3.org/2000/svg';
+function el(n,attrs,parent){const e=document.createElementNS(NS,n);for(const k in attrs)e.setAttribute(k,attrs[k]);(parent||svg).appendChild(e);return e}
+
+const edgeLayer=el('g',{}); const nodeLayer=el('g',{});
+const edgeEls=[];
+EDGES.forEach(e=>{
+  const a=pos[e.p], b=pos[e.t];
+  const x1=a.x+NW/2, y1=a.y+NH, x2=b.x+NW/2, y2=b.y;
+  const d=`M ${x1} ${y1} C ${x1} ${y1+GY*0.55}, ${x2} ${y2-GY*0.55}, ${x2} ${y2}`;
+  const p=el('path',{d,class:`edge ${e.s}`},edgeLayer);
+  edgeEls.push({e,p});
+});
+const nodeEls={};
+TOPICS.forEach(t=>{
+  const {x,y}=pos[t.id];
+  const g=el('g',{class:'node',transform:`translate(${x},${y})`,tabindex:0,role:'button','aria-label':t.name},nodeLayer);
+  el('rect',{width:NW,height:NH,rx:12,stroke:EJES[t.domain].c},g);
+  el('rect',{width:6,height:NH,rx:3,fill:EJES[t.domain].c},g);
+  // name, wrapped to 2 lines
+  const words=t.name.split(' ');let l1='',l2='';
+  words.forEach(w=>{ if((l1+' '+w).trim().length<=19&&!l2) l1=(l1+' '+w).trim(); else l2=(l2+' '+w).trim(); });
+  if(l2.length>20) l2=l2.slice(0,19)+'…';
+  el('text',{x:14,y:l2?20:26},g).textContent=l1;
+  if(l2) el('text',{x:14,y:33},g).textContent=l2;
+  const oa=t.oas.map(o=>'OA '+o).join(' · ');
+  el('text',{x:14,y:l2?45:42,class:'oatag'},g).textContent=oa;
+  if(depth[t.id]===0){
+    el('rect',{x:NW-46,y:-8,width:44,height:15,rx:7,fill:EJES[t.domain].c},g);
+    el('text',{x:NW-24,y:3,class:'roottag','text-anchor':'middle'},g).textContent='INICIO';
+  }
+  const fm=el('text',{x:NW-16,y:l2?45:42,class:'flagmark'},g); fm.textContent='';
+  g.addEventListener('click',()=>openSheet(t.id));
+  g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openSheet(t.id)}});
+  nodeEls[t.id]={g,fm};
+});
+
+/* ---- filter chips ---- */
+const chipsBox=document.getElementById('chips');
+let activeEje=null, qaMode=false;
+function chip(label,color,onclick,cls){
+  const b=document.createElement('button');b.className='chip '+(cls||'');
+  if(color){const d=document.createElement('span');d.className='dot';d.style.background=color;b.appendChild(d)}
+  b.appendChild(document.createTextNode(label));b.addEventListener('click',onclick);chipsBox.appendChild(b);return b;
+}
+const allChip=chip('Todo',null,()=>setEje(null));
+const ejeChips={};
+Object.entries(EJES).forEach(([k,v])=>{ejeChips[k]=chip(v.short,v.c,()=>setEje(k))});
+const qaChip=chip('🚩 QA (0)',null,()=>toggleQA(),'qa');
+function setEje(e){
+  activeEje=e; qaMode=false; document.getElementById('qaPanel').classList.remove('show');
+  document.getElementById('canvasWrap').style.display='';
+  allChip.classList.toggle('active',!e); allChip.style.background=!e?'var(--ink)':'#fff'; allChip.style.color=!e?'#fff':'var(--ink)';
+  Object.entries(ejeChips).forEach(([k,c])=>{
+    const on=k===e;c.classList.toggle('active',on);
+    c.style.background=on?EJES[k].c:'#fff';c.style.color=on?'#fff':'var(--ink)';c.style.borderColor=on?EJES[k].c:'var(--ink)';
+  });
+  TOPICS.forEach(t=>nodeEls[t.id].g.classList.toggle('dim',!!e&&t.domain!==e));
+  edgeEls.forEach(({e:ed,p})=>{
+    const dim=!!e&&(byId[ed.p].domain!==e||byId[ed.t].domain!==e);
+    p.classList.toggle('dim',dim);
+  });
+}
+setEje(null);
+
+/* ---- bottom sheet ---- */
+const sheet=document.getElementById('sheet'), sheetBody=document.getElementById('sheetBody');
+document.getElementById('closeSheet').addEventListener('click',closeSheet);
+let openId=null;
+function openSheet(id){
+  openId=id; const t=byId[id]; const col=EJES[t.domain].c;
+  edgeEls.forEach(({e,p})=>p.classList.toggle('lit',e.t===id||e.p===id));
+  const pr=preds[id].map(e=>{
+    const s=byId[e.p];
+    return `<div class="prereq" data-go="${e.p}" style="border-color:${EJES[s.domain].c}">
+      <b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span>
+      <div class="why">${e.r}</div></div>`;
+  }).join('')||'<div class="prereq" style="cursor:default"><b>Punto de partida</b><div class="why">Este tema no requiere aprendizajes previos del mapa.</div></div>';
+  const un=succs[id].map(e=>{
+    const s=byId[e.t];
+    return `<div class="prereq" data-go="${e.t}" style="border-color:${EJES[s.domain].c}"><b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span></div>`;
+  }).join('')||'<div class="prereq" style="cursor:default"><div class="why">Ningún tema del mapa depende de este (por ahora).</div></div>';
+  const flagged=id in flags;
+  sheetBody.innerHTML=`
+    <div class="eje" style="color:${col}">${t.domain}</div>
+    <h2>${t.name}</h2>
+    <div class="codes">${t.oas.map(o=>'MA01 OA '+o).join(' · ')} · ${t.type==='CONCEPTUAL'?'conceptual':'procedimental'}</div>
+    <p class="desc">${t.description}</p>
+    <h3>Evidencias de logro</h3>
+    <ul>${t.evidence.map(e=>`<li>${e}</li>`).join('')}</ul>
+    <h3>Pregunta para apoderados</h3>
+    <div class="prompt">${t.assessmentPrompt.replace(/\{\{name\}\}/g,'tu hijo/a')}</div>
+    <h3>Requiere antes</h3>${pr}
+    <h3>Habilita después</h3>${un}
+    <div class="flagrow">
+      <button class="flagbtn ${flagged?'on':''}" id="flagBtn">${flagged?'🚩 Marcado — quitar marca':'🚩 Marcar para revisión'}</button>
+      <textarea class="flagnote ${flagged?'show':''}" id="flagNote" placeholder="Nota QA: ¿qué habría que revisar aquí?">${flagged?flags[id]:''}</textarea>
+    </div>`;
+  sheetBody.querySelectorAll('[data-go]').forEach(d=>d.addEventListener('click',()=>openSheet(d.dataset.go)));
+  const fb=sheetBody.querySelector('#flagBtn'), fn=sheetBody.querySelector('#flagNote');
+  fb.addEventListener('click',()=>{
+    if(id in flags){delete flags[id];fb.classList.remove('on');fb.textContent='🚩 Marcar para revisión';fn.classList.remove('show')}
+    else{flags[id]=fn.value||'';fb.classList.add('on');fb.textContent='🚩 Marcado — quitar marca';fn.classList.add('show');fn.focus()}
+    refreshFlags();
+  });
+  fn.addEventListener('input',()=>{if(id in flags)flags[id]=fn.value});
+  sheet.classList.add('open');
+  sheet.scrollTop=0;
+}
+function closeSheet(){sheet.classList.remove('open');openId=null;edgeEls.forEach(({p})=>p.classList.remove('lit'))}
+function refreshFlags(){
+  const n=Object.keys(flags).length;
+  qaChip.textContent=`🚩 QA (${n})`;
+  qaChip.classList.toggle('haslags',n>0);
+  TOPICS.forEach(t=>{
+    nodeEls[t.id].g.classList.toggle('flagged',t.id in flags);
+    nodeEls[t.id].fm.textContent=(t.id in flags)?'🚩':'';
+  });
+}
+/* ---- QA panel ---- */
+function toggleQA(){
+  qaMode=!qaMode; closeSheet();
+  document.getElementById('qaPanel').classList.toggle('show',qaMode);
+  document.getElementById('canvasWrap').style.display=qaMode?'none':'';
+  if(qaMode)renderQA();
+}
+function renderQA(){
+  const list=document.getElementById('qaList');
+  const ids=Object.keys(flags);
+  list.innerHTML=ids.length?ids.map(id=>{
+    const t=byId[id];
+    return `<div class="qaitem"><b>${t.name}</b> <span style="color:${EJES[t.domain].c};font-size:.7rem">(${t.domain})</span>
+      <div>${flags[id]||'<i>sin nota</i>'}</div></div>`;
+  }).join(''):'<div class="empty">Aún no hay temas marcados. Explora el mapa y usa 🚩 en cualquier ficha.</div>';
+}
+document.getElementById('copyQA').addEventListener('click',()=>{
+  const ids=Object.keys(flags);
+  const txt='NOTAS QA — Taxonomía Matemática 1° Básico\n'+new Date().toLocaleDateString('es-CL')+'\n\n'+
+    (ids.length?ids.map(id=>`• ${byId[id].name} [${byId[id].oas.map(o=>'OA '+o).join(', ')}]\n  ${flags[id]||'(sin nota)'}`).join('\n\n'):'(sin marcas)');
+  navigator.clipboard.writeText(txt).then(()=>{
+    const b=document.getElementById('copyQA');b.textContent='✓ Copiado';setTimeout(()=>b.textContent='Copiar notas',1600);
+  }).catch(()=>{prompt('Copia manualmente:',txt)});
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+</script>
+</body>
+</html>

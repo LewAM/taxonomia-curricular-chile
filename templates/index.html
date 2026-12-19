@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxonomía Curricular Chile — Mapa de Aprendizaje</title>
+<meta name="description" content="Grafo de aprendizaje abierto del currículum nacional chileno. An open learning graph of Chile's national curriculum.">
+<style>
+  :root{
+    --paper:#FAFBFD; --grid:#DDE7F3; --ink:#1D2B3F; --ink-soft:#5A6B82;
+    --numeros:#2E6FE0; --patrones:#7A3FBF; --geometria:#0E9488;
+    --medicion:#DD8800; --datos:#D14D7A;
+    --disp:"Seravek","Trebuchet MS","Segoe UI",system-ui,sans-serif;
+    --body:system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;
+    background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                     linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+    background-size:26px 26px;
+  }
+  main{max-width:760px;margin:0 auto;padding:36px 18px 60px}
+  .stripe{display:flex;height:6px;border-radius:3px;overflow:hidden;margin-bottom:22px}
+  .stripe span{flex:1}
+  h1{font-family:var(--disp);font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;letter-spacing:.005em}
+  .lead{font-size:1.05rem;margin-top:10px}
+  .en{color:var(--ink-soft);font-size:.92rem;margin-top:4px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:26px 0 30px}
+  .stat{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:10px 8px;text-align:center;
+        box-shadow:0 2px 0 rgba(29,43,63,.25)}
+  .stat b{display:block;font-family:var(--disp);font-size:1.5rem}
+  .stat small{font-size:.7rem;color:var(--ink-soft);line-height:1.25;display:block}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  a.card{display:block;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:16px;
+         color:var(--ink);text-decoration:none;box-shadow:0 3px 0 rgba(29,43,63,.3);transition:transform .12s}
+  a.card:hover,a.card:focus-visible{transform:translateY(-2px)}
+  a.card .ico{font-size:1.6rem}
+  a.card h2{font-family:var(--disp);font-size:1.1rem;margin:6px 0 4px}
+  a.card p{font-size:.85rem;color:var(--ink-soft)}
+  a.card .go{display:inline-block;margin-top:10px;font-family:var(--disp);font-weight:700;font-size:.85rem}
+  section{margin-top:34px}
+  section h3{font-family:var(--disp);font-size:1.05rem;border-bottom:2px solid var(--ink);padding-bottom:4px;margin-bottom:10px}
+  section p{font-size:.95rem;margin-bottom:8px}
+  .credit{background:#fff;border:2px dashed var(--ink-soft);border-radius:12px;padding:14px 16px}
+  a{color:var(--numeros)}
+  code{font-family:var(--mono);font-size:.85em}
+  footer{margin-top:40px;font-size:.78rem;color:var(--ink-soft);text-align:center}
+  @media (max-width:560px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="stripe" aria-hidden="true">
+    <span style="background:var(--numeros)"></span><span style="background:var(--patrones)"></span>
+    <span style="background:var(--geometria)"></span><span style="background:var(--medicion)"></span>
+    <span style="background:var(--datos)"></span>
+  </div>
+
+  <h1>Taxonomía Curricular Chile</h1>
+  <p class="lead">Un mapa abierto de lo que aprenden los niños en Chile. Cada Objetivo de Aprendizaje oficial se divide en micro-temas, y cada micro-tema se conecta con lo que hay que saber antes.</p>
+  <p class="en">An open map of what children learn in Chile. Each official learning objective is broken into micro-topics, and each micro-topic links to what a child must know first.</p>
+
+  <div class="stats">
+    <div class="stat"><b>__N_TOPICS__</b><small>micro-temas<br>micro-topics</small></div>
+    <div class="stat"><b>__N_EDGES__</b><small>conexiones<br>links</small></div>
+    <div class="stat"><b>__N_CROSS__</b><small>entre grados<br>across grades</small></div>
+    <div class="stat"><b>__N_OAS__</b><small>OAs oficiales<br>official OAs</small></div>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="explorer-3d.html">
+      <div class="ico">🌀</div>
+      <h2>Mapa 3D — el cono</h2>
+      <p>Gira el cono. La altura muestra la etapa de aprendizaje. Toca un tema para ver lo que necesita y lo que abre.</p>
+      <p class="en">Spin the cone. Height shows the learning stage. Tap a topic to see what it needs and what it unlocks.</p>
+      <span class="go">Abrir / Open →</span>
+    </a>
+    <a class="card" href="explorer-2d.html">
+      <div class="ico">📓</div>
+      <h2>Mapa 2D — el cuaderno</h2>
+      <p>Una vista plana en papel cuadriculado, ordenada por etapa y eje. Ideal para revisar en el teléfono.</p>
+      <p class="en">A flat view on squared paper, sorted by stage, then strand. Good for review on a phone.</p>
+      <span class="go">Abrir / Open →</span>
+    </a>
+  </div>
+
+  <section>
+    <h3>Cobertura actual · Current coverage</h3>
+    <p><b>Matemática 1° básico</b> (los 5 ejes) y <b>Matemática 2° básico</b> (Números y operaciones). Más grados y asignaturas en camino.</p>
+    <p class="en">Maths 1st grade (all 5 strands) and Maths 2nd grade (Numbers and operations). More grades and subjects are on the way.</p>
+    <p>¿Ves un error? En los mapas puedes marcar un tema con 🚩 y exportar tus notas.</p>
+    <p class="en">See a mistake? In the maps, you can flag a topic with 🚩 and export your notes.</p>
+  </section>
+
+  <section>
+    <h3>Inspiración · Inspiration</h3>
+    <div class="credit">
+      <p>Este proyecto nace de <a href="https://github.com/withmarbleapp/os-taxonomy">os-taxonomy</a>, la taxonomía abierta de <a href="https://withmarble.com">Marble</a>. Ellos mapearon lo que se aprende en primaria en micro-temas y prerrequisitos, y publicaron todo en abierto. Mira su mapa en <a href="https://withmarble.com/curriculum">withmarble.com/curriculum</a>. ¡Gracias, Marble!</p>
+      <p class="en">This project grew out of os-taxonomy, the open taxonomy by Marble. They mapped primary school learning into micro-topics and prerequisites, and shared it all openly. This project uses their data format, but not their data. Thank you, Marble!</p>
+    </div>
+  </section>
+
+  <section>
+    <h3>Fuentes · Sources</h3>
+    <p>Texto de los OA: © Ministerio de Educación de Chile, publicado en <a href="https://www.curriculumnacional.cl">curriculumnacional.cl</a> (Bases Curriculares, Decreto 439/2012). La descomposición, el grafo y los mapas son trabajo propio de este proyecto.</p>
+    <p class="en">Learning objective text: © Chile's Ministry of Education. The micro-topics, the graph and the maps are this project's own work.</p>
+  </section>
+
+  <footer>
+    Código y datos · Code and data: <a href="https://github.com/LewAM/taxonomia-curricular-chile">github.com/LewAM/taxonomia-curricular-chile</a>
+  </footer>
+</main>
+</body>
+</html>

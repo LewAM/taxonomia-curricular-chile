@@ -1,0 +1,359 @@
+{
+  "note": "PILOT: Chilean Bases Curriculares. Standards text © Ministerio de Educación de Chile (Mineduc), published openly at curriculumnacional.cl. Bases Curriculares Educación Básica, Decreto Supremo 439/2012.",
+  "curriculumCount": 1,
+  "curricula": [
+    {
+      "slug": "cl-bases-2012",
+      "country": "CL",
+      "name": "Bases Curriculares Educación Básica — Matemática (Chile)",
+      "version": "Decreto 439/2012",
+      "sourceUrl": "https://www.curriculumnacional.cl/curriculum/1o-6o-basico/matematica/1-basico",
+      "textIncluded": true,
+      "license": "Official Chilean government curriculum, publicly published by Mineduc via curriculumnacional.cl.",
+      "topicCount": 31,
+      "topics": [
+        {
+          "key": "cl-bases-2012:MA01.OA.01",
+          "code": "MA01 OA 01",
+          "data": {
+            "title": "Contar del 0 al 100",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Contar números del 0 al 100 de 1 en 1, de 2 en 2, de 5 en 5 y de 10 en 10, hacia adelante y hacia atrás, empezando por cualquier número menor que 100."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.02",
+          "code": "MA01 OA 02",
+          "data": {
+            "title": "Números ordinales",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Identificar el orden de los elementos de una serie, utilizando números ordinales del primero (1º) al décimo (10º)."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.03",
+          "code": "MA01 OA 03",
+          "data": {
+            "title": "Leer y representar números hasta 20",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Leer números del 0 al 20 y representarlos en forma concreta, pictórica y simbólica."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.04",
+          "code": "MA01 OA 04",
+          "data": {
+            "title": "Comparar y ordenar números hasta 20",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Comparar y ordenar números del 0 al 20 de menor a mayor y/o viceversa, utilizando material concreto y/o usando software educativo."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.05",
+          "code": "MA01 OA 05",
+          "data": {
+            "title": "Estimar cantidades",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Estimar cantidades hasta 20 en situaciones concretas, usando un referente."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.06",
+          "code": "MA01 OA 06",
+          "data": {
+            "title": "Componer y descomponer números",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Componer y descomponer números del 0 a 20 de manera aditiva, en forma concreta, pictórica y simbólica."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.07",
+          "code": "MA01 OA 07",
+          "data": {
+            "title": "Estrategias de cálculo mental",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Describir y aplicar estrategias de cálculo mental para las adiciones y sustracciones hasta 20: conteo hacia adelante y atrás, completar 10, dobles."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.08",
+          "code": "MA01 OA 08",
+          "data": {
+            "title": "Unidades y decenas",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Determinar las unidades y decenas en números del 0 al 20, agrupando de a 10, de manera concreta, pictórica y simbólica."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.09",
+          "code": "MA01 OA 09",
+          "data": {
+            "title": "Adición y sustracción hasta 20",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Demostrar que comprenden la adición y la sustracción de números del 0 al 20 progresivamente: usando un lenguaje cotidiano para describir acciones desde su propia experiencia; representando adiciones y sustracciones con material concreto y pictórico; representando el proceso en forma simbólica; resolviendo problemas en contextos familiares; creando problemas matemáticos y resolviéndolos."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.10",
+          "code": "MA01 OA 10",
+          "data": {
+            "title": "Operaciones inversas",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Demostrar que la adición y la sustracción son operaciones inversas, de manera concreta, pictórica y simbólica."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.11",
+          "code": "MA01 OA 11",
+          "data": {
+            "title": "Patrones repetitivos y numéricos",
+            "domain": "Patrones y álgebra",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Reconocer, describir, crear y continuar patrones repetitivos (sonidos, figuras, ritmos…) y patrones numéricos hasta el 20, crecientes y decrecientes, usando material concreto, pictórico y simbólico, de manera manual y/o por medio de software educativo."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.12",
+          "code": "MA01 OA 12",
+          "data": {
+            "title": "Igualdad y desigualdad",
+            "domain": "Patrones y álgebra",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Describir y registrar la igualdad y la desigualdad como equilibrio y desequilibrio, usando una balanza en forma concreta, pictórica y simbólica del 0 al 20, usando el símbolo igual (=)."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.13",
+          "code": "MA01 OA 13",
+          "data": {
+            "title": "Posición de objetos y personas",
+            "domain": "Geometría",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Describir la posición de objetos y personas en relación a sí mismos y a otros objetos y personas, usando un lenguaje común (como derecha e izquierda)."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.14",
+          "code": "MA01 OA 14",
+          "data": {
+            "title": "Figuras 3D y figuras 2D",
+            "domain": "Geometría",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Identificar en el entorno figuras 3D y figuras 2D y relacionarlas, usando material concreto."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.15",
+          "code": "MA01 OA 15",
+          "data": {
+            "title": "Líneas rectas y curvas",
+            "domain": "Geometría",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Identificar y dibujar líneas rectas y curvas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.16",
+          "code": "MA01 OA 16",
+          "data": {
+            "title": "Duración de eventos",
+            "domain": "Medición",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Usar unidades no estandarizadas de tiempo para comparar la duración de eventos cotidianos."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.17",
+          "code": "MA01 OA 17",
+          "data": {
+            "title": "Secuenciar eventos en el tiempo",
+            "domain": "Medición",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Usar un lenguaje cotidiano para secuenciar eventos en el tiempo: días de la semana, meses del año y algunas fechas significativas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.18",
+          "code": "MA01 OA 18",
+          "data": {
+            "title": "Comparar longitudes",
+            "domain": "Medición",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Identificar y comparar la longitud de objetos, usando palabras como largo y corto."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.19",
+          "code": "MA01 OA 19",
+          "data": {
+            "title": "Recolectar y registrar datos",
+            "domain": "Datos y probabilidades",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Recolectar y registrar datos para responder preguntas estadísticas sobre sí mismo y el entorno, usando bloques, tablas de conteo y pictogramas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA01.OA.20",
+          "code": "MA01 OA 20",
+          "data": {
+            "title": "Pictogramas",
+            "domain": "Datos y probabilidades",
+            "subject": "Matemática",
+            "grade": "1° básico",
+            "description": "Construir, leer e interpretar pictogramas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.01",
+          "code": "MA02 OA 01",
+          "data": {
+            "title": "Contar del 0 al 1 000",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Contar números del 0 al 1 000 de 2 en 2, de 5 en 5, de 10 en 10 y de 100 en 100, hacia adelante y hacia atrás, empezando por cualquier número menor que 1 000."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.02",
+          "code": "MA02 OA 02",
+          "data": {
+            "title": "Leer y representar números hasta 100",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Leer números del 0 al 100 y representarlos en forma concreta, pictórica y simbólica."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.03",
+          "code": "MA02 OA 03",
+          "data": {
+            "title": "Comparar y ordenar números hasta 100",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Comparar y ordenar números del 0 al 100 de menor a mayor y viceversa, usando material concreto y monedas nacionales de manera manual y/o por medio de software educativo."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.04",
+          "code": "MA02 OA 04",
+          "data": {
+            "title": "Estimar cantidades hasta 100",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Estimar cantidades hasta 100 en situaciones concretas, usando un referente."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.05",
+          "code": "MA02 OA 05",
+          "data": {
+            "title": "Componer y descomponer hasta 100",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Componer y descomponer números del 0 a 100 de manera aditiva, en forma concreta, pictórica y simbólica."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.06",
+          "code": "MA02 OA 06",
+          "data": {
+            "title": "Estrategias de cálculo mental",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Describir y aplicar estrategias de cálculo mental para adiciones y sustracciones hasta 20: completar 10; usar dobles y mitades; \"uno más uno menos\"; \"dos más dos menos\"; usar la reversibilidad de las operaciones."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.07",
+          "code": "MA02 OA 07",
+          "data": {
+            "title": "Unidades y decenas hasta 100",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Identificar las unidades y decenas en números del 0 al 100, representando las cantidades de acuerdo a su valor posicional, con material concreto, pictórico y simbólico."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.08",
+          "code": "MA02 OA 08",
+          "data": {
+            "title": "El cero en la adición y sustracción",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Demostrar y explicar de manera concreta, pictórica y simbólica el efecto de sumar y restar 0 a un número."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.09",
+          "code": "MA02 OA 09",
+          "data": {
+            "title": "Adición y sustracción hasta 100",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Demostrar que comprende la adición y la sustracción en el ámbito del 0 al 100: usando un lenguaje cotidiano y matemático para describir acciones desde su propia experiencia; resolviendo problemas con una variedad de representaciones concretas y pictóricas; registrando el proceso en forma simbólica; aplicando los resultados de las adiciones y sustracciones de los números del 0 a 20 sin realizar cálculos; aplicando el algoritmo de la adición y sustracción sin considerar reserva; creando problemas matemáticos en contextos familiares y resolviéndolos."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.10",
+          "code": "MA02 OA 10",
+          "data": {
+            "title": "Familia de operaciones",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Demostrar que comprende la relación entre la adición y la sustracción al usar la \"familia de operaciones\" en cálculos aritméticos y la resolución de problemas."
+          }
+        },
+        {
+          "key": "cl-bases-2012:MA02.OA.11",
+          "code": "MA02 OA 11",
+          "data": {
+            "title": "Multiplicación",
+            "domain": "Números y operaciones",
+            "subject": "Matemática",
+            "grade": "2° básico",
+            "description": "Demostrar que comprende la multiplicación: usando representaciones concretas y pictóricas; expresando una multiplicación como una adición de sumandos iguales; usando la distributividad como estrategia para construir las tablas del 2, del 5 y del 10; resolviendo problemas que involucren las tablas del 2, del 5 y del 10."
+          }
+        }
+      ]
+    }
+  ]
+}

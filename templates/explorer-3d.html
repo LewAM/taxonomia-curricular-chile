@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Mapa 3D — Matemática 1° Básico (Chile)</title>
+<style>
+  :root{
+    --bg:#070B14; --ink:#EAF0FA; --ink-soft:#8FA0BC; --panel:#0E1524;
+    --numeros:#4D8DFF; --patrones:#A46BFF; --geometria:#22C4B4;
+    --medicion:#FFA02E; --datos:#FF6B9E; --flag:#FF4D4D; --line:#26334D;
+    --disp:"Seravek","Trebuchet MS","Segoe UI",system-ui,sans-serif;
+    --body:system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden}
+  body{font-family:var(--body);background:var(--bg);color:var(--ink);-webkit-tap-highlight-color:transparent}
+  #gl{position:fixed;inset:0;touch-action:none}
+  #labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+  .lbl{position:absolute;transform:translate(-50%,-140%);font-family:var(--disp);
+    font-size:10px;font-weight:600;color:var(--ink);text-shadow:0 1px 4px #000,0 0 8px #000;
+    white-space:nowrap;transition:opacity .2s;will-change:left,top}
+  header{position:fixed;top:0;left:0;right:0;z-index:20;padding:12px 14px 8px;
+    background:linear-gradient(to bottom,rgba(7,11,20,.94),rgba(7,11,20,.72) 70%,transparent)}
+  header h1{font-family:var(--disp);font-size:1rem;font-weight:700}
+  header .sub{font-size:.68rem;color:var(--ink-soft);margin-top:2px}
+  .toolbar{display:flex;gap:6px;overflow-x:auto;padding-top:9px;scrollbar-width:none}
+  .toolbar::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1.5px solid var(--line);background:rgba(14,21,36,.85);color:var(--ink);
+    border-radius:999px;padding:5px 12px;font-size:.7rem;font-weight:600;font-family:var(--disp);
+    cursor:pointer;display:flex;align-items:center;gap:6px;backdrop-filter:blur(4px)}
+  .chip .dot{width:9px;height:9px;border-radius:50%;box-shadow:0 0 6px currentColor}
+  .chip.active{border-color:#fff}
+  .chip.qa{border-color:var(--flag);color:#FF8A8A}
+  .chip.qa.haslags{background:var(--flag);color:#fff}
+  .hint{position:fixed;bottom:14px;left:0;right:0;text-align:center;font-size:.66rem;
+    color:var(--ink-soft);z-index:5;pointer-events:none;transition:opacity .6s}
+  /* sheet */
+  #sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);
+    border-top:2px solid var(--line);border-radius:18px 18px 0 0;max-height:68vh;overflow-y:auto;
+    padding:14px 18px 26px;transform:translateY(105%);transition:transform .28s cubic-bezier(.3,.9,.3,1);
+    box-shadow:0 -10px 40px rgba(0,0,0,.6)}
+  #sheet.open{transform:translateY(0)}
+  @media (prefers-reduced-motion:reduce){#sheet{transition:none}}
+  #sheet .grab{width:38px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 12px}
+  #sheet .eje{font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  #sheet h2{font-family:var(--disp);font-size:1.15rem;margin:4px 0 2px}
+  #sheet .codes{font-family:var(--mono);font-size:.68rem;color:var(--ink-soft);margin-bottom:10px}
+  #sheet p.desc{font-size:.84rem;line-height:1.45;margin-bottom:12px;color:#C7D3E8}
+  #sheet h3{font-family:var(--disp);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin:13px 0 6px}
+  #sheet ul{list-style:none}
+  #sheet ul li{font-size:.81rem;line-height:1.4;padding:3px 0 3px 16px;position:relative;color:#C7D3E8}
+  #sheet ul li::before{content:"·";position:absolute;left:3px;font-weight:700;color:var(--ink)}
+  .prereq{border-left:3px solid var(--line);padding:6px 10px;margin:6px 0;font-size:.79rem;
+    border-radius:0 8px 8px 0;background:rgba(255,255,255,.04);cursor:pointer}
+  .prereq b{font-family:var(--disp)}
+  .prereq .why{color:var(--ink-soft);font-size:.73rem;margin-top:2px}
+  .str{font-family:var(--mono);font-size:.6rem;font-weight:700;letter-spacing:.05em;
+    padding:1px 6px;border-radius:6px;color:#04070D;margin-left:6px}
+  .str.hard{background:#fff}.str.soft{background:#6C7FA0}
+  .prompt{background:rgba(255,160,46,.08);border:1.5px dashed var(--medicion);border-radius:10px;
+    padding:10px 12px;font-size:.81rem;line-height:1.45;font-style:italic;color:#E8D8BE}
+  .flagrow{margin-top:16px;border-top:1.5px solid var(--line);padding-top:14px}
+  .flagbtn{width:100%;border:2px solid var(--flag);background:transparent;color:#FF8A8A;
+    font-family:var(--disp);font-weight:700;font-size:.83rem;border-radius:12px;padding:10px;cursor:pointer}
+  .flagbtn.on{background:var(--flag);color:#fff}
+  .flagnote{width:100%;margin-top:8px;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;
+    font-family:var(--body);font-size:.81rem;min-height:60px;display:none;background:rgba(255,77,77,.07);color:var(--ink)}
+  .flagnote.show{display:block}
+  #closeSheet{position:absolute;top:10px;right:14px;border:none;background:none;font-size:1.25rem;color:var(--ink-soft);cursor:pointer;padding:6px}
+  /* QA panel */
+  #qaPanel{display:none;position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;
+    padding:120px 16px 40px;max-width:100%}
+  #qaPanel.show{display:block}
+  #qaPanel h2{font-family:var(--disp);font-size:1rem;margin-bottom:10px}
+  #qaPanel .qaitem{background:var(--panel);border:1.5px solid var(--flag);border-radius:12px;
+    padding:10px 12px;margin-bottom:8px;font-size:.81rem}
+  #qaPanel .qaitem b{font-family:var(--disp)}
+  #qaPanel .empty{color:var(--ink-soft);font-size:.83rem;padding:20px 0}
+  .copybtn{border:2px solid #fff;background:#fff;color:#04070D;font-family:var(--disp);
+    font-weight:700;border-radius:12px;padding:10px 16px;font-size:.83rem;cursor:pointer;margin-top:6px}
+  .warn{font-size:.68rem;color:var(--ink-soft);margin-top:10px;line-height:1.4}
+  :focus-visible{outline:3px solid var(--numeros);outline-offset:2px}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="labels"></div>
+
+<header>
+  <h1>Mapa 3D · Matemática 1° Básico</h1>
+  <div class="sub">__SUBTITLE__</div>
+  <div class="toolbar" id="chips"></div>
+</header>
+
+<div class="hint" id="hint">la base del cono son los puntos de partida · cada anillo es una etapa más avanzada</div>
+
+<div id="qaPanel">
+  <h2>Notas de revisión QA</h2>
+  <div id="qaList"></div>
+  <button class="copybtn" id="copyQA">Copiar notas</button>
+  <div class="warn">Las marcas viven solo en esta sesión: copia tus notas antes de cerrar la página.</div>
+</div>
+
+<div id="sheet" role="dialog" aria-modal="false">
+  <div class="grab"></div>
+  <button id="closeSheet" aria-label="Cerrar">✕</button>
+  <div id="sheetBody"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ============ DATA (generated from cl-taxonomy-pilot v0.2) ============ */
+const EJES = {
+  "Números y operaciones":{c:0x4D8DFF,css:"#4D8DFF",short:"Números"},
+  "Patrones y álgebra":{c:0xA46BFF,css:"#A46BFF",short:"Patrones"},
+  "Geometría":{c:0x22C4B4,css:"#22C4B4",short:"Geometría"},
+  "Medición":{c:0xFFA02E,css:"#FFA02E",short:"Medición"},
+  "Datos y probabilidades":{c:0xFF6B9E,css:"#FF6B9E",short:"Datos"}
+};
+const TOPICS = __TOPICS__;
+const EDGES = __EDGES__;
+/* ====================================================================== */
+
+const byId=Object.fromEntries(TOPICS.map(t=>[t.id,t]));
+const preds={},succs={};
+TOPICS.forEach(t=>{preds[t.id]=[];succs[t.id]=[]});
+EDGES.forEach(e=>{preds[e.t].push(e);succs[e.p].push(e)});
+const flags={};
+
+/* ---------- three.js scene ---------- */
+const canvas=document.getElementById('gl');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene();
+scene.background=new THREE.Color(0x070B14);
+scene.fog=new THREE.FogExp2(0x070B14,0.0028);
+const camera=new THREE.PerspectiveCamera(55,1,1,4000);
+scene.add(new THREE.AmbientLight(0xffffff,.55));
+const key=new THREE.PointLight(0xffffff,.9);key.position.set(120,180,220);scene.add(key);
+
+/* starfield */
+(function(){
+  const g=new THREE.BufferGeometry(),n=500,p=new Float32Array(n*3);
+  for(let i=0;i<n*3;i++)p[i]=(Math.random()-.5)*2200;
+  g.setAttribute('position',new THREE.BufferAttribute(p,3));
+  scene.add(new THREE.Points(g,new THREE.PointsMaterial({color:0x33415E,size:1.6,sizeAttenuation:true})));
+})();
+
+/* glow sprite texture */
+function glowTex(){
+  const c=document.createElement('canvas');c.width=c.height=128;
+  const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);
+  g.addColorStop(0,'rgba(255,255,255,.85)');g.addColorStop(.35,'rgba(255,255,255,.25)');g.addColorStop(1,'rgba(255,255,255,0)');
+  x.fillStyle=g;x.fillRect(0,0,128,128);
+  return new THREE.CanvasTexture(c);
+}
+const GLOW=glowTex();
+
+/* ---------- conical spiral layout: vertical = learning stage (dependency depth) ---------- */
+const depth={};
+function calcDepth(id){
+  if(depth[id]!==undefined)return depth[id];
+  const ps=preds[id];
+  depth[id]=ps.length?Math.max(...ps.map(e=>calcDepth(e.p)))+1:0;
+  return depth[id];
+}
+TOPICS.forEach(t=>calcDepth(t.id));
+const maxDepth=Math.max(...Object.values(depth));
+const layers=Array.from({length:maxDepth+1},()=>[]);
+TOPICS.forEach(t=>layers[depth[t.id]].push(t));
+// within each layer, order by eje so colours band together around the ring
+const ejeOrder=Object.keys(EJES);
+layers.forEach(l=>l.sort((a,b)=>ejeOrder.indexOf(a.domain)-ejeOrder.indexOf(b.domain)));
+
+const LAYER_H=42, R_BASE=26, R_STEP=15, GOLDEN=2.39996; // radians, spiral twist per layer
+const coneH=maxDepth*LAYER_H;
+function layerR(li){return R_BASE+li*R_STEP}
+function nodePos(li,i,count){
+  const ang=GOLDEN*li+(i/count)*Math.PI*2;
+  const r=layerR(li);
+  return new THREE.Vector3(r*Math.cos(ang),li*LAYER_H-coneH/2,r*Math.sin(ang));
+}
+
+/* ---------- nodes ---------- */
+const nodes={};
+const sphereGeo=new THREE.SphereGeometry(1,20,16);
+layers.forEach((layer,li)=>{
+  layer.forEach((t,i)=>{
+    const deg=succs[t.id].length;
+    const r=3.2+deg*0.85;                        // size = how much it unlocks
+    const col=EJES[t.domain].c;
+    const mat=new THREE.MeshPhongMaterial({color:col,emissive:col,emissiveIntensity:.45,shininess:60});
+    const m=new THREE.Mesh(sphereGeo,mat);m.scale.setScalar(r);
+    const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:GLOW,color:col,transparent:true,opacity:.55,blending:THREE.AdditiveBlending,depthWrite:false}));
+    sp.scale.setScalar(r*5);m.add(sp);
+    const home=nodePos(li,i,layer.length);
+    m.position.copy(home);
+    m.userData.id=t.id;scene.add(m);
+    const lbl=document.createElement('div');lbl.className='lbl';lbl.textContent=t.name;
+    document.getElementById('labels').appendChild(lbl);
+    nodes[t.id]={mesh:m,glow:sp,r,lbl,deg,home,phase:Math.random()*Math.PI*2};
+  });
+});
+
+/* ---------- stage rings + axis (the cone made visible) ---------- */
+const guides=new THREE.Group();scene.add(guides);
+for(let li=0;li<=maxDepth;li++){
+  const ringGeo=new THREE.RingGeometry(layerR(li)-0.35,layerR(li)+0.35,72);
+  const ring=new THREE.Mesh(ringGeo,new THREE.MeshBasicMaterial({color:0x223050,transparent:true,opacity:.5,side:THREE.DoubleSide}));
+  ring.rotation.x=Math.PI/2;ring.position.y=li*LAYER_H-coneH/2;guides.add(ring);
+}
+(function(){
+  const g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,-coneH/2-24,0),new THREE.Vector3(0,coneH/2+24,0)]);
+  guides.add(new THREE.Line(g,new THREE.LineBasicMaterial({color:0x1B2740,transparent:true,opacity:.7})));
+})();
+/* stage labels on the axis */
+const stageLbls=[];
+for(let li=0;li<=maxDepth;li++){
+  const d=document.createElement('div');d.className='lbl';
+  d.style.fontFamily='var(--mono)';d.style.fontSize='9px';d.style.color='#5C7096';d.style.fontWeight='400';
+  d.textContent=li===0?'ETAPA 1 · PUNTOS DE PARTIDA':'ETAPA '+(li+1);
+  document.getElementById('labels').appendChild(d);
+  stageLbls.push({el:d,pos:new THREE.Vector3(-layerR(li)-14,li*LAYER_H-coneH/2,0)});
+}
+
+/* ---------- edges ---------- */
+const edgeObjs=[];
+EDGES.forEach(e=>{
+  const g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(),new THREE.Vector3()]);
+  const mat=e.s==='hard'
+    ? new THREE.LineBasicMaterial({color:0x5D7396,transparent:true,opacity:.7})
+    : new THREE.LineDashedMaterial({color:0x44557A,transparent:true,opacity:.55,dashSize:3,gapSize:2.4});
+  const line=new THREE.Line(g,mat);scene.add(line);
+  edgeObjs.push({e,line,mat});
+});
+
+/* ---------- camera orbit (custom, no OrbitControls) ---------- */
+let theta=0.6,phi=1.25,dist=330;
+const target=new THREE.Vector3(0,0,0);
+let autoRotate=true;
+function updateCam(){
+  phi=Math.min(Math.max(phi,0.15),Math.PI-0.15);
+  dist=Math.min(Math.max(dist,90),900);
+  camera.position.set(
+    target.x+dist*Math.sin(phi)*Math.cos(theta),
+    target.y+dist*Math.cos(phi),
+    target.z+dist*Math.sin(phi)*Math.sin(theta));
+  camera.lookAt(target);
+}
+let dragging=false,moved=false,px=0,py=0,pinch=0;
+canvas.addEventListener('pointerdown',e=>{dragging=true;moved=false;px=e.clientX;py=e.clientY;autoRotate=false});
+window.addEventListener('pointermove',e=>{
+  if(!dragging)return;
+  const dx=e.clientX-px,dy=e.clientY-py;
+  if(Math.abs(dx)+Math.abs(dy)>4)moved=true;
+  theta+=dx*0.005;phi-=dy*0.005;px=e.clientX;py=e.clientY;
+});
+window.addEventListener('pointerup',e=>{
+  if(dragging&&!moved)tap(e.clientX,e.clientY);
+  dragging=false;
+});
+canvas.addEventListener('wheel',e=>{e.preventDefault();dist*=1+Math.sign(e.deltaY)*0.08;autoRotate=false},{passive:false});
+canvas.addEventListener('touchstart',e=>{if(e.touches.length===2){pinch=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY)}},{passive:true});
+canvas.addEventListener('touchmove',e=>{
+  if(e.touches.length===2){
+    const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
+    dist*=pinch/d;pinch=d;dragging=false;autoRotate=false;
+  }
+},{passive:true});
+
+/* ---------- tap / raycast ---------- */
+const ray=new THREE.Raycaster(),v2=new THREE.Vector2();
+function tap(x,y){
+  v2.set(x/innerWidth*2-1,-(y/innerHeight)*2+1);
+  ray.setFromCamera(v2,camera);
+  const hits=ray.intersectObjects(Object.values(nodes).map(n=>n.mesh));
+  if(hits.length)openSheet(hits[0].object.userData.id);
+  else closeSheet();
+}
+
+/* ---------- filters / selection ---------- */
+let activeEje=null,selected=null,qaMode=false;
+function applyVisual(){
+  TOPICS.forEach(t=>{
+    const n=nodes[t.id];
+    const dimEje=activeEje&&t.domain!==activeEje;
+    let dimSel=false;
+    if(selected){
+      const rel=t.id===selected
+        ||preds[selected].some(e=>e.p===t.id)
+        ||succs[selected].some(e=>e.t===t.id);
+      dimSel=!rel;
+    }
+    const dim=dimEje||dimSel;
+    n.mesh.material.opacity=dim?.12:1;
+    n.mesh.material.transparent=true;
+    n.glow.material.opacity=dim?.05:(t.id===selected?.9:.55);
+    n.mesh.material.emissiveIntensity=t.id===selected?1:.45;
+    n.dim=dim;
+  });
+  edgeObjs.forEach(({e,line,mat})=>{
+    const dimEje=activeEje&&(byId[e.p].domain!==activeEje||byId[e.t].domain!==activeEje);
+    const rel=selected&&(e.p===selected||e.t===selected);
+    mat.opacity=(dimEje||(selected&&!rel))?.06:(rel?1:(e.s==='hard'?.7:.55));
+    mat.color.set(rel?0xEAF0FA:(e.s==='hard'?0x5D7396:0x44557A));
+  });
+}
+
+/* chips */
+const chipsBox=document.getElementById('chips');
+function chip(label,color,onclick,cls){
+  const b=document.createElement('button');b.className='chip '+(cls||'');
+  if(color){const d=document.createElement('span');d.className='dot';d.style.background=color;d.style.color=color;b.appendChild(d)}
+  b.appendChild(document.createTextNode(label));b.addEventListener('click',onclick);chipsBox.appendChild(b);return b;
+}
+const allChip=chip('Todo',null,()=>setEje(null));
+const ejeChips={};
+Object.entries(EJES).forEach(([k,v])=>{ejeChips[k]=chip(v.short,v.css,()=>setEje(k))});
+const qaChip=chip('🚩 QA (0)',null,()=>toggleQA(),'qa');
+function setEje(e){
+  activeEje=e;qaMode=false;document.getElementById('qaPanel').classList.remove('show');
+  allChip.classList.toggle('active',!e);
+  Object.entries(ejeChips).forEach(([k,c])=>c.classList.toggle('active',k===e));
+  applyVisual();
+}
+setEje(null);
+
+/* ---------- sheet ---------- */
+const sheet=document.getElementById('sheet'),sheetBody=document.getElementById('sheetBody');
+document.getElementById('closeSheet').addEventListener('click',closeSheet);
+function openSheet(id){
+  selected=id;applyVisual();
+  const t=byId[id],col=EJES[t.domain].css;
+  const pr=preds[id].map(e=>{
+    const s=byId[e.p];
+    return `<div class="prereq" data-go="${e.p}" style="border-color:${EJES[s.domain].css}">
+      <b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span>
+      <div class="why">${e.r}</div></div>`;
+  }).join('')||'<div class="prereq" style="cursor:default"><b>Punto de partida</b><div class="why">Este tema no requiere aprendizajes previos del mapa.</div></div>';
+  const un=succs[id].map(e=>{
+    const s=byId[e.t];
+    return `<div class="prereq" data-go="${e.t}" style="border-color:${EJES[s.domain].css}"><b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span></div>`;
+  }).join('')||'<div class="prereq" style="cursor:default"><div class="why">Ningún tema del mapa depende de este (por ahora).</div></div>';
+  const flagged=id in flags;
+  sheetBody.innerHTML=`
+    <div class="eje" style="color:${col}">${t.domain}</div>
+    <h2>${t.name}</h2>
+    <div class="codes">${t.oas.map(o=>'MA01 OA '+o).join(' · ')} · ${t.type==='CONCEPTUAL'?'conceptual':'procedimental'} · desbloquea ${succs[id].length}</div>
+    <p class="desc">${t.description}</p>
+    <h3>Evidencias de logro</h3>
+    <ul>${t.evidence.map(e=>`<li>${e}</li>`).join('')}</ul>
+    <h3>Pregunta para apoderados</h3>
+    <div class="prompt">${t.assessmentPrompt.replace(/\{\{name\}\}/g,'tu hijo/a')}</div>
+    <h3>Requiere antes</h3>${pr}
+    <h3>Habilita después</h3>${un}
+    <div class="flagrow">
+      <button class="flagbtn ${flagged?'on':''}" id="flagBtn">${flagged?'🚩 Marcado — quitar marca':'🚩 Marcar para revisión'}</button>
+      <textarea class="flagnote ${flagged?'show':''}" id="flagNote" placeholder="Nota QA: ¿qué habría que revisar aquí?">${flagged?flags[id]:''}</textarea>
+    </div>`;
+  sheetBody.querySelectorAll('[data-go]').forEach(d=>d.addEventListener('click',()=>openSheet(d.dataset.go)));
+  const fb=sheetBody.querySelector('#flagBtn'),fn=sheetBody.querySelector('#flagNote');
+  fb.addEventListener('click',()=>{
+    if(id in flags){delete flags[id];fb.classList.remove('on');fb.textContent='🚩 Marcar para revisión';fn.classList.remove('show')}
+    else{flags[id]=fn.value||'';fb.classList.add('on');fb.textContent='🚩 Marcado — quitar marca';fn.classList.add('show');fn.focus()}
+    refreshFlags();
+  });
+  fn.addEventListener('input',()=>{if(id in flags)flags[id]=fn.value});
+  sheet.classList.add('open');sheet.scrollTop=0;
+}
+function closeSheet(){sheet.classList.remove('open');selected=null;applyVisual()}
+function refreshFlags(){
+  const n=Object.keys(flags).length;
+  qaChip.textContent=`🚩 QA (${n})`;
+  qaChip.classList.toggle('haslags',n>0);
+}
+function toggleQA(){
+  qaMode=!qaMode;closeSheet();
+  document.getElementById('qaPanel').classList.toggle('show',qaMode);
+  if(qaMode)renderQA();
+}
+function renderQA(){
+  const list=document.getElementById('qaList'),ids=Object.keys(flags);
+  list.innerHTML=ids.length?ids.map(id=>{
+    const t=byId[id];
+    return `<div class="qaitem"><b>${t.name}</b> <span style="color:${EJES[t.domain].css};font-size:.68rem">(${t.domain})</span>
+      <div>${flags[id]||'<i>sin nota</i>'}</div></div>`;
+  }).join(''):'<div class="empty">Aún no hay temas marcados. Explora el mapa y usa 🚩 en cualquier nodo.</div>';
+}
+document.getElementById('copyQA').addEventListener('click',()=>{
+  const ids=Object.keys(flags);
+  const txt='NOTAS QA — Taxonomía Matemática 1° Básico\n'+new Date().toLocaleDateString('es-CL')+'\n\n'+
+    (ids.length?ids.map(id=>`• ${byId[id].name} [${byId[id].oas.map(o=>'OA '+o).join(', ')}]\n  ${flags[id]||'(sin nota)'}`).join('\n\n'):'(sin marcas)');
+  navigator.clipboard.writeText(txt).then(()=>{
+    const b=document.getElementById('copyQA');b.textContent='✓ Copiado';setTimeout(()=>b.textContent='Copiar notas',1600);
+  }).catch(()=>{prompt('Copia manualmente:',txt)});
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+
+/* ---------- resize & loop ---------- */
+function resize(){
+  renderer.setSize(innerWidth,innerHeight);
+  camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+}
+addEventListener('resize',resize);resize();
+setTimeout(()=>{document.getElementById('hint').style.opacity=0},6000);
+
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tmpV=new THREE.Vector3();
+let tick=0;
+function loop(){
+  requestAnimationFrame(loop);
+  tick+=0.014;
+  if(!reduceMotion)TOPICS.forEach(t=>{           // gentle bob around home position
+    const n=nodes[t.id];
+    n.mesh.position.y=n.home.y+Math.sin(tick+n.phase)*1.6;
+  });
+  if(autoRotate&&!reduceMotion)theta+=0.0016;
+  updateCam();
+  stageLbls.forEach(s=>{
+    tmpV.copy(s.pos).project(camera);
+    s.el.style.left=(tmpV.x*.5+.5)*innerWidth+'px';
+    s.el.style.top=(-tmpV.y*.5+.5)*innerHeight+'px';
+    s.el.style.opacity=tmpV.z>1?0:.8;
+  });
+  edgeObjs.forEach(({e,line})=>{
+    const a=nodes[e.p].mesh.position,b=nodes[e.t].mesh.position;
+    const arr=line.geometry.attributes.position.array;
+    arr[0]=a.x;arr[1]=a.y;arr[2]=a.z;arr[3]=b.x;arr[4]=b.y;arr[5]=b.z;
+    line.geometry.attributes.position.needsUpdate=true;
+    if(line.material.isLineDashedMaterial)line.computeLineDistances();
+  });
+  // labels
+  TOPICS.forEach(t=>{
+    const n=nodes[t.id];
+    tmpV.copy(n.mesh.position).project(camera);
+    const behind=tmpV.z>1;
+    const x=(tmpV.x*.5+.5)*innerWidth,y=(-tmpV.y*.5+.5)*innerHeight;
+    const near=1-Math.min(Math.max((camera.position.distanceTo(n.mesh.position)-120)/420,0),1);
+    n.lbl.style.left=x+'px';n.lbl.style.top=y+'px';
+    n.lbl.style.opacity=(behind||n.dim)?0:(t.id===selected?1:.25+near*.7);
+    n.lbl.textContent=(t.id in flags?'🚩 ':'')+t.name;
+  });
+  renderer.render(scene,camera);
+}
+loop();
+</script>
+</body>
+</html>
