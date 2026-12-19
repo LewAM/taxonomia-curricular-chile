@@ -38,6 +38,12 @@ for t in topics['topics']:
     want = code[:2] + str(int(code[2:])) + '_'
     if not t['id'].startswith(want): errors.append(f"{t['id']} debería empezar con {want}")
 
+# 3c. Un prerrequisito nunca es de un curso posterior al del tema
+grade_of = lambda i: int(i.split('_')[0][2:])
+for e in deps['dependencies']:
+    if grade_of(e['prerequisiteId']) > grade_of(e['topicId']):
+        errors.append(f"prerrequisito de un curso posterior: {e['topicId']} ← {e['prerequisiteId']}")
+
 # 4. Sin aristas duplicadas
 seen = set()
 for e in deps['dependencies']:

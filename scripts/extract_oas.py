@@ -96,6 +96,8 @@ def join_text(parts):
             s = s + " " + p
     s = re.sub(r"\s+", " ", s).strip()
     s = s.replace(": ;", ":")
+    # subtítulo de sub-eje en Ciencias Naturales que queda pegado al final del OA anterior
+    s = re.sub(r"\s+Cuerpo humano y salud$", "", s)
     return s
 
 

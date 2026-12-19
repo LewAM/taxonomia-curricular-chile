@@ -1,6 +1,6 @@
 {
   "version": "pilot-v0.1",
-  "topicCount": 337,
+  "topicCount": 425,
   "topics": [
     {
       "id": "ma1_conteo_1en1_20",
@@ -6429,6 +6429,1678 @@
       "assessmentPrompt": "¿Puede {{name}} improvisar una historia a partir de tres palabras al azar?",
       "standards": [
         "cl-bases-2012:LE06.OA.31"
+      ]
+    },
+    {
+      "id": "cn1_seres_vivos",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Seres vivos y cosas no vivas",
+      "description": "Reconocer que los seres vivos crecen, responden a estímulos, se reproducen y necesitan agua, alimento y aire, a diferencia de las cosas no vivas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Clasifica objetos en vivos y no vivos",
+        "Explica qué necesita una planta o un animal para vivir",
+        "Da ejemplos de cómo crece un ser vivo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué un perro está vivo y una piedra no?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.01"
+      ]
+    },
+    {
+      "id": "cn1_animales",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Comparar animales",
+      "description": "Observar y comparar animales según su tamaño, cubierta corporal (pelos, plumas, escamas), forma de desplazarse y hábitat",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Agrupa animales por su cubierta",
+        "Describe cómo se desplaza un animal",
+        "Relaciona animales con el lugar donde viven"
+      ],
+      "assessmentPrompt": "Mirando animales en la plaza o en un libro, ¿puede {{name}} decir cuáles tienen plumas, cuáles pelos y cuáles escamas?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.02"
+      ]
+    },
+    {
+      "id": "cn1_partes_planta",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Partes de la planta",
+      "description": "Identificar las estructuras principales de las plantas: raíz, tallo, hojas y flores",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra las partes de una planta real",
+        "Señala cada parte en un dibujo",
+        "Compara partes de dos plantas"
+      ],
+      "assessmentPrompt": "En una planta de la casa, ¿puede {{name}} mostrar la raíz, el tallo, las hojas y la flor?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.03"
+      ]
+    },
+    {
+      "id": "cn1_clasificar_semillas",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Clasificar semillas, frutos, flores y tallos",
+      "description": "Observar y clasificar semillas, frutos, flores y tallos según tamaño, forma, textura y color",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Ordena semillas por tamaño",
+        "Agrupa frutos por textura",
+        "Explica el criterio que usó"
+      ],
+      "assessmentPrompt": "Con porotos, lentejas y garbanzos, ¿puede {{name}} ordenarlos y explicar qué criterio usó?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.04"
+      ]
+    },
+    {
+      "id": "cn1_flora_fauna_chile",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Plantas y animales de Chile",
+      "description": "Reconocer y comparar plantas y animales de Chile por sus características y proponer medidas para cuidarlos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra animales chilenos como el huemul o el pudú",
+        "Nombra plantas como el copihue o la araucaria",
+        "Propone una forma de cuidarlos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar un animal y una planta de Chile y decir cómo cuidarlos?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.05"
+      ]
+    },
+    {
+      "id": "cn1_sentidos",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Los sentidos",
+      "description": "Identificar la ubicación y función de los cinco sentidos y proponer medidas para protegerlos y prevenir riesgos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Asocia cada sentido con su órgano",
+        "Explica qué información entrega cada sentido",
+        "Propone cuidados (no mirar el sol, bajar el volumen)"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué sentido usa para saber si la leche está agria?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.06"
+      ]
+    },
+    {
+      "id": "cn1_habitos_saludables",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Hábitos de vida saludable",
+      "description": "Describir y practicar hábitos saludables: actividad física, aseo del cuerpo, lavado de alimentos y alimentación saludable",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Se lava las manos antes de comer",
+        "Da ejemplos de alimentos saludables",
+        "Explica por qué es bueno moverse"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué hay que lavarse las manos antes de comer?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.07"
+      ]
+    },
+    {
+      "id": "cn1_materiales_propiedades",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Materiales y sus propiedades",
+      "description": "Explorar materiales de los objetos y clasificarlos según sus propiedades (flexible, impermeable, duro) y su uso cotidiano",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Clasifica objetos según su material",
+        "Prueba si un material es impermeable",
+        "Explica por qué un objeto está hecho de ese material"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué los paraguas son de plástico o tela impermeable y no de papel?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.08"
+      ]
+    },
+    {
+      "id": "cn1_cambios_materiales",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Cambios en los materiales",
+      "description": "Observar y describir los cambios que se producen en los materiales al aplicarles fuerza, luz, calor y agua",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe qué le pasa a la plasticina al apretarla",
+        "Observa el hielo derretirse con calor",
+        "Registra qué materiales absorben agua"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} predecir qué le pasará a un chocolate al sol y a un papel mojado?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.09"
+      ]
+    },
+    {
+      "id": "cn1_disenar_instrumentos",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Diseñar instrumentos simples",
+      "description": "Diseñar instrumentos tecnológicos simples eligiendo materiales según sus propiedades para resolver problemas cotidianos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Propone una solución a un problema simple",
+        "Elige materiales adecuados",
+        "Prueba y mejora su diseño"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} diseñar con materiales de la casa algo para que el lápiz no se caiga de la mesa?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.10"
+      ]
+    },
+    {
+      "id": "cn1_dia_noche",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "El día y la noche",
+      "description": "Describir el ciclo diario y las diferencias entre el día y la noche observando el Sol, la Luna, las estrellas y la luz del cielo, y sus efectos en los seres vivos",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe qué se ve en el cielo de día y de noche",
+        "Nombra animales nocturnos",
+        "Registra la posición del Sol en distintos momentos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué cosas cambian entre el día y la noche en el cielo y en los animales?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.11"
+      ]
+    },
+    {
+      "id": "cn1_estaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Las estaciones del año",
+      "description": "Describir los cambios de las estaciones y sus efectos en los seres vivos y el ambiente",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra las cuatro estaciones en orden",
+        "Describe cómo cambian los árboles",
+        "Relaciona la ropa con la estación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar qué pasa con los árboles y con el clima en otoño?",
+      "standards": [
+        "cl-bases-2012:CN01.OA.12"
+      ]
+    },
+    {
+      "id": "cn2_vertebrados",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Clasificar vertebrados",
+      "description": "Clasificar los vertebrados en mamíferos, aves, reptiles, anfibios y peces según su cubierta, mamas y forma de respirar",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Clasifica animales en los cinco grupos",
+        "Explica qué tienen en común los mamíferos",
+        "Distingue un anfibio de un reptil"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué la ballena es un mamífero y no un pez?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.01"
+      ]
+    },
+    {
+      "id": "cn2_invertebrados",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Animales sin columna vertebral",
+      "description": "Observar y clasificar invertebrados como insectos, arácnidos y crustáceos, y compararlos con los vertebrados",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Cuenta las patas de un insecto y de una araña",
+        "Da ejemplos de crustáceos",
+        "Explica qué es tener columna vertebral"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir por qué una araña no es un insecto?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.02"
+      ]
+    },
+    {
+      "id": "cn2_ciclo_vida_animales",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Ciclos de vida de los animales",
+      "description": "Comparar las etapas del ciclo de vida de mamíferos, aves, insectos y anfibios y relacionarlas con su hábitat",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Ordena las etapas de una mariposa",
+        "Compara el ciclo de una rana y de un perro",
+        "Explica la metamorfosis"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar cómo un renacuajo se transforma en rana?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.03"
+      ]
+    },
+    {
+      "id": "cn2_habitats",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Hábitats",
+      "description": "Comparar hábitats según su luminosidad, humedad y temperatura y lo que necesitan los animales que viven en ellos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Describe un hábitat (desierto, bosque, mar)",
+        "Explica por qué un animal vive ahí",
+        "Compara dos hábitats"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué los pingüinos viven en lugares fríos?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.04"
+      ]
+    },
+    {
+      "id": "cn2_especies_peligro",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Animales nativos en peligro",
+      "description": "Identificar animales nativos en peligro de extinción y el deterioro de su hábitat, y proponer medidas para protegerlos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra animales chilenos en peligro como el huemul",
+        "Explica por qué están en peligro",
+        "Propone una medida de protección"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} qué animal chileno está en peligro y por qué?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.05"
+      ]
+    },
+    {
+      "id": "cn2_actividad_humana_animales",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Efectos humanos en los animales",
+      "description": "Identificar y comunicar los efectos de la actividad humana sobre los animales y su hábitat",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Da ejemplos de contaminación que afecta animales",
+        "Explica qué pasa al talar un bosque",
+        "Comunica una idea para disminuir el daño"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo la basura en la playa afecta a los animales?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.06"
+      ]
+    },
+    {
+      "id": "cn2_organos_vitales",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Órganos fundamentales para vivir",
+      "description": "Identificar la ubicación y función del corazón, los pulmones, el estómago, el esqueleto y los músculos",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Señala dónde está el corazón",
+        "Explica para qué sirven los pulmones",
+        "Relaciona músculos y huesos con el movimiento"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar en su cuerpo dónde están el corazón y los pulmones y decir qué hacen?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.07"
+      ]
+    },
+    {
+      "id": "cn2_actividad_fisica",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Actividad física, músculos y corazón",
+      "description": "Explicar cómo la actividad física desarrolla los músculos y fortalece el corazón, y proponer formas de incorporarla a la rutina",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Siente su pulso antes y después de saltar",
+        "Explica por qué el ejercicio fortalece el corazón",
+        "Propone actividades diarias"
+      ],
+      "assessmentPrompt": "Después de correr, ¿puede {{name}} sentir cómo late su corazón y explicar por qué late más rápido?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.08"
+      ]
+    },
+    {
+      "id": "cn2_caracteristicas_agua",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Características del agua",
+      "description": "Investigar experimentalmente que el agua escurre, toma la forma del recipiente, disuelve algunos sólidos y es transparente e inodora",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Prueba qué se disuelve en agua",
+        "Muestra que toma la forma del vaso",
+        "Registra sus observaciones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} probar qué pasa con el azúcar y con la arena en un vaso de agua?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.09"
+      ]
+    },
+    {
+      "id": "cn2_estados_agua",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Estados del agua",
+      "description": "Identificar y comparar los estados sólido, líquido y gaseoso del agua",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Da ejemplos de agua en cada estado",
+        "Explica qué pasa con el hielo al calentarlo",
+        "Reconoce el vapor"
+      ],
+      "assessmentPrompt": "Al hervir agua, ¿puede {{name}} decir en qué estados aparece el agua?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.10"
+      ]
+    },
+    {
+      "id": "cn2_ciclo_agua",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Ciclo del agua",
+      "description": "Describir el ciclo del agua en la naturaleza, reconocer que es un recurso preciado y proponer formas de cuidarla",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Dibuja el ciclo del agua",
+        "Explica evaporación y lluvia",
+        "Propone acciones de ahorro"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar de dónde viene la lluvia y cómo ahorrar agua en la casa?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.11"
+      ]
+    },
+    {
+      "id": "cn2_tiempo_atmosferico",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Tiempo atmosférico",
+      "description": "Reconocer y describir precipitaciones (lluvia, granizo, nieve), viento y temperatura y sus cambios a lo largo del año",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Describe el tiempo del día",
+        "Distingue lluvia, granizo y nieve",
+        "Registra el tiempo durante una semana"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} describir cómo está el tiempo hoy y si cree que lloverá?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.12"
+      ]
+    },
+    {
+      "id": "cn2_medir_tiempo_atmosferico",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Medir el tiempo atmosférico",
+      "description": "Construir o usar instrumentos como termómetro, pluviómetro y veleta para medir el tiempo atmosférico de su localidad",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Lee un termómetro",
+        "Construye un pluviómetro con una botella",
+        "Registra mediciones diarias"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer la temperatura en un termómetro y anotarla?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.13"
+      ]
+    },
+    {
+      "id": "cn2_tiempo_estaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Tiempo atmosférico y estaciones",
+      "description": "Describir cómo se relacionan los cambios del tiempo atmosférico con las estaciones y sus efectos en seres vivos y ambiente",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Relaciona lluvia y frío con el invierno",
+        "Explica efectos en plantas y animales",
+        "Compara registros de distintas estaciones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué en el sur llueve más en invierno?",
+      "standards": [
+        "cl-bases-2012:CN02.OA.14"
+      ]
+    },
+    {
+      "id": "cn3_necesidades_plantas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Necesidades de las plantas",
+      "description": "Investigar experimentalmente qué necesitan las plantas (agua, luz, aire, suelo) y relacionarlo con la raíz, el tallo y las hojas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Diseña un experimento con plantas con y sin luz",
+        "Registra cambios durante días",
+        "Explica la función de raíz, tallo y hojas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} predecir qué le pasará a una planta que dejan sin luz una semana?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.01"
+      ]
+    },
+    {
+      "id": "cn3_plantas_chile",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Plantas de Chile y cultivos",
+      "description": "Observar, registrar e identificar plantas de Chile, incluidas plantas autóctonas y los principales cultivos nacionales y regionales",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Nombra plantas autóctonas",
+        "Nombra cultivos de su región",
+        "Registra plantas que observa"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar algo que se cultive en su región y una planta nativa de Chile?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.02"
+      ]
+    },
+    {
+      "id": "cn3_ciclo_plantas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Ciclo de vida de las plantas con flor",
+      "description": "Describir la germinación, el crecimiento, la reproducción y la formación de flor y fruto, reconociendo la importancia de la polinización y la dispersión de semillas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ordena las etapas de una planta",
+        "Explica qué hacen las abejas en la polinización",
+        "Da ejemplos de dispersión de semillas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué las abejas son importantes para que haya frutas?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.03"
+      ]
+    },
+    {
+      "id": "cn3_importancia_plantas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Importancia de las plantas",
+      "description": "Describir la importancia de las plantas para los seres vivos y el ambiente: alimento, aire, productos, uso medicinal, y proponer cómo cuidarlas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Da ejemplos de productos que vienen de plantas",
+        "Explica que las plantas aportan oxígeno",
+        "Propone cuidados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar tres cosas de la casa que vienen de las plantas?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.04"
+      ]
+    },
+    {
+      "id": "cn3_reciclaje",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Reducir, reutilizar y reciclar",
+      "description": "Explicar la importancia de usar bien los recursos y proponer acciones e instrumentos para reducir, reutilizar y reciclar en casa y escuela",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Separa residuos para reciclar",
+        "Reutiliza un objeto con otro fin",
+        "Propone una acción de reducción"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} separar la basura de la casa en lo que se recicla y lo que no?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.05"
+      ]
+    },
+    {
+      "id": "cn3_clasificar_alimentos",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Clasificar alimentos",
+      "description": "Clasificar los alimentos según sus efectos en la salud y proponer hábitos de alimentación saludable",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Clasifica alimentos en grupos",
+        "Distingue alimentos de consumo diario y ocasional",
+        "Propone una colación saludable"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} armar una colación saludable y explicar por qué la eligió?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.06"
+      ]
+    },
+    {
+      "id": "cn3_higiene_alimentos",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Higiene en la manipulación de alimentos",
+      "description": "Proponer y practicar buenas prácticas de higiene al manipular alimentos para prevenir enfermedades",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Lava frutas y verduras antes de comer",
+        "Explica por qué refrigerar ciertos alimentos",
+        "Se lava las manos al cocinar"
+      ],
+      "assessmentPrompt": "Al ayudar en la cocina, ¿sabe {{name}} qué cuidados de higiene hay que tener?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.07"
+      ]
+    },
+    {
+      "id": "cn3_fuentes_luz",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Fuentes de luz",
+      "description": "Distinguir fuentes naturales y artificiales de luz, como el Sol, las ampolletas y el fuego",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Clasifica fuentes de luz",
+        "Da ejemplos en su casa",
+        "Explica que la Luna no produce luz propia"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar fuentes de luz naturales y artificiales que haya en la casa?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.08"
+      ]
+    },
+    {
+      "id": "cn3_propiedades_luz",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Características de la luz",
+      "description": "Investigar experimentalmente que la luz viaja en línea recta, se refleja y se puede separar en colores",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Explica cómo se forma una sombra",
+        "Usa un espejo para reflejar la luz",
+        "Observa un arcoíris con agua o un CD"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué se forma su sombra en el suelo?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.09"
+      ]
+    },
+    {
+      "id": "cn3_sonido",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Características del sonido",
+      "description": "Investigar que el sonido viaja en todas direcciones, se absorbe o refleja, se transmite por materiales y tiene tono e intensidad",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Construye un teléfono con vasos y lana",
+        "Distingue sonidos agudos y graves",
+        "Explica el eco"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué se escucha eco en un túnel o una sala vacía?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.10"
+      ]
+    },
+    {
+      "id": "cn3_sistema_solar",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "El Sistema Solar",
+      "description": "Describir el Sol, los planetas, las lunas, los cometas y los asteroides según su tamaño, ubicación, apariencia y distancia a la Tierra",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ordena los planetas desde el Sol",
+        "Compara tamaños",
+        "Describe qué es un cometa"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar los planetas en orden desde el Sol?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.11"
+      ]
+    },
+    {
+      "id": "cn3_rotacion_traslacion",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Rotación y traslación",
+      "description": "Explicar con modelos los movimientos de rotación y traslación de la Tierra y sus efectos: el día y la noche y el año",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Modela la rotación con una linterna y una pelota",
+        "Explica por qué hay día y noche",
+        "Relaciona la traslación con el año"
+      ],
+      "assessmentPrompt": "Con una linterna y una pelota, ¿puede {{name}} mostrar por qué en Chile es de noche cuando en Japón es de día?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.12"
+      ]
+    },
+    {
+      "id": "cn3_fases_eclipses",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Fases de la Luna y eclipses",
+      "description": "Diseñar y construir modelos para explicar las fases de la Luna y los eclipses de Luna y de Sol",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Construye un modelo de fases lunares",
+        "Explica un eclipse con un modelo",
+        "Registra la Luna durante un mes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué la Luna a veces se ve redonda y otras veces como una tajada?",
+      "standards": [
+        "cl-bases-2012:CN03.OA.13"
+      ]
+    },
+    {
+      "id": "cn4_ecosistema",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Ecosistemas",
+      "description": "Reconocer que un ecosistema está formado por elementos vivos y no vivos que interactúan entre sí",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Identifica elementos vivos y no vivos de un ecosistema",
+        "Describe una interacción entre ellos",
+        "Da ejemplos de ecosistemas chilenos"
+      ],
+      "assessmentPrompt": "En una plaza o un jardín, ¿puede {{name}} señalar elementos vivos y no vivos y cómo se relacionan?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.01"
+      ]
+    },
+    {
+      "id": "cn4_adaptaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Adaptaciones",
+      "description": "Comparar adaptaciones de plantas y animales en su estructura y conducta, como cubierta corporal, camuflaje, tipo de hojas e hibernación",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Explica el camuflaje con un ejemplo",
+        "Relaciona hojas gruesas con lugares secos",
+        "Describe la hibernación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué los cactus tienen espinas en vez de hojas anchas?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.02"
+      ]
+    },
+    {
+      "id": "cn4_cadenas_alimentarias",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Cadenas alimentarias",
+      "description": "Dar ejemplos de cadenas alimentarias en ecosistemas de Chile, identificando productores, consumidores y descomponedores",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Arma una cadena alimentaria",
+        "Clasifica organismos según su función",
+        "Explica el rol de los descomponedores"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} armar una cadena alimentaria con pasto, conejo y zorro, y decir quién es productor?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.03"
+      ]
+    },
+    {
+      "id": "cn4_actividad_humana_ecosistemas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Proteger los ecosistemas",
+      "description": "Analizar los efectos de la actividad humana en ecosistemas de Chile y proponer medidas de protección como parques nacionales y vedas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Explica el efecto de un incendio forestal",
+        "Da ejemplos de parques nacionales",
+        "Explica qué es una veda"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} qué es una veda y para qué sirve?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.04"
+      ]
+    },
+    {
+      "id": "cn4_esqueleto",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Sistema esquelético",
+      "description": "Identificar con modelos estructuras del esqueleto y sus funciones de protección (costillas, cráneo), soporte (columna) y movimiento (pelvis, fémur)",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Ubica cráneo, costillas y columna",
+        "Explica qué protege el cráneo",
+        "Relaciona huesos con el movimiento"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué protegen las costillas?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.05"
+      ]
+    },
+    {
+      "id": "cn4_movimiento_cuerpo",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Cómo se mueve el cuerpo",
+      "description": "Explicar el movimiento como la acción coordinada de músculos, huesos, tendones y articulaciones, y los beneficios de la actividad física",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Modela el movimiento del brazo",
+        "Explica qué hace un tendón",
+        "Nombra articulaciones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué pasa con sus músculos cuando dobla el brazo?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.06"
+      ]
+    },
+    {
+      "id": "cn4_sistema_nervioso",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Sistema nervioso",
+      "description": "Identificar estructuras del sistema nervioso (cerebro, médula espinal, nervios) y describir sus funciones de conducción y control",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Ubica cerebro y médula espinal",
+        "Explica el recorrido de un estímulo",
+        "Relaciona los sentidos con el cerebro"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo sabe su cerebro que algo está caliente?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.07"
+      ]
+    },
+    {
+      "id": "cn4_alcohol",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Efectos del alcohol en la salud",
+      "description": "Investigar en fuentes y comunicar los efectos del consumo excesivo de alcohol, como descoordinación, confusión y lentitud",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Busca información en fuentes confiables",
+        "Relaciona efectos con el sistema nervioso",
+        "Comunica lo aprendido"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué no se debe manejar después de beber alcohol?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.08"
+      ]
+    },
+    {
+      "id": "cn4_materia_masa",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "La materia tiene masa y ocupa espacio",
+      "description": "Demostrar experimentalmente que la materia tiene masa y ocupa espacio, también los gases como el aire",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Muestra que un globo inflado pesa más",
+        "Muestra que el aire ocupa espacio",
+        "Registra sus observaciones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar con un vaso invertido en agua que el aire ocupa espacio?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.09"
+      ]
+    },
+    {
+      "id": "cn4_estados_materia",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Estados de la materia",
+      "description": "Comparar los estados sólido, líquido y gaseoso según su capacidad de fluir y de cambiar de forma y volumen",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Clasifica materiales por estado",
+        "Explica qué estados fluyen",
+        "Compara forma y volumen"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué el jugo toma la forma del vaso y la piedra no?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.10"
+      ]
+    },
+    {
+      "id": "cn4_medir_materia",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Medir masa, volumen y temperatura",
+      "description": "Medir masa, volumen y temperatura con instrumentos y unidades adecuadas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Usa una balanza",
+        "Mide volumen con una probeta o jarro",
+        "Lee un termómetro"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} medir cuánta agua cabe en un vaso usando un jarro medidor?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.11"
+      ]
+    },
+    {
+      "id": "cn4_efectos_fuerzas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Efectos de las fuerzas",
+      "description": "Demostrar experimentalmente que las fuerzas cambian la forma, la rapidez y la dirección del movimiento de los objetos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Muestra cómo una fuerza cambia la dirección de una pelota",
+        "Deforma objetos con fuerza",
+        "Registra resultados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar tres cosas que puede hacer una fuerza con una pelota?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.12"
+      ]
+    },
+    {
+      "id": "cn4_tipos_fuerzas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Roce, peso, magnetismo y elasticidad",
+      "description": "Identificar fuerzas como el roce, el peso, la fuerza magnética y la elástica y sus efectos en situaciones concretas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Compara el roce en distintas superficies",
+        "Explica el peso como fuerza de gravedad",
+        "Experimenta con imanes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué es más difícil arrastrar una caja sobre alfombra que sobre cerámica?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.13"
+      ]
+    },
+    {
+      "id": "cn4_objetos_fuerza",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Diseñar objetos que usan fuerza",
+      "description": "Diseñar y construir objetos tecnológicos que usen la fuerza para resolver problemas cotidianos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Diseña una catapulta o polea simple",
+        "Explica qué fuerza usa",
+        "Prueba y mejora"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} construir con materiales de la casa algo que use un elástico o un imán para resolver un problema?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.14"
+      ]
+    },
+    {
+      "id": "cn4_capas_tierra",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Capas de la Tierra",
+      "description": "Describir con modelos que la Tierra tiene capas (corteza, manto y núcleo) con distinta composición, rigidez y temperatura",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Dibuja las capas",
+        "Compara su temperatura",
+        "Construye un modelo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar las capas de la Tierra comparándola con un durazno?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.15"
+      ]
+    },
+    {
+      "id": "cn4_placas_tectonicas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Placas tectónicas",
+      "description": "Explicar los cambios de la superficie terrestre por el movimiento de las placas: sismos, tsunamis y erupciones volcánicas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Explica por qué Chile tiene muchos sismos",
+        "Relaciona volcanes con placas",
+        "Modela un choque de placas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué en Chile tiembla tan seguido?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.16"
+      ]
+    },
+    {
+      "id": "cn4_prevencion_riesgos",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Cultura preventiva ante riesgos naturales",
+      "description": "Proponer medidas de prevención y seguridad ante sismos, tsunamis y otros riesgos naturales en la escuela, la calle y el hogar",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Conoce las zonas seguras de su casa",
+        "Sabe qué hacer en un sismo",
+        "Conoce la vía de evacuación por tsunami si aplica"
+      ],
+      "assessmentPrompt": "Si hay un sismo fuerte en la casa, ¿sabe {{name}} qué hacer y dónde protegerse?",
+      "standards": [
+        "cl-bases-2012:CN04.OA.17"
+      ]
+    },
+    {
+      "id": "cn5_celulas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Células, tejidos, órganos y sistemas",
+      "description": "Reconocer que los seres vivos están formados por una o más células que se organizan en tejidos, órganos y sistemas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Explica qué es una célula",
+        "Ordena célula, tejido, órgano, sistema",
+        "Distingue organismos unicelulares y pluricelulares"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar de qué está hecho nuestro cuerpo, desde lo más pequeño?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.01"
+      ]
+    },
+    {
+      "id": "cn5_digestivo",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Sistema digestivo",
+      "description": "Describir con modelos las estructuras del sistema digestivo y sus funciones en la digestión, la absorción y la eliminación",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Ordena el recorrido de los alimentos",
+        "Explica la función del intestino",
+        "Construye un modelo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar el viaje de un pan desde la boca hasta que se elimina?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.02"
+      ]
+    },
+    {
+      "id": "cn5_respiratorio",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Sistema respiratorio",
+      "description": "Explicar la respiración (inspiración, espiración e intercambio de oxígeno y dióxido de carbono) e identificar sus estructuras",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Nombra las estructuras del sistema",
+        "Explica el intercambio de gases",
+        "Modela los pulmones con globos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué toma y qué bota el cuerpo cuando respiramos?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.03"
+      ]
+    },
+    {
+      "id": "cn5_circulatorio",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Sistema circulatorio",
+      "description": "Explicar la función de transporte del sistema circulatorio e identificar corazón, vasos sanguíneos y sangre",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Explica qué transporta la sangre",
+        "Ubica el corazón y su función",
+        "Relaciona circulación y respiración"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo llega el oxígeno de los pulmones a los músculos?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.04"
+      ]
+    },
+    {
+      "id": "cn5_consumo_alimentos",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Analizar el consumo de alimentos",
+      "description": "Analizar el consumo diario de alimentos (variedad, porciones y frecuencia) y su función en el crecimiento, la reparación y la energía",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Registra lo que come en un día",
+        "Evalúa variedad y porciones",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} revisar lo que comió hoy y decir si fue variado?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.05"
+      ]
+    },
+    {
+      "id": "cn5_tabaco",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Efectos del cigarrillo",
+      "description": "Investigar y comunicar los efectos nocivos del humo del tabaco en los sistemas respiratorio y circulatorio",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Busca información confiable",
+        "Relaciona efectos con los sistemas",
+        "Comunica conclusiones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué daño hace el humo del cigarro a los pulmones?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.06"
+      ]
+    },
+    {
+      "id": "cn5_microorganismos",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Microorganismos",
+      "description": "Identificar bacterias, virus y hongos beneficiosos y dañinos y proponer medidas de cuidado e higiene",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Da ejemplos de microorganismos útiles (yogur, pan)",
+        "Explica cómo se transmiten enfermedades",
+        "Propone medidas de higiene"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué el yogur tiene bacterias buenas y por qué hay que lavarse las manos?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.07"
+      ]
+    },
+    {
+      "id": "cn5_energia_electrica",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Transformaciones de la energía eléctrica",
+      "description": "Reconocer cómo la energía eléctrica se transforma en calor, sonido y luz, e investigar aportes de científicos a su estudio",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Da ejemplos de artefactos y su transformación",
+        "Explica una transformación",
+        "Nombra un científico de la electricidad"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir en qué se transforma la electricidad en un hervidor y en una radio?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.08"
+      ]
+    },
+    {
+      "id": "cn5_circuito",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Circuito eléctrico simple",
+      "description": "Construir un circuito simple con cable, ampolleta, interruptor y pila, explicar su funcionamiento y usarlo para resolver problemas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Arma un circuito que enciende una ampolleta",
+        "Explica por qué un circuito abierto no funciona",
+        "Agrega un interruptor"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué una linterna no prende si la pila está al revés?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.09"
+      ]
+    },
+    {
+      "id": "cn5_conductores",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Conductores y aisladores",
+      "description": "Distinguir experimentalmente materiales conductores (cobre, aluminio) y aisladores (plástico, goma) y relacionarlos con el uso seguro de artefactos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Prueba materiales en un circuito",
+        "Explica por qué los cables tienen plástico",
+        "Nombra normas de seguridad eléctrica"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué los cables están cubiertos de plástico?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.10"
+      ]
+    },
+    {
+      "id": "cn5_ahorro_energia",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Ahorro y uso responsable de la electricidad",
+      "description": "Explicar la importancia de la energía eléctrica y proponer medidas para ahorrarla",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Propone formas de ahorrar en casa",
+        "Explica por qué ahorrar",
+        "Revisa una boleta de luz"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} proponer tres formas de gastar menos luz en la casa?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.11"
+      ]
+    },
+    {
+      "id": "cn5_agua_dulce_salada",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Agua dulce y salada en la Tierra",
+      "description": "Describir la distribución del agua dulce y salada en océanos, glaciares, ríos, lagos y aguas subterráneas, reconociendo la escasez del agua dulce",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Compara volúmenes de agua dulce y salada",
+        "Nombra reservas de agua dulce de Chile",
+        "Explica por qué es escasa"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué, aunque hay mucha agua en el planeta, hay que cuidarla?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.12"
+      ]
+    },
+    {
+      "id": "cn5_oceanos_lagos",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Océanos y lagos",
+      "description": "Describir las características de océanos y lagos: temperatura, luz y presión según la profundidad, flora y fauna y movimientos como olas, mareas y corrientes",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Explica cómo cambia la luz con la profundidad",
+        "Describe mareas y olas",
+        "Nombra fauna marina chilena"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué son las mareas?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.13"
+      ]
+    },
+    {
+      "id": "cn5_proteger_agua",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Proteger las reservas de agua",
+      "description": "Investigar efectos positivos y negativos de la actividad humana en océanos, lagos, ríos y glaciares y proponer acciones de protección en Chile",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Investiga un caso de contaminación",
+        "Propone acciones",
+        "Comunica resultados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} proponer cómo proteger un río o lago cercano?",
+      "standards": [
+        "cl-bases-2012:CN05.OA.14"
+      ]
+    },
+    {
+      "id": "cn6_fotosintesis",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Fotosíntesis",
+      "description": "Explicar experimentalmente que las plantas necesitan agua, dióxido de carbono y luz para producir azúcar y liberar oxígeno",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Diseña un experimento con luz",
+        "Explica qué entra y qué sale",
+        "Comunica conclusiones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo se alimentan las plantas sin comer?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.01"
+      ]
+    },
+    {
+      "id": "cn6_redes_alimentarias",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Redes alimentarias",
+      "description": "Representar con modelos la transferencia de energía y materia desde los organismos fotosintéticos a otros seres vivos en cadenas y redes",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Construye una red alimentaria",
+        "Explica el flujo de energía",
+        "Compara cadena y red"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué pasaría con los zorros si desaparecieran los conejos?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.02"
+      ]
+    },
+    {
+      "id": "cn6_humano_redes",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Actividad humana y redes alimentarias",
+      "description": "Analizar los efectos de la actividad humana sobre las redes alimentarias",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Da un ejemplo de especie introducida",
+        "Explica el efecto de la sobrepesca",
+        "Propone soluciones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo la pesca excesiva puede afectar a otros animales del mar?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.03"
+      ]
+    },
+    {
+      "id": "cn6_reproductor",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Sistema reproductor",
+      "description": "Identificar y describir las funciones de las principales estructuras del sistema reproductor femenino y masculino",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Nombra estructuras principales",
+        "Describe sus funciones",
+        "Usa vocabulario científico"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} nombrar con palabras correctas las partes del sistema reproductor y su función?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.04"
+      ]
+    },
+    {
+      "id": "cn6_pubertad",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "La pubertad",
+      "description": "Describir y comparar los cambios de la pubertad en mujeres y hombres como una etapa del desarrollo humano",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe cambios físicos y emocionales",
+        "Compara cambios en mujeres y hombres",
+        "Reconoce que cada persona tiene su ritmo"
+      ],
+      "assessmentPrompt": "¿Se siente {{name}} con confianza para conversar sobre los cambios de la pubertad?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.05"
+      ]
+    },
+    {
+      "id": "cn6_cuidado_pubertad",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Actividad física e higiene en la pubertad",
+      "description": "Reconocer los beneficios de la actividad física regular y de cuidar la higiene corporal en la pubertad",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica por qué cambia la higiene necesaria",
+        "Mantiene rutinas de higiene",
+        "Practica actividad física regular"
+      ],
+      "assessmentPrompt": "¿Mantiene {{name}} una rutina de higiene y actividad física adecuada a su edad?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.06"
+      ]
+    },
+    {
+      "id": "cn6_drogas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la vida",
+      "name": "Efectos de las drogas y conductas de protección",
+      "description": "Investigar y comunicar los efectos nocivos de algunas drogas para la salud y proponer conductas de protección",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Investiga en fuentes confiables",
+        "Explica efectos en el organismo",
+        "Propone conductas de autocuidado"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} a quién recurrir y qué decir si alguien le ofrece una droga?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.07"
+      ]
+    },
+    {
+      "id": "cn6_energia_sol",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "La energía y el Sol",
+      "description": "Explicar que la energía es necesaria para los cambios y los procesos vitales, y que la mayoría de los recursos energéticos provienen del Sol",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Da ejemplos de energía en cambios",
+        "Rastrea la energía de un alimento hasta el Sol",
+        "Explica el origen de los combustibles"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué la energía de su almuerzo vino del Sol?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.08"
+      ]
+    },
+    {
+      "id": "cn6_transformacion_energia",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Transformaciones de la energía",
+      "description": "Investigar experimentalmente cómo la energía se transforma de una forma a otra",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Da ejemplos de transformaciones",
+        "Diseña un experimento simple",
+        "Comunica conclusiones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué transformaciones de energía ocurren en una bicicleta con foco?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.09"
+      ]
+    },
+    {
+      "id": "cn6_flujo_calor",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "El calor fluye de lo caliente a lo frío",
+      "description": "Demostrar experimentalmente que el calor pasa de un objeto caliente a uno frío hasta que alcanzan la misma temperatura",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Mide temperaturas de agua caliente y fría al mezclarlas",
+        "Explica el equilibrio térmico",
+        "Da ejemplos cotidianos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué se enfría una taza de té con el tiempo?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.10"
+      ]
+    },
+    {
+      "id": "cn6_recursos_energeticos",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Recursos renovables y no renovables",
+      "description": "Clasificar los recursos energéticos en renovables y no renovables y proponer un uso responsable de la energía",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Clasifica fuentes de energía",
+        "Nombra energías renovables en Chile",
+        "Propone medidas de ahorro"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué la energía solar es renovable y el petróleo no?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.11"
+      ]
+    },
+    {
+      "id": "cn6_particulas",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Modelo de partículas",
+      "description": "Explicar con modelos que la materia está formada por partículas en movimiento en los estados sólido, líquido y gaseoso",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Dibuja partículas en cada estado",
+        "Explica el movimiento de partículas",
+        "Relaciona con propiedades"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar cómo están las partículas en el hielo, en el agua y en el vapor?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.12"
+      ]
+    },
+    {
+      "id": "cn6_cambios_estado",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Cambios de estado",
+      "description": "Demostrar experimentalmente fusión, evaporación, ebullición, condensación, solidificación y sublimación",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Nombra cada cambio de estado",
+        "Da ejemplos cotidianos",
+        "Explica con el modelo de partículas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué se empaña el espejo del baño?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.13"
+      ]
+    },
+    {
+      "id": "cn6_calor_temperatura",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Calor y temperatura",
+      "description": "Diferenciar calor (una forma de energía) de temperatura (medida de qué tan caliente está un objeto)",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica la diferencia con un ejemplo",
+        "Usa correctamente ambas palabras",
+        "Mide temperatura"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar la diferencia entre calor y temperatura?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.14"
+      ]
+    },
+    {
+      "id": "cn6_calentar_agua",
+      "type": "PROCEDURAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias físicas y químicas",
+      "name": "Calentar y enfriar agua",
+      "description": "Medir e interpretar la temperatura al calentar y enfriar agua, considerando sus cambios de estado",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Registra temperaturas en una tabla",
+        "Grafica los datos",
+        "Interpreta las mesetas de cambio de estado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué el agua hirviendo no sube de temperatura aunque siga en el fuego?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.15"
+      ]
+    },
+    {
+      "id": "cn6_capas_vida",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Atmósfera, litósfera e hidrósfera",
+      "description": "Describir las capas de la Tierra que permiten la vida y proveen recursos, y proponer medidas para protegerlas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe cada capa",
+        "Explica qué recursos entrega",
+        "Propone medidas de protección"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar qué es la atmósfera y por qué es importante?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.16"
+      ]
+    },
+    {
+      "id": "cn6_suelo",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Formación y propiedades del suelo",
+      "description": "Investigar experimentalmente la formación del suelo y sus propiedades (color, textura, retención de agua) y la importancia de protegerlo",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Compara muestras de suelo",
+        "Mide cuánta agua retienen",
+        "Explica cómo se forma"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} comparar dos tipos de tierra y decir cuál retiene más agua?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.17"
+      ]
+    },
+    {
+      "id": "cn6_erosion",
+      "type": "CONCEPTUAL",
+      "subject": "Ciencias Naturales",
+      "domain": "Ciencias de la Tierra y el universo",
+      "name": "Erosión",
+      "description": "Explicar las consecuencias de la erosión y los agentes que la provocan: viento, agua y actividades humanas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Explica qué es la erosión",
+        "Da ejemplos de agentes",
+        "Propone formas de prevenirla"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué plantar árboles en un cerro ayuda a evitar la erosión?",
+      "standards": [
+        "cl-bases-2012:CN06.OA.18"
       ]
     }
   ]

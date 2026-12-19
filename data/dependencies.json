@@ -1,7 +1,7 @@
 {
   "version": "pilot-v0.1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 520,
+  "edgeCount": 653,
   "dependencies": [
     {
       "topicId": "ma1_conteo_1en1_100",
@@ -3122,6 +3122,804 @@
       "prerequisiteId": "le6_recursos_expresivos",
       "strength": "soft",
       "reason": "Reconocer recursos del lenguaje ayuda a detectar la persuasión"
+    },
+    {
+      "topicId": "cn1_animales",
+      "prerequisiteId": "cn1_seres_vivos",
+      "strength": "hard",
+      "reason": "Comparar animales parte de reconocerlos como seres vivos"
+    },
+    {
+      "topicId": "cn1_partes_planta",
+      "prerequisiteId": "cn1_seres_vivos",
+      "strength": "soft",
+      "reason": "Las plantas son seres vivos con estructuras propias"
+    },
+    {
+      "topicId": "cn1_clasificar_semillas",
+      "prerequisiteId": "cn1_partes_planta",
+      "strength": "hard",
+      "reason": "Clasificar flores, frutos y tallos exige reconocer las partes"
+    },
+    {
+      "topicId": "cn1_clasificar_semillas",
+      "prerequisiteId": "ma1_recolectar_datos",
+      "strength": "soft",
+      "reason": "Clasificar y registrar se practica también en Matemática"
+    },
+    {
+      "topicId": "cn1_flora_fauna_chile",
+      "prerequisiteId": "cn1_animales",
+      "strength": "hard",
+      "reason": "Comparar animales chilenos usa las características aprendidas"
+    },
+    {
+      "topicId": "cn1_flora_fauna_chile",
+      "prerequisiteId": "cn1_partes_planta",
+      "strength": "soft",
+      "reason": "Describir plantas chilenas usa sus partes"
+    },
+    {
+      "topicId": "cn1_cambios_materiales",
+      "prerequisiteId": "cn1_materiales_propiedades",
+      "strength": "hard",
+      "reason": "Los cambios dependen de las propiedades del material"
+    },
+    {
+      "topicId": "cn1_disenar_instrumentos",
+      "prerequisiteId": "cn1_materiales_propiedades",
+      "strength": "hard",
+      "reason": "Diseñar exige elegir materiales por sus propiedades"
+    },
+    {
+      "topicId": "cn1_estaciones",
+      "prerequisiteId": "cn1_dia_noche",
+      "strength": "soft",
+      "reason": "Observar el cielo y la luz prepara para notar cambios más largos"
+    },
+    {
+      "topicId": "cn1_dia_noche",
+      "prerequisiteId": "ma1_secuencia_temporal",
+      "strength": "soft",
+      "reason": "Ordenar momentos del día se apoya en la secuencia temporal"
+    },
+    {
+      "topicId": "cn2_vertebrados",
+      "prerequisiteId": "cn1_animales",
+      "strength": "hard",
+      "reason": "Clasificar vertebrados formaliza la comparación por cubierta corporal"
+    },
+    {
+      "topicId": "cn2_invertebrados",
+      "prerequisiteId": "cn1_animales",
+      "strength": "hard",
+      "reason": "Observar y comparar animales es la base de la clasificación"
+    },
+    {
+      "topicId": "cn2_invertebrados",
+      "prerequisiteId": "cn2_vertebrados",
+      "strength": "soft",
+      "reason": "Se definen por comparación con los vertebrados"
+    },
+    {
+      "topicId": "cn2_ciclo_vida_animales",
+      "prerequisiteId": "cn1_seres_vivos",
+      "strength": "hard",
+      "reason": "Los seres vivos crecen y se reproducen: eso es un ciclo de vida"
+    },
+    {
+      "topicId": "cn2_habitats",
+      "prerequisiteId": "cn1_animales",
+      "strength": "soft",
+      "reason": "El hábitat es una de las características de los animales"
+    },
+    {
+      "topicId": "cn2_habitats",
+      "prerequisiteId": "cn1_seres_vivos",
+      "strength": "hard",
+      "reason": "Los hábitats proveen lo que los seres vivos necesitan"
+    },
+    {
+      "topicId": "cn2_especies_peligro",
+      "prerequisiteId": "cn2_habitats",
+      "strength": "hard",
+      "reason": "Entender el peligro exige entender el hábitat"
+    },
+    {
+      "topicId": "cn2_especies_peligro",
+      "prerequisiteId": "cn1_flora_fauna_chile",
+      "strength": "hard",
+      "reason": "Parte de conocer animales chilenos"
+    },
+    {
+      "topicId": "cn2_actividad_humana_animales",
+      "prerequisiteId": "cn2_habitats",
+      "strength": "hard",
+      "reason": "Los efectos humanos se notan en el hábitat"
+    },
+    {
+      "topicId": "cn2_organos_vitales",
+      "prerequisiteId": "cn1_seres_vivos",
+      "strength": "soft",
+      "reason": "Los órganos permiten las funciones vitales"
+    },
+    {
+      "topicId": "cn2_actividad_fisica",
+      "prerequisiteId": "cn2_organos_vitales",
+      "strength": "hard",
+      "reason": "Explicar el efecto del ejercicio exige conocer el corazón y los músculos"
+    },
+    {
+      "topicId": "cn2_actividad_fisica",
+      "prerequisiteId": "cn1_habitos_saludables",
+      "strength": "hard",
+      "reason": "Profundiza un hábito saludable"
+    },
+    {
+      "topicId": "cn2_caracteristicas_agua",
+      "prerequisiteId": "cn1_cambios_materiales",
+      "strength": "soft",
+      "reason": "Observar cómo cambian los materiales con agua"
+    },
+    {
+      "topicId": "cn2_estados_agua",
+      "prerequisiteId": "cn1_cambios_materiales",
+      "strength": "hard",
+      "reason": "El calor cambia el estado del agua"
+    },
+    {
+      "topicId": "cn2_estados_agua",
+      "prerequisiteId": "cn2_caracteristicas_agua",
+      "strength": "soft",
+      "reason": "Conocer el agua líquida ayuda a compararla con sus otros estados"
+    },
+    {
+      "topicId": "cn2_ciclo_agua",
+      "prerequisiteId": "cn2_estados_agua",
+      "strength": "hard",
+      "reason": "El ciclo del agua es una sucesión de cambios de estado"
+    },
+    {
+      "topicId": "cn2_tiempo_atmosferico",
+      "prerequisiteId": "cn1_estaciones",
+      "strength": "soft",
+      "reason": "Los cambios del tiempo se observan a lo largo del año"
+    },
+    {
+      "topicId": "cn2_medir_tiempo_atmosferico",
+      "prerequisiteId": "cn2_tiempo_atmosferico",
+      "strength": "hard",
+      "reason": "Mide lo que ya sabe describir"
+    },
+    {
+      "topicId": "cn2_medir_tiempo_atmosferico",
+      "prerequisiteId": "cn1_disenar_instrumentos",
+      "strength": "soft",
+      "reason": "Construir un instrumento usa el diseño tecnológico"
+    },
+    {
+      "topicId": "cn2_medir_tiempo_atmosferico",
+      "prerequisiteId": "ma2_medir_cm_m",
+      "strength": "soft",
+      "reason": "Leer escalas en instrumentos se apoya en medir"
+    },
+    {
+      "topicId": "cn2_tiempo_estaciones",
+      "prerequisiteId": "cn2_tiempo_atmosferico",
+      "strength": "hard",
+      "reason": "Relaciona el tiempo con las estaciones"
+    },
+    {
+      "topicId": "cn2_tiempo_estaciones",
+      "prerequisiteId": "cn1_estaciones",
+      "strength": "hard",
+      "reason": "Parte de conocer las estaciones"
+    },
+    {
+      "topicId": "cn2_ciclo_agua",
+      "prerequisiteId": "cn2_tiempo_atmosferico",
+      "strength": "soft",
+      "reason": "Las precipitaciones son parte del ciclo del agua"
+    },
+    {
+      "topicId": "cn3_necesidades_plantas",
+      "prerequisiteId": "cn1_partes_planta",
+      "strength": "hard",
+      "reason": "Relaciona necesidades con las partes de la planta"
+    },
+    {
+      "topicId": "cn3_necesidades_plantas",
+      "prerequisiteId": "cn1_seres_vivos",
+      "strength": "hard",
+      "reason": "Los seres vivos necesitan agua, alimento y aire"
+    },
+    {
+      "topicId": "cn3_plantas_chile",
+      "prerequisiteId": "cn1_flora_fauna_chile",
+      "strength": "hard",
+      "reason": "Amplía el conocimiento de plantas chilenas"
+    },
+    {
+      "topicId": "cn3_ciclo_plantas",
+      "prerequisiteId": "cn2_ciclo_vida_animales",
+      "strength": "soft",
+      "reason": "Compara con los ciclos de vida de los animales"
+    },
+    {
+      "topicId": "cn3_ciclo_plantas",
+      "prerequisiteId": "cn1_clasificar_semillas",
+      "strength": "soft",
+      "reason": "Semillas, flores y frutos son etapas del ciclo"
+    },
+    {
+      "topicId": "cn3_ciclo_plantas",
+      "prerequisiteId": "cn3_necesidades_plantas",
+      "strength": "soft",
+      "reason": "Germinar y crecer requiere cubrir sus necesidades"
+    },
+    {
+      "topicId": "cn3_importancia_plantas",
+      "prerequisiteId": "cn3_necesidades_plantas",
+      "strength": "soft",
+      "reason": "Conocer las plantas ayuda a valorarlas"
+    },
+    {
+      "topicId": "cn3_reciclaje",
+      "prerequisiteId": "cn1_materiales_propiedades",
+      "strength": "hard",
+      "reason": "Reciclar exige separar materiales"
+    },
+    {
+      "topicId": "cn3_reciclaje",
+      "prerequisiteId": "cn2_actividad_humana_animales",
+      "strength": "soft",
+      "reason": "Los residuos son un efecto de la actividad humana"
+    },
+    {
+      "topicId": "cn3_clasificar_alimentos",
+      "prerequisiteId": "cn1_habitos_saludables",
+      "strength": "hard",
+      "reason": "Profundiza la alimentación saludable"
+    },
+    {
+      "topicId": "cn3_higiene_alimentos",
+      "prerequisiteId": "cn1_habitos_saludables",
+      "strength": "hard",
+      "reason": "Aplica la higiene a los alimentos"
+    },
+    {
+      "topicId": "cn3_higiene_alimentos",
+      "prerequisiteId": "cn3_clasificar_alimentos",
+      "strength": "soft",
+      "reason": "Distintos alimentos requieren distintos cuidados"
+    },
+    {
+      "topicId": "cn3_propiedades_luz",
+      "prerequisiteId": "cn3_fuentes_luz",
+      "strength": "hard",
+      "reason": "Investigar la luz parte de reconocer sus fuentes"
+    },
+    {
+      "topicId": "cn3_sonido",
+      "prerequisiteId": "cn1_sentidos",
+      "strength": "soft",
+      "reason": "El oído es el sentido que percibe el sonido"
+    },
+    {
+      "topicId": "cn3_sistema_solar",
+      "prerequisiteId": "cn1_dia_noche",
+      "strength": "soft",
+      "reason": "Observar el Sol y la Luna abre el estudio del Sistema Solar"
+    },
+    {
+      "topicId": "cn3_rotacion_traslacion",
+      "prerequisiteId": "cn3_sistema_solar",
+      "strength": "hard",
+      "reason": "Los movimientos de la Tierra ocurren en el Sistema Solar"
+    },
+    {
+      "topicId": "cn3_rotacion_traslacion",
+      "prerequisiteId": "cn1_dia_noche",
+      "strength": "hard",
+      "reason": "Explica el ciclo diario que ya observó"
+    },
+    {
+      "topicId": "cn3_rotacion_traslacion",
+      "prerequisiteId": "cn1_estaciones",
+      "strength": "soft",
+      "reason": "La traslación se relaciona con el año y las estaciones"
+    },
+    {
+      "topicId": "cn3_fases_eclipses",
+      "prerequisiteId": "cn3_rotacion_traslacion",
+      "strength": "hard",
+      "reason": "Las fases y eclipses dependen de los movimientos de la Tierra y la Luna"
+    },
+    {
+      "topicId": "cn3_fases_eclipses",
+      "prerequisiteId": "cn3_propiedades_luz",
+      "strength": "soft",
+      "reason": "Un eclipse es una sombra: la luz viaja en línea recta"
+    },
+    {
+      "topicId": "cn4_ecosistema",
+      "prerequisiteId": "cn2_habitats",
+      "strength": "hard",
+      "reason": "Un ecosistema amplía la idea de hábitat"
+    },
+    {
+      "topicId": "cn4_adaptaciones",
+      "prerequisiteId": "cn2_habitats",
+      "strength": "hard",
+      "reason": "Las adaptaciones responden a las condiciones del hábitat"
+    },
+    {
+      "topicId": "cn4_adaptaciones",
+      "prerequisiteId": "cn4_ecosistema",
+      "strength": "soft",
+      "reason": "Se adaptan a su ecosistema"
+    },
+    {
+      "topicId": "cn4_cadenas_alimentarias",
+      "prerequisiteId": "cn4_ecosistema",
+      "strength": "hard",
+      "reason": "Las cadenas muestran interacciones del ecosistema"
+    },
+    {
+      "topicId": "cn4_cadenas_alimentarias",
+      "prerequisiteId": "cn3_importancia_plantas",
+      "strength": "soft",
+      "reason": "Las plantas son el inicio de la cadena"
+    },
+    {
+      "topicId": "cn4_actividad_humana_ecosistemas",
+      "prerequisiteId": "cn2_actividad_humana_animales",
+      "strength": "hard",
+      "reason": "Amplía los efectos humanos al ecosistema completo"
+    },
+    {
+      "topicId": "cn4_actividad_humana_ecosistemas",
+      "prerequisiteId": "cn4_cadenas_alimentarias",
+      "strength": "soft",
+      "reason": "El daño a un eslabón afecta a toda la cadena"
+    },
+    {
+      "topicId": "cn4_esqueleto",
+      "prerequisiteId": "cn2_organos_vitales",
+      "strength": "hard",
+      "reason": "Profundiza el estudio del esqueleto"
+    },
+    {
+      "topicId": "cn4_movimiento_cuerpo",
+      "prerequisiteId": "cn4_esqueleto",
+      "strength": "hard",
+      "reason": "El movimiento une huesos y músculos"
+    },
+    {
+      "topicId": "cn4_movimiento_cuerpo",
+      "prerequisiteId": "cn2_actividad_fisica",
+      "strength": "soft",
+      "reason": "Relaciona con los beneficios de la actividad física"
+    },
+    {
+      "topicId": "cn4_sistema_nervioso",
+      "prerequisiteId": "cn1_sentidos",
+      "strength": "soft",
+      "reason": "Los sentidos envían información al sistema nervioso"
+    },
+    {
+      "topicId": "cn4_alcohol",
+      "prerequisiteId": "cn4_sistema_nervioso",
+      "strength": "hard",
+      "reason": "Los efectos del alcohol se explican por el sistema nervioso"
+    },
+    {
+      "topicId": "cn4_alcohol",
+      "prerequisiteId": "le3_biblioteca_investigacion",
+      "strength": "soft",
+      "reason": "Investigar en diversas fuentes se aprende en Lenguaje"
+    },
+    {
+      "topicId": "cn4_materia_masa",
+      "prerequisiteId": "cn2_estados_agua",
+      "strength": "soft",
+      "reason": "El agua en sus estados es materia"
+    },
+    {
+      "topicId": "cn4_estados_materia",
+      "prerequisiteId": "cn2_estados_agua",
+      "strength": "hard",
+      "reason": "Generaliza los estados del agua a toda la materia"
+    },
+    {
+      "topicId": "cn4_medir_materia",
+      "prerequisiteId": "cn4_materia_masa",
+      "strength": "hard",
+      "reason": "Medir la masa y el volumen de lo que ocupa espacio"
+    },
+    {
+      "topicId": "cn4_medir_materia",
+      "prerequisiteId": "ma3_peso",
+      "strength": "hard",
+      "reason": "Usar la balanza y los gramos se aprende en Matemática"
+    },
+    {
+      "topicId": "cn4_medir_materia",
+      "prerequisiteId": "cn2_medir_tiempo_atmosferico",
+      "strength": "soft",
+      "reason": "Leer un termómetro ya se practicó"
+    },
+    {
+      "topicId": "cn4_efectos_fuerzas",
+      "prerequisiteId": "cn1_cambios_materiales",
+      "strength": "soft",
+      "reason": "Aplicar fuerza cambia la forma de los materiales"
+    },
+    {
+      "topicId": "cn4_tipos_fuerzas",
+      "prerequisiteId": "cn4_efectos_fuerzas",
+      "strength": "hard",
+      "reason": "Distintas fuerzas producen distintos efectos"
+    },
+    {
+      "topicId": "cn4_objetos_fuerza",
+      "prerequisiteId": "cn4_tipos_fuerzas",
+      "strength": "hard",
+      "reason": "Diseñar con fuerzas exige conocerlas"
+    },
+    {
+      "topicId": "cn4_objetos_fuerza",
+      "prerequisiteId": "cn1_disenar_instrumentos",
+      "strength": "soft",
+      "reason": "Usa el proceso de diseño tecnológico"
+    },
+    {
+      "topicId": "cn4_placas_tectonicas",
+      "prerequisiteId": "cn4_capas_tierra",
+      "strength": "hard",
+      "reason": "Las placas forman parte de la corteza"
+    },
+    {
+      "topicId": "cn4_prevencion_riesgos",
+      "prerequisiteId": "cn4_placas_tectonicas",
+      "strength": "hard",
+      "reason": "Prevenir exige entender el origen de los sismos"
+    },
+    {
+      "topicId": "cn5_celulas",
+      "prerequisiteId": "cn4_esqueleto",
+      "strength": "soft",
+      "reason": "Los sistemas del cuerpo están formados por células"
+    },
+    {
+      "topicId": "cn5_celulas",
+      "prerequisiteId": "cn1_seres_vivos",
+      "strength": "soft",
+      "reason": "La célula es la unidad de los seres vivos"
+    },
+    {
+      "topicId": "cn5_digestivo",
+      "prerequisiteId": "cn2_organos_vitales",
+      "strength": "hard",
+      "reason": "Amplía el estudio del estómago a todo el sistema"
+    },
+    {
+      "topicId": "cn5_digestivo",
+      "prerequisiteId": "cn5_celulas",
+      "strength": "soft",
+      "reason": "Los órganos forman sistemas"
+    },
+    {
+      "topicId": "cn5_respiratorio",
+      "prerequisiteId": "cn2_organos_vitales",
+      "strength": "hard",
+      "reason": "Amplía el estudio de los pulmones"
+    },
+    {
+      "topicId": "cn5_circulatorio",
+      "prerequisiteId": "cn5_respiratorio",
+      "strength": "hard",
+      "reason": "La sangre transporta el oxígeno que entra por los pulmones"
+    },
+    {
+      "topicId": "cn5_circulatorio",
+      "prerequisiteId": "cn5_digestivo",
+      "strength": "soft",
+      "reason": "También transporta los nutrientes absorbidos"
+    },
+    {
+      "topicId": "cn5_circulatorio",
+      "prerequisiteId": "cn2_actividad_fisica",
+      "strength": "soft",
+      "reason": "Relaciona el corazón con el ejercicio"
+    },
+    {
+      "topicId": "cn5_consumo_alimentos",
+      "prerequisiteId": "cn3_clasificar_alimentos",
+      "strength": "hard",
+      "reason": "Analiza el consumo con los grupos de alimentos"
+    },
+    {
+      "topicId": "cn5_consumo_alimentos",
+      "prerequisiteId": "cn5_digestivo",
+      "strength": "soft",
+      "reason": "Los alimentos se aprovechan en la digestión"
+    },
+    {
+      "topicId": "cn5_tabaco",
+      "prerequisiteId": "cn5_respiratorio",
+      "strength": "hard",
+      "reason": "Los efectos se explican en el sistema respiratorio"
+    },
+    {
+      "topicId": "cn5_tabaco",
+      "prerequisiteId": "cn5_circulatorio",
+      "strength": "hard",
+      "reason": "Y en el circulatorio"
+    },
+    {
+      "topicId": "cn5_tabaco",
+      "prerequisiteId": "le5_evaluar_fuentes",
+      "strength": "soft",
+      "reason": "Investigar en fuentes exige evaluar su confiabilidad"
+    },
+    {
+      "topicId": "cn5_microorganismos",
+      "prerequisiteId": "cn5_celulas",
+      "strength": "soft",
+      "reason": "Muchos microorganismos son unicelulares"
+    },
+    {
+      "topicId": "cn5_microorganismos",
+      "prerequisiteId": "cn3_higiene_alimentos",
+      "strength": "hard",
+      "reason": "La higiene previene infecciones"
+    },
+    {
+      "topicId": "cn5_energia_electrica",
+      "prerequisiteId": "cn3_fuentes_luz",
+      "strength": "soft",
+      "reason": "Las ampolletas transforman electricidad en luz"
+    },
+    {
+      "topicId": "cn5_circuito",
+      "prerequisiteId": "cn5_energia_electrica",
+      "strength": "hard",
+      "reason": "El circuito pone en práctica la energía eléctrica"
+    },
+    {
+      "topicId": "cn5_conductores",
+      "prerequisiteId": "cn5_circuito",
+      "strength": "hard",
+      "reason": "Se prueban materiales dentro de un circuito"
+    },
+    {
+      "topicId": "cn5_conductores",
+      "prerequisiteId": "cn1_materiales_propiedades",
+      "strength": "hard",
+      "reason": "Conducir es otra propiedad de los materiales"
+    },
+    {
+      "topicId": "cn5_ahorro_energia",
+      "prerequisiteId": "cn5_energia_electrica",
+      "strength": "hard",
+      "reason": "Ahorrar exige saber para qué se usa la energía"
+    },
+    {
+      "topicId": "cn5_agua_dulce_salada",
+      "prerequisiteId": "cn2_ciclo_agua",
+      "strength": "hard",
+      "reason": "Las reservas de agua son parte del ciclo"
+    },
+    {
+      "topicId": "cn5_agua_dulce_salada",
+      "prerequisiteId": "ma4_conclusiones_graficos",
+      "strength": "soft",
+      "reason": "Comparar volúmenes de agua se hace leyendo gráficos"
+    },
+    {
+      "topicId": "cn5_oceanos_lagos",
+      "prerequisiteId": "cn5_agua_dulce_salada",
+      "strength": "soft",
+      "reason": "Profundiza en los cuerpos de agua"
+    },
+    {
+      "topicId": "cn5_oceanos_lagos",
+      "prerequisiteId": "cn4_adaptaciones",
+      "strength": "soft",
+      "reason": "La fauna marina está adaptada a la profundidad"
+    },
+    {
+      "topicId": "cn5_proteger_agua",
+      "prerequisiteId": "cn5_oceanos_lagos",
+      "strength": "hard",
+      "reason": "Proteger exige conocer los cuerpos de agua"
+    },
+    {
+      "topicId": "cn5_proteger_agua",
+      "prerequisiteId": "cn4_actividad_humana_ecosistemas",
+      "strength": "soft",
+      "reason": "Aplica el análisis de efectos humanos"
+    },
+    {
+      "topicId": "cn6_fotosintesis",
+      "prerequisiteId": "cn3_necesidades_plantas",
+      "strength": "hard",
+      "reason": "Explica por qué las plantas necesitan luz y agua"
+    },
+    {
+      "topicId": "cn6_redes_alimentarias",
+      "prerequisiteId": "cn4_cadenas_alimentarias",
+      "strength": "hard",
+      "reason": "Las redes combinan varias cadenas"
+    },
+    {
+      "topicId": "cn6_redes_alimentarias",
+      "prerequisiteId": "cn6_fotosintesis",
+      "strength": "hard",
+      "reason": "La energía entra a la red por la fotosíntesis"
+    },
+    {
+      "topicId": "cn6_humano_redes",
+      "prerequisiteId": "cn6_redes_alimentarias",
+      "strength": "hard",
+      "reason": "Analiza efectos sobre la red"
+    },
+    {
+      "topicId": "cn6_humano_redes",
+      "prerequisiteId": "cn4_actividad_humana_ecosistemas",
+      "strength": "hard",
+      "reason": "Profundiza el análisis de efectos humanos"
+    },
+    {
+      "topicId": "cn6_reproductor",
+      "prerequisiteId": "cn5_celulas",
+      "strength": "soft",
+      "reason": "Los sistemas del cuerpo se forman de células, tejidos y órganos"
+    },
+    {
+      "topicId": "cn6_pubertad",
+      "prerequisiteId": "cn6_reproductor",
+      "strength": "hard",
+      "reason": "Los cambios de la pubertad se relacionan con el sistema reproductor"
+    },
+    {
+      "topicId": "cn6_cuidado_pubertad",
+      "prerequisiteId": "cn6_pubertad",
+      "strength": "hard",
+      "reason": "El cuidado responde a los cambios de la etapa"
+    },
+    {
+      "topicId": "cn6_cuidado_pubertad",
+      "prerequisiteId": "cn5_microorganismos",
+      "strength": "soft",
+      "reason": "La higiene previene infecciones"
+    },
+    {
+      "topicId": "cn6_drogas",
+      "prerequisiteId": "cn4_alcohol",
+      "strength": "hard",
+      "reason": "Amplía los efectos de sustancias a otras drogas"
+    },
+    {
+      "topicId": "cn6_drogas",
+      "prerequisiteId": "cn5_tabaco",
+      "strength": "hard",
+      "reason": "Amplía el análisis de sustancias nocivas"
+    },
+    {
+      "topicId": "cn6_energia_sol",
+      "prerequisiteId": "cn6_fotosintesis",
+      "strength": "soft",
+      "reason": "La fotosíntesis captura la energía del Sol"
+    },
+    {
+      "topicId": "cn6_energia_sol",
+      "prerequisiteId": "cn5_energia_electrica",
+      "strength": "soft",
+      "reason": "La electricidad es una forma de energía"
+    },
+    {
+      "topicId": "cn6_transformacion_energia",
+      "prerequisiteId": "cn5_energia_electrica",
+      "strength": "hard",
+      "reason": "Generaliza las transformaciones de la energía eléctrica"
+    },
+    {
+      "topicId": "cn6_transformacion_energia",
+      "prerequisiteId": "cn6_energia_sol",
+      "strength": "hard",
+      "reason": "Parte de entender qué es la energía"
+    },
+    {
+      "topicId": "cn6_flujo_calor",
+      "prerequisiteId": "cn6_transformacion_energia",
+      "strength": "soft",
+      "reason": "El calor es energía en tránsito"
+    },
+    {
+      "topicId": "cn6_recursos_energeticos",
+      "prerequisiteId": "cn6_energia_sol",
+      "strength": "hard",
+      "reason": "El origen solar explica los recursos energéticos"
+    },
+    {
+      "topicId": "cn6_recursos_energeticos",
+      "prerequisiteId": "cn5_ahorro_energia",
+      "strength": "soft",
+      "reason": "Retoma el uso responsable"
+    },
+    {
+      "topicId": "cn6_particulas",
+      "prerequisiteId": "cn4_estados_materia",
+      "strength": "hard",
+      "reason": "Explica los estados con un modelo"
+    },
+    {
+      "topicId": "cn6_cambios_estado",
+      "prerequisiteId": "cn6_particulas",
+      "strength": "hard",
+      "reason": "Los cambios se explican con partículas"
+    },
+    {
+      "topicId": "cn6_cambios_estado",
+      "prerequisiteId": "cn2_estados_agua",
+      "strength": "hard",
+      "reason": "Formaliza los cambios del agua"
+    },
+    {
+      "topicId": "cn6_calor_temperatura",
+      "prerequisiteId": "cn6_flujo_calor",
+      "strength": "hard",
+      "reason": "Distingue el flujo de energía de su medida"
+    },
+    {
+      "topicId": "cn6_calor_temperatura",
+      "prerequisiteId": "cn4_medir_materia",
+      "strength": "soft",
+      "reason": "Medir temperatura ya se practicó"
+    },
+    {
+      "topicId": "cn6_calentar_agua",
+      "prerequisiteId": "cn6_cambios_estado",
+      "strength": "hard",
+      "reason": "Interpreta los cambios de estado del agua"
+    },
+    {
+      "topicId": "cn6_calentar_agua",
+      "prerequisiteId": "cn6_calor_temperatura",
+      "strength": "hard",
+      "reason": "Usa la diferencia entre calor y temperatura"
+    },
+    {
+      "topicId": "cn6_calentar_agua",
+      "prerequisiteId": "ma5_graficos_linea",
+      "strength": "soft",
+      "reason": "Graficar temperatura en el tiempo usa gráficos de línea"
+    },
+    {
+      "topicId": "cn6_capas_vida",
+      "prerequisiteId": "cn4_capas_tierra",
+      "strength": "hard",
+      "reason": "Amplía el estudio de las capas de la Tierra"
+    },
+    {
+      "topicId": "cn6_suelo",
+      "prerequisiteId": "cn6_capas_vida",
+      "strength": "soft",
+      "reason": "El suelo es parte de la litósfera"
+    },
+    {
+      "topicId": "cn6_erosion",
+      "prerequisiteId": "cn6_suelo",
+      "strength": "hard",
+      "reason": "La erosión desgasta el suelo"
+    },
+    {
+      "topicId": "cn6_erosion",
+      "prerequisiteId": "cn4_placas_tectonicas",
+      "strength": "soft",
+      "reason": "Ambos cambian la superficie de la Tierra"
     }
   ]
 }
