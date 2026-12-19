@@ -30,6 +30,15 @@ del PDF y documentar la corrección en `FIXES` dentro del extractor.
   `validate.py` exige que el prefijo coincida con el primer OA del tema.
 - `domain` = nombre del eje tal como aparece en el estándar.
 
+### Cómo se cargó cada bloque
+
+Cada bloque está en `scripts/lotes/` (por ejemplo `ma3.py`, `le34.py`) y usa
+`scripts/lotes/_lib.py`, que completa eje, asignatura y edad desde el OA, revisa
+que el bloque quede completo y que cada arista apunte a temas existentes.
+Para ver los OA de un bloque: `python3 scripts/oas.py MA03`.
+Para corregir un tema ya cargado, editar `data/topics.json` o `data/dependencies.json`
+directamente y volver a validar (los lotes no se vuelven a ejecutar).
+
 ### 3. DESCOMPONER — un OA → 1 a 3 micro-temas
 
 Cada micro-tema es UNA idea enseñable, evaluable por sí sola. Criterios:

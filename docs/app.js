@@ -52,7 +52,7 @@ function renderHome() {
   const rows = D.subjects.map(s => {
     const cells = GRADES.map(g => {
       const oas = blockOas(s.c, g).length;
-      if (!oas) return `<td><span class="vacio" title="${esc(s.name)} es obligatorio desde 5° básico">no se enseña</span></td>`;
+      if (!oas) return `<td><span class="vacio" title="En las Bases Curriculares, ${esc(s.name)} es obligatorio desde 5° básico">desde 5°</span></td>`;
       const n = blockTopics(s.c, g).length;
       return `<td><a href="#/bloque/${s.c}/${g}" aria-label="${esc(s.name)}, ${gradeName(g)}: ${n ? n + ' micro-temas' : 'en preparación'}">
         <b>${n || '…'}</b><small>${n ? 'micro-temas' : 'en preparación'}</small></a></td>`;
@@ -116,7 +116,7 @@ function renderBlock(s, g, vista) {
   <div class="tabs noprint" role="tablist" aria-label="Vista">${Object.entries(VIEWS).map(([k, l]) =>
     `<button role="tab" aria-selected="${k === vista}" data-v="${k}">${l}</button>`).join('')}</div>`;
   let body;
-  if (!oas.length) body = `<p class="pending">${esc(S.name)} es obligatorio desde 5° básico. Elige 5° o 6°.</p>`;
+  if (!oas.length) body = `<p class="pending">En las Bases Curriculares, ${esc(S.name)} es obligatorio desde 5° básico, así que no tiene objetivos oficiales para este curso. Elige 5° o 6°.</p>`;
   else if (!topics.length) body = `<div class="pending"><p><strong>Este bloque está en preparación.</strong> Mientras tanto, aquí están los ${oas.length} objetivos oficiales.</p></div>` + oasList(oas, []);
   else body = vista === 'familias' ? viewFamily(s, g, topics) : vista === 'estudiantes' ? viewStudent(s, g, topics) : viewTeacher(s, g, topics, oas);
   $view.innerHTML = `

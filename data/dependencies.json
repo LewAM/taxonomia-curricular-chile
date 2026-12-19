@@ -1,7 +1,7 @@
 {
   "version": "pilot-v0.1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 1028,
+  "edgeCount": 1154,
   "dependencies": [
     {
       "topicId": "ma1_conteo_1en1_100",
@@ -6170,6 +6170,762 @@
       "prerequisiteId": "cn6_cuidado_pubertad",
       "strength": "soft",
       "reason": "La higiene en la pubertad se estudia en Ciencias"
+    },
+    {
+      "topicId": "te1_planificar",
+      "prerequisiteId": "te1_disenar",
+      "strength": "soft",
+      "reason": "Se planifica lo que se diseñó"
+    },
+    {
+      "topicId": "te1_elaborar",
+      "prerequisiteId": "te1_planificar",
+      "strength": "hard",
+      "reason": "Elaborar sigue el plan"
+    },
+    {
+      "topicId": "te1_probar_evaluar",
+      "prerequisiteId": "te1_elaborar",
+      "strength": "hard",
+      "reason": "Se prueba lo que se elaboró"
+    },
+    {
+      "topicId": "te1_disenar",
+      "prerequisiteId": "cn1_disenar_instrumentos",
+      "strength": "soft",
+      "reason": "El diseño de instrumentos también se trabaja en Ciencias"
+    },
+    {
+      "topicId": "te2_planificar",
+      "prerequisiteId": "te2_disenar",
+      "strength": "soft",
+      "reason": "Se planifica lo que se diseñó"
+    },
+    {
+      "topicId": "te2_elaborar",
+      "prerequisiteId": "te2_planificar",
+      "strength": "hard",
+      "reason": "Elaborar sigue el plan"
+    },
+    {
+      "topicId": "te2_probar_evaluar",
+      "prerequisiteId": "te2_elaborar",
+      "strength": "hard",
+      "reason": "Se prueba lo que se elaboró"
+    },
+    {
+      "topicId": "te2_disenar",
+      "prerequisiteId": "te1_disenar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te2_planificar",
+      "prerequisiteId": "te1_planificar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te2_elaborar",
+      "prerequisiteId": "te1_elaborar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te2_probar_evaluar",
+      "prerequisiteId": "te1_probar_evaluar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te2_software_dibujo",
+      "prerequisiteId": "te1_software_dibujo",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te3_planificar",
+      "prerequisiteId": "te3_disenar",
+      "strength": "soft",
+      "reason": "Se planifica lo que se diseñó"
+    },
+    {
+      "topicId": "te3_elaborar",
+      "prerequisiteId": "te3_planificar",
+      "strength": "hard",
+      "reason": "Elaborar sigue el plan"
+    },
+    {
+      "topicId": "te3_probar_evaluar",
+      "prerequisiteId": "te3_elaborar",
+      "strength": "hard",
+      "reason": "Se prueba lo que se elaboró"
+    },
+    {
+      "topicId": "te3_presentar_tic",
+      "prerequisiteId": "te3_procesador_textos",
+      "strength": "soft",
+      "reason": "Ambos son herramientas para comunicar"
+    },
+    {
+      "topicId": "te3_disenar",
+      "prerequisiteId": "te2_disenar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te3_planificar",
+      "prerequisiteId": "te2_planificar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te3_elaborar",
+      "prerequisiteId": "te2_elaborar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te3_probar_evaluar",
+      "prerequisiteId": "te2_probar_evaluar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te3_procesador_textos",
+      "prerequisiteId": "te2_procesador_textos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te3_internet_segura",
+      "prerequisiteId": "te2_internet_segura",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te3_internet_segura",
+      "prerequisiteId": "le3_biblioteca_investigacion",
+      "strength": "soft",
+      "reason": "Buscar información se aprende en Lenguaje"
+    },
+    {
+      "topicId": "te4_planificar",
+      "prerequisiteId": "te4_disenar",
+      "strength": "soft",
+      "reason": "Se planifica lo que se diseñó"
+    },
+    {
+      "topicId": "te4_elaborar",
+      "prerequisiteId": "te4_planificar",
+      "strength": "hard",
+      "reason": "Elaborar sigue el plan"
+    },
+    {
+      "topicId": "te4_probar_evaluar",
+      "prerequisiteId": "te4_elaborar",
+      "strength": "hard",
+      "reason": "Se prueba lo que se elaboró"
+    },
+    {
+      "topicId": "te4_presentar_tic",
+      "prerequisiteId": "te4_procesador_textos",
+      "strength": "soft",
+      "reason": "Ambos son herramientas para comunicar"
+    },
+    {
+      "topicId": "te4_disenar",
+      "prerequisiteId": "te3_disenar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te4_planificar",
+      "prerequisiteId": "te3_planificar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te4_elaborar",
+      "prerequisiteId": "te3_elaborar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te4_probar_evaluar",
+      "prerequisiteId": "te3_probar_evaluar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te4_presentar_tic",
+      "prerequisiteId": "te3_presentar_tic",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te4_procesador_textos",
+      "prerequisiteId": "te3_procesador_textos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te4_internet_segura",
+      "prerequisiteId": "te3_internet_segura",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te5_planificar",
+      "prerequisiteId": "te5_disenar",
+      "strength": "soft",
+      "reason": "Se planifica lo que se diseñó"
+    },
+    {
+      "topicId": "te5_elaborar",
+      "prerequisiteId": "te5_planificar",
+      "strength": "hard",
+      "reason": "Elaborar sigue el plan"
+    },
+    {
+      "topicId": "te5_probar_evaluar",
+      "prerequisiteId": "te5_elaborar",
+      "strength": "hard",
+      "reason": "Se prueba lo que se elaboró"
+    },
+    {
+      "topicId": "te5_presentar_tic",
+      "prerequisiteId": "te5_procesador_textos",
+      "strength": "soft",
+      "reason": "Ambos son herramientas para comunicar"
+    },
+    {
+      "topicId": "te5_disenar",
+      "prerequisiteId": "te4_disenar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te5_planificar",
+      "prerequisiteId": "te4_planificar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te5_elaborar",
+      "prerequisiteId": "te4_elaborar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te5_probar_evaluar",
+      "prerequisiteId": "te4_probar_evaluar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te5_presentar_tic",
+      "prerequisiteId": "te4_presentar_tic",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te5_procesador_textos",
+      "prerequisiteId": "te4_procesador_textos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te5_internet_segura",
+      "prerequisiteId": "te4_internet_segura",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te5_presentar_tic",
+      "prerequisiteId": "ma4_conclusiones_graficos",
+      "strength": "soft",
+      "reason": "Los gráficos de las hojas de cálculo se estudian en Matemática"
+    },
+    {
+      "topicId": "te5_internet_segura",
+      "prerequisiteId": "le5_evaluar_fuentes",
+      "strength": "soft",
+      "reason": "Evaluar fuentes se aprende en Lenguaje"
+    },
+    {
+      "topicId": "te6_planificar",
+      "prerequisiteId": "te6_disenar",
+      "strength": "soft",
+      "reason": "Se planifica lo que se diseñó"
+    },
+    {
+      "topicId": "te6_elaborar",
+      "prerequisiteId": "te6_planificar",
+      "strength": "hard",
+      "reason": "Elaborar sigue el plan"
+    },
+    {
+      "topicId": "te6_probar_evaluar",
+      "prerequisiteId": "te6_elaborar",
+      "strength": "hard",
+      "reason": "Se prueba lo que se elaboró"
+    },
+    {
+      "topicId": "te6_presentar_tic",
+      "prerequisiteId": "te6_procesador_textos",
+      "strength": "soft",
+      "reason": "Ambos son herramientas para comunicar"
+    },
+    {
+      "topicId": "te6_disenar",
+      "prerequisiteId": "te5_disenar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te6_planificar",
+      "prerequisiteId": "te5_planificar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te6_elaborar",
+      "prerequisiteId": "te5_elaborar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te6_probar_evaluar",
+      "prerequisiteId": "te5_probar_evaluar",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te6_presentar_tic",
+      "prerequisiteId": "te5_presentar_tic",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te6_procesador_textos",
+      "prerequisiteId": "te5_procesador_textos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "te6_internet_segura",
+      "prerequisiteId": "te5_internet_segura",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or1_conflictos",
+      "prerequisiteId": "or1_emociones",
+      "strength": "soft",
+      "reason": "Resolver conflictos exige manejar las emociones"
+    },
+    {
+      "topicId": "or1_conflictos",
+      "prerequisiteId": "or1_convivencia",
+      "strength": "soft",
+      "reason": "Se apoya en la empatía y el buen trato"
+    },
+    {
+      "topicId": "or1_participacion",
+      "prerequisiteId": "or1_convivencia",
+      "strength": "soft",
+      "reason": "Participar requiere buena convivencia"
+    },
+    {
+      "topicId": "or1_convivencia",
+      "prerequisiteId": "hi1_actitudes_ciudadanas",
+      "strength": "soft",
+      "reason": "El respeto se trabaja también en Historia"
+    },
+    {
+      "topicId": "or2_conflictos",
+      "prerequisiteId": "or2_emociones",
+      "strength": "soft",
+      "reason": "Resolver conflictos exige manejar las emociones"
+    },
+    {
+      "topicId": "or2_conflictos",
+      "prerequisiteId": "or2_convivencia",
+      "strength": "soft",
+      "reason": "Se apoya en la empatía y el buen trato"
+    },
+    {
+      "topicId": "or2_participacion",
+      "prerequisiteId": "or2_convivencia",
+      "strength": "soft",
+      "reason": "Participar requiere buena convivencia"
+    },
+    {
+      "topicId": "or2_autoconocimiento",
+      "prerequisiteId": "or1_autoconocimiento",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or2_emociones",
+      "prerequisiteId": "or1_emociones",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or2_afecto",
+      "prerequisiteId": "or1_afecto",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or2_autocuidado",
+      "prerequisiteId": "or1_autocuidado",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or2_convivencia",
+      "prerequisiteId": "or1_convivencia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or2_conflictos",
+      "prerequisiteId": "or1_conflictos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or2_participacion",
+      "prerequisiteId": "or1_participacion",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or2_habitos_estudio",
+      "prerequisiteId": "or1_habitos_estudio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or3_conflictos",
+      "prerequisiteId": "or3_emociones",
+      "strength": "soft",
+      "reason": "Resolver conflictos exige manejar las emociones"
+    },
+    {
+      "topicId": "or3_conflictos",
+      "prerequisiteId": "or3_convivencia",
+      "strength": "soft",
+      "reason": "Se apoya en la empatía y el buen trato"
+    },
+    {
+      "topicId": "or3_participacion",
+      "prerequisiteId": "or3_convivencia",
+      "strength": "soft",
+      "reason": "Participar requiere buena convivencia"
+    },
+    {
+      "topicId": "or3_autoconocimiento",
+      "prerequisiteId": "or2_autoconocimiento",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or3_emociones",
+      "prerequisiteId": "or2_emociones",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or3_autocuidado",
+      "prerequisiteId": "or2_autocuidado",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or3_convivencia",
+      "prerequisiteId": "or2_convivencia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or3_conflictos",
+      "prerequisiteId": "or2_conflictos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or3_participacion",
+      "prerequisiteId": "or2_participacion",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or3_habitos_estudio",
+      "prerequisiteId": "or2_habitos_estudio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_conflictos",
+      "prerequisiteId": "or4_emociones",
+      "strength": "soft",
+      "reason": "Resolver conflictos exige manejar las emociones"
+    },
+    {
+      "topicId": "or4_conflictos",
+      "prerequisiteId": "or4_convivencia",
+      "strength": "soft",
+      "reason": "Se apoya en la empatía y el buen trato"
+    },
+    {
+      "topicId": "or4_pubertad",
+      "prerequisiteId": "or4_autoconocimiento",
+      "strength": "soft",
+      "reason": "Conocerse incluye aceptar los cambios"
+    },
+    {
+      "topicId": "or4_participacion",
+      "prerequisiteId": "or4_convivencia",
+      "strength": "soft",
+      "reason": "Participar requiere buena convivencia"
+    },
+    {
+      "topicId": "or4_autoconocimiento",
+      "prerequisiteId": "or3_autoconocimiento",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_emociones",
+      "prerequisiteId": "or3_emociones",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_sexualidad",
+      "prerequisiteId": "or3_sexualidad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_autocuidado",
+      "prerequisiteId": "or3_autocuidado",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_convivencia",
+      "prerequisiteId": "or3_convivencia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_conflictos",
+      "prerequisiteId": "or3_conflictos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_participacion",
+      "prerequisiteId": "or3_participacion",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_habitos_estudio",
+      "prerequisiteId": "or3_habitos_estudio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or4_conflictos",
+      "prerequisiteId": "hi4_resolver_conflictos",
+      "strength": "soft",
+      "reason": "Resolver conflictos se trabaja también en Historia"
+    },
+    {
+      "topicId": "or5_conflictos",
+      "prerequisiteId": "or5_emociones",
+      "strength": "soft",
+      "reason": "Resolver conflictos exige manejar las emociones"
+    },
+    {
+      "topicId": "or5_conflictos",
+      "prerequisiteId": "or5_convivencia",
+      "strength": "soft",
+      "reason": "Se apoya en la empatía y el buen trato"
+    },
+    {
+      "topicId": "or5_pubertad",
+      "prerequisiteId": "or5_autoconocimiento",
+      "strength": "soft",
+      "reason": "Conocerse incluye aceptar los cambios"
+    },
+    {
+      "topicId": "or5_prevencion_drogas",
+      "prerequisiteId": "or5_autocuidado",
+      "strength": "hard",
+      "reason": "La prevención es una forma de autocuidado"
+    },
+    {
+      "topicId": "or5_participacion",
+      "prerequisiteId": "or5_convivencia",
+      "strength": "soft",
+      "reason": "Participar requiere buena convivencia"
+    },
+    {
+      "topicId": "or5_autoconocimiento",
+      "prerequisiteId": "or4_autoconocimiento",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or5_emociones",
+      "prerequisiteId": "or4_emociones",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or5_pubertad",
+      "prerequisiteId": "or4_pubertad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or5_autocuidado",
+      "prerequisiteId": "or4_autocuidado",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or5_convivencia",
+      "prerequisiteId": "or4_convivencia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or5_conflictos",
+      "prerequisiteId": "or4_conflictos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or5_participacion",
+      "prerequisiteId": "or4_participacion",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or5_habitos_estudio",
+      "prerequisiteId": "or4_habitos_estudio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or5_pubertad",
+      "prerequisiteId": "cn5_celulas",
+      "strength": "soft",
+      "reason": "El cuerpo humano se estudia en Ciencias"
+    },
+    {
+      "topicId": "or6_conflictos",
+      "prerequisiteId": "or6_emociones",
+      "strength": "soft",
+      "reason": "Resolver conflictos exige manejar las emociones"
+    },
+    {
+      "topicId": "or6_conflictos",
+      "prerequisiteId": "or6_convivencia",
+      "strength": "soft",
+      "reason": "Se apoya en la empatía y el buen trato"
+    },
+    {
+      "topicId": "or6_pubertad",
+      "prerequisiteId": "or6_autoconocimiento",
+      "strength": "soft",
+      "reason": "Conocerse incluye aceptar los cambios"
+    },
+    {
+      "topicId": "or6_prevencion_drogas",
+      "prerequisiteId": "or6_autocuidado",
+      "strength": "hard",
+      "reason": "La prevención es una forma de autocuidado"
+    },
+    {
+      "topicId": "or6_participacion",
+      "prerequisiteId": "or6_convivencia",
+      "strength": "soft",
+      "reason": "Participar requiere buena convivencia"
+    },
+    {
+      "topicId": "or6_autoconocimiento",
+      "prerequisiteId": "or5_autoconocimiento",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_emociones",
+      "prerequisiteId": "or5_emociones",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_pubertad",
+      "prerequisiteId": "or5_pubertad",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_autocuidado",
+      "prerequisiteId": "or5_autocuidado",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_prevencion_drogas",
+      "prerequisiteId": "or5_prevencion_drogas",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_convivencia",
+      "prerequisiteId": "or5_convivencia",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_conflictos",
+      "prerequisiteId": "or5_conflictos",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_participacion",
+      "prerequisiteId": "or5_participacion",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_habitos_estudio",
+      "prerequisiteId": "or5_habitos_estudio",
+      "strength": "hard",
+      "reason": "Profundiza la misma habilidad con más autonomía"
+    },
+    {
+      "topicId": "or6_pubertad",
+      "prerequisiteId": "cn6_pubertad",
+      "strength": "soft",
+      "reason": "Los cambios de la pubertad se estudian en Ciencias"
+    },
+    {
+      "topicId": "or6_prevencion_drogas",
+      "prerequisiteId": "cn6_drogas",
+      "strength": "soft",
+      "reason": "Los efectos de las drogas se estudian en Ciencias"
     }
   ]
 }

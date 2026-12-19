@@ -8,11 +8,28 @@ prerrequisitos pedagógicos con razones explícitas.
 
 ## Estado actual
 
-Las 10 asignaturas de 1° a 6° básico: **791 OA oficiales** extraídos verbatim del
-PDF del Mineduc. El horario del sitio muestra el avance de cada bloque
-(asignatura × curso). Todo el contenido es **borrador**: preparado con IA desde el
-texto oficial, sin revisión docente todavía. Los errores se reportan desde la
-ficha de cada tema.
+**Completo como borrador:** las 10 asignaturas de 1° a 6° básico. Los 791 OA
+oficiales (extraídos verbatim del PDF del Mineduc) tienen al menos un micro-tema.
+
+| Asignatura | OA | Micro-temas |
+|---|---|---|
+| Lenguaje y Comunicación | 178 | 155 |
+| Matemática | 146 | 182 |
+| Ciencias Naturales | 88 | 88 |
+| Historia. Geografía y Ciencias Sociales | 113 | 113 |
+| Inglés | 32 | 30 |
+| Artes Visuales | 30 | 30 |
+| Música | 46 | 46 |
+| Educación Física y Salud | 66 | 66 |
+| Tecnología | 41 | 41 |
+| Orientación | 51 | 51 |
+| **Total** | **791** | **802** |
+
+**1,154 conexiones de prerrequisito**, de ellas 655 entre cursos y 51 entre asignaturas.
+
+Todo el contenido derivado (micro-temas, evidencias, preguntas y conexiones) es
+**borrador**: preparado con IA desde el texto oficial, sin revisión docente todavía.
+Los errores se reportan desde la ficha de cada tema («Reportar un error»).
 
 ## Sitio
 

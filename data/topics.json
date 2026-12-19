@@ -1,6 +1,6 @@
 {
   "version": "pilot-v0.1",
-  "topicCount": 710,
+  "topicCount": 802,
   "topics": [
     {
       "id": "ma1_conteo_1en1_20",
@@ -12272,7 +12272,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Habilidades motrices",
       "name": "Habilidades motrices básicas",
-      "description": "Demostrar habilidades motrices básicas de locomoción, manipulación y estabilidad en una variedad de juegos y actividades físicas",
+      "description": "Demostrar habilidades motrices básicas de locomoción, manipulación y estabilidad en una variedad de juegos y actividades físicas, como saltar con dos pies en una dirección, caminar y correr alternadamente, lanzar y recoger un balón, caminar sobre una línea manteniendo el control del cuerpo, realizar suspensiones, giros y rodadas o volteos",
       "ageRangeStart": 6,
       "ageRangeEnd": 7,
       "evidence": [
@@ -12481,7 +12481,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Habilidades motrices",
       "name": "Habilidades motrices básicas",
-      "description": "Demostrar habilidades motrices básicas de locomoción, manipulación y estabilidad en diferentes direcciones, alturas y niveles",
+      "description": "Demostrar habilidades motrices básicas de locomoción, manipulación y estabilidad en diferentes direcciones, alturas y niveles, como saltar de forma continua en un pie y luego en el otro, botear un balón mientras camina, mantener el equilibrio sobre una base a una pequeña altura, realizar suspensiones, giros y rodadas o volteos",
       "ageRangeStart": 7,
       "ageRangeEnd": 8,
       "evidence": [
@@ -12690,7 +12690,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Habilidades motrices",
       "name": "Habilidades motrices básicas",
-      "description": "Demostrar capacidad para ejecutar de forma combinada las habilidades motrices básicas de locomoción, manipulación y estabilidad en diferentes direcciones, alturas y niveles",
+      "description": "Demostrar capacidad para ejecutar de forma combinada las habilidades motrices básicas de locomoción, manipulación y estabilidad en diferentes direcciones, alturas y niveles, como correr y lanzar un objeto con una mano, caminar sobre una línea y realizar un giro de 180° en un pie",
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "evidence": [
@@ -12728,7 +12728,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Habilidades motrices",
       "name": "Juegos y deportes",
-      "description": "Practicar juegos pre-deportivos con reglas y espacios adaptados, aplicando los principios generales de juego",
+      "description": "Practicar juegos pre-deportivos con reglas y espacios adaptados, aplicando los principios generales de juego, como avanzar y retroceder en bloque, recuperar el balón, acompañar la jugada y la visión periférica",
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "evidence": [
@@ -12804,7 +12804,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Vida activa y saludable",
       "name": "Vida activa",
-      "description": "Practicar de manera regular y autónoma actividades físicas de intensidad moderada a vigorosa",
+      "description": "Practicar de manera regular y autónoma actividades físicas de intensidad moderada a vigorosa, como saltar la cuerda y caminar hasta el colegio",
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "evidence": [
@@ -12842,7 +12842,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Vida activa y saludable",
       "name": "Higiene, postura y vida saludable",
-      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable, como utilizar protección solar, lavarse y cambiarse de ropa después de la clase, hidratarse con agua, comer una colación saludable después de la práctica de actividad física",
       "ageRangeStart": 8,
       "ageRangeEnd": 9,
       "evidence": [
@@ -13013,7 +13013,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Vida activa y saludable",
       "name": "Vida activa",
-      "description": "Practicar de manera regular y autónoma actividades físicas de intensidad moderada a vigorosa",
+      "description": "Practicar de manera regular y autónoma actividades físicas de intensidad moderada a vigorosa, como saltar la cuerda y caminar hasta el colegio",
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "evidence": [
@@ -13051,7 +13051,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Vida activa y saludable",
       "name": "Higiene, postura y vida saludable",
-      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable, como utilizar protección solar, lavarse y cambiarse de ropa después de la clase, hidratarse con agua, comer una colación saludable después de la práctica de actividad física",
       "ageRangeStart": 9,
       "ageRangeEnd": 10,
       "evidence": [
@@ -13222,7 +13222,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Vida activa y saludable",
       "name": "Vida activa",
-      "description": "Practicar y planificar de forma regular actividades físicas y/o deportivas de intensidad moderada a vigorosa",
+      "description": "Practicar y planificar de forma regular actividades físicas y/o deportivas de intensidad moderada a vigorosa, como planificar un partido, participar en una caminata o corrida familiar e integrar talleres deportivos",
       "ageRangeStart": 10,
       "ageRangeEnd": 11,
       "evidence": [
@@ -13260,7 +13260,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Vida activa y saludable",
       "name": "Higiene, postura y vida saludable",
-      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable",
+      "description": "Practicar actividades físicas en forma segura, demostrando la adquisición de hábitos de higiene, posturales y de vida saludable, como utilizar una ropa distinta para la clase, mantener una correcta postura, utilizar protectores solares e hidratarse con agua antes, durante y después de la clase",
       "ageRangeStart": 10,
       "ageRangeEnd": 11,
       "evidence": [
@@ -13431,7 +13431,7 @@
       "subject": "Educación Física y Salud",
       "domain": "Vida activa y saludable",
       "name": "Vida activa",
-      "description": "Practicar y planificar de forma regular actividades físicas y/o deportivas de intensidad moderada a vigorosa",
+      "description": "Practicar y planificar de forma regular actividades físicas y/o deportivas de intensidad moderada a vigorosa, como planificar un partido, participar en una caminata, corrida o cicletada familiar e integrar talleres deportivos",
       "ageRangeStart": 11,
       "ageRangeEnd": 12,
       "evidence": [
@@ -13518,6 +13518,1754 @@
       "assessmentPrompt": "¿Sabe {{name}} por qué hay que calentar antes de hacer ejercicio?",
       "standards": [
         "cl-bases-2012:EF06.OA.11"
+      ]
+    },
+    {
+      "id": "te1_disenar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Diseñar objetos tecnológicos",
+      "description": "Crear diseños de objetos tecnológicos, representando sus ideas a través de dibujos a mano alzada o modelos concretos, desde sus propias experiencias y tópicos de otras asignaturas, con orientación del profesor",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Dibuja su idea a mano alzada",
+        "Explica qué problema resuelve",
+        "Considera productos existentes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un invento simple que resuelva un problema de la casa?",
+      "standards": [
+        "cl-bases-2012:TE01.OA.01"
+      ]
+    },
+    {
+      "id": "te1_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Planificar la elaboración",
+      "description": "Distinguir las tareas para elaborar un objeto tecnológico, identificando los materiales y las herramientas necesarias en cada una de ellas para lograr el resultado deseado",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Ordena los pasos",
+        "Elige materiales y herramientas",
+        "Considera la seguridad"
+      ],
+      "assessmentPrompt": "Antes de construir algo, ¿puede {{name}} decir qué pasos seguirá y qué materiales necesita?",
+      "standards": [
+        "cl-bases-2012:TE01.OA.02"
+      ]
+    },
+    {
+      "id": "te1_elaborar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Elaborar objetos tecnológicos",
+      "description": "Elaborar un objeto tecnológico según las indicaciones del profesor, seleccionando y experimentando con: técnicas y herramientas para medir, cortar, plegar, unir, pegar, pintar, entre otras; materiales como papeles, fibras, plásticos, desechos, entre otros",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Mide, corta y une con precisión",
+        "Usa herramientas de forma segura",
+        "Elige materiales adecuados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} construir algo con cartón y pegamento siguiendo un plan?",
+      "standards": [
+        "cl-bases-2012:TE01.OA.03"
+      ]
+    },
+    {
+      "id": "te1_probar_evaluar",
+      "type": "CONCEPTUAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Probar y evaluar trabajos",
+      "description": "Probar y explicar los resultados de los trabajos propios y de otros, de forma individual o en equipos, dialogando sobre sus ideas e identificando lo que podría hacerse de otra manera",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Prueba si su objeto funciona",
+        "Evalúa con criterios",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "Cuando algo que construyó no funciona, ¿puede {{name}} explicar por qué y cómo mejorarlo?",
+      "standards": [
+        "cl-bases-2012:TE01.OA.04"
+      ]
+    },
+    {
+      "id": "te1_software_dibujo",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Software de dibujo",
+      "description": "Usar software de dibujo para crear y representar ideas por medio de imágenes, guiados por el docente",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Usa herramientas de dibujo digital",
+        "Representa una idea con imágenes",
+        "Guarda su trabajo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} hacer un dibujo en un programa del computador o tablet?",
+      "standards": [
+        "cl-bases-2012:TE01.OA.05"
+      ]
+    },
+    {
+      "id": "te1_software_educativo",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Software educativo",
+      "description": "Explorar y usar una variedad de software educativos (simuladores, libros digitales, interactivos y creativos, entre otros) para lograr aprendizajes significativos y una interacción apropiada con las TIC",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Usa simuladores o libros digitales",
+        "Navega con propósito",
+        "Interactúa de forma apropiada"
+      ],
+      "assessmentPrompt": "¿Usa {{name}} alguna aplicación educativa y puede explicarte para qué sirve?",
+      "standards": [
+        "cl-bases-2012:TE01.OA.06"
+      ]
+    },
+    {
+      "id": "te2_disenar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Diseñar objetos tecnológicos",
+      "description": "Crear diseños de objetos tecnológicos, representando sus ideas a través de dibujos a mano alzada o modelos concretos, desde ámbitos cercanos y tópicos de otras asignaturas, con orientación del profesor",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Dibuja su idea a mano alzada",
+        "Explica qué problema resuelve",
+        "Considera productos existentes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un invento simple que resuelva un problema de la casa?",
+      "standards": [
+        "cl-bases-2012:TE02.OA.01"
+      ]
+    },
+    {
+      "id": "te2_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Planificar la elaboración",
+      "description": "Organizar las tareas para elaborar un objeto tecnológico, distinguiendo las acciones, los materiales y las herramientas necesarias para lograr el resultado deseado",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Ordena los pasos",
+        "Elige materiales y herramientas",
+        "Considera la seguridad"
+      ],
+      "assessmentPrompt": "Antes de construir algo, ¿puede {{name}} decir qué pasos seguirá y qué materiales necesita?",
+      "standards": [
+        "cl-bases-2012:TE02.OA.02"
+      ]
+    },
+    {
+      "id": "te2_elaborar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Elaborar objetos tecnológicos",
+      "description": "Elaborar un objeto tecnológico según las indicaciones del profesor, seleccionando y experimentando con: técnicas y herramientas para medir, cortar, plegar, unir, pegar, pintar, entre otras; materiales como papeles, fibras, plásticos, desechos, entre otros",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Mide, corta y une con precisión",
+        "Usa herramientas de forma segura",
+        "Elige materiales adecuados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} construir algo con cartón y pegamento siguiendo un plan?",
+      "standards": [
+        "cl-bases-2012:TE02.OA.03"
+      ]
+    },
+    {
+      "id": "te2_probar_evaluar",
+      "type": "CONCEPTUAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Probar y evaluar trabajos",
+      "description": "Probar y explicar los resultados de los trabajos propios y de otros, de forma individual o en equipos, dialogando sobre sus ideas y señalando cómo podría mejorar el trabajo en el futuro",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Prueba si su objeto funciona",
+        "Evalúa con criterios",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "Cuando algo que construyó no funciona, ¿puede {{name}} explicar por qué y cómo mejorarlo?",
+      "standards": [
+        "cl-bases-2012:TE02.OA.04"
+      ]
+    },
+    {
+      "id": "te2_software_dibujo",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Software de dibujo",
+      "description": "Usar software de dibujo para crear y representar diferentes ideas por medio de imágenes",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Usa herramientas de dibujo digital",
+        "Representa una idea con imágenes",
+        "Guarda su trabajo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} hacer un dibujo en un programa del computador o tablet?",
+      "standards": [
+        "cl-bases-2012:TE02.OA.05"
+      ]
+    },
+    {
+      "id": "te2_procesador_textos",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Procesador de textos",
+      "description": "Usar procesador de textos para crear, editar y guardar información",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Crea y edita un documento",
+        "Da formato",
+        "Guarda su archivo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un documento en el computador, darle formato y guardarlo?",
+      "standards": [
+        "cl-bases-2012:TE02.OA.06"
+      ]
+    },
+    {
+      "id": "te2_internet_segura",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Internet con seguridad",
+      "description": "Usar internet para acceder y extraer información siguiendo las indicaciones del profesor y considerando la seguridad de la fuente",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Busca información con buscadores",
+        "Evalúa la seguridad de la fuente",
+        "Cuida su privacidad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cómo reconocer si una página es confiable y qué datos no debe compartir en internet?",
+      "standards": [
+        "cl-bases-2012:TE02.OA.07"
+      ]
+    },
+    {
+      "id": "te3_disenar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Diseñar objetos tecnológicos",
+      "description": "Crear diseños de objetos o sistemas tecnológicos simples para resolver problemas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Dibuja su idea a mano alzada",
+        "Explica qué problema resuelve",
+        "Considera productos existentes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un invento simple que resuelva un problema de la casa?",
+      "standards": [
+        "cl-bases-2012:TE03.OA.01"
+      ]
+    },
+    {
+      "id": "te3_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Planificar la elaboración",
+      "description": "Planificar la elaboración de un objeto tecnológico, incorporando la secuencia de acciones, materiales, herramientas, técnicas y medidas de seguridad necesarias para lograr el resultado deseado",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ordena los pasos",
+        "Elige materiales y herramientas",
+        "Considera la seguridad"
+      ],
+      "assessmentPrompt": "Antes de construir algo, ¿puede {{name}} decir qué pasos seguirá y qué materiales necesita?",
+      "standards": [
+        "cl-bases-2012:TE03.OA.02"
+      ]
+    },
+    {
+      "id": "te3_elaborar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Elaborar objetos tecnológicos",
+      "description": "Elaborar un objeto tecnológico para resolver problemas, seleccionando y demostrando dominio de: técnicas y herramientas para medir, marcar, cortar, plegar, unir, pegar, pintar, entre otras; materiales como papeles, cartones, fibras, plásticos, cerámicos, desechos, entre otros",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Mide, corta y une con precisión",
+        "Usa herramientas de forma segura",
+        "Elige materiales adecuados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} construir algo con cartón y pegamento siguiendo un plan?",
+      "standards": [
+        "cl-bases-2012:TE03.OA.03"
+      ]
+    },
+    {
+      "id": "te3_probar_evaluar",
+      "type": "CONCEPTUAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Probar y evaluar trabajos",
+      "description": "Probar y evaluar la calidad de los trabajos propios o de otros, de forma individual o en equipos, aplicando criterios técnicos, medioambientales y de seguridad y dialogando sobre sus resultados e ideas de mejoramiento",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Prueba si su objeto funciona",
+        "Evalúa con criterios",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "Cuando algo que construyó no funciona, ¿puede {{name}} explicar por qué y cómo mejorarlo?",
+      "standards": [
+        "cl-bases-2012:TE03.OA.04"
+      ]
+    },
+    {
+      "id": "te3_presentar_tic",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Presentar y organizar con software",
+      "description": "Usar software de presentación para organizar y comunicar ideas con diferentes propósitos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Hace una presentación digital",
+        "Organiza ideas con imágenes y texto",
+        "Usa hojas de cálculo si corresponde"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} hacer una presentación digital con imágenes y poco texto?",
+      "standards": [
+        "cl-bases-2012:TE03.OA.05"
+      ]
+    },
+    {
+      "id": "te3_procesador_textos",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Procesador de textos",
+      "description": "Usar procesador de textos para crear, editar, dar formato y guardar información",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Crea y edita un documento",
+        "Da formato",
+        "Guarda su archivo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un documento en el computador, darle formato y guardarlo?",
+      "standards": [
+        "cl-bases-2012:TE03.OA.06"
+      ]
+    },
+    {
+      "id": "te3_internet_segura",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Internet con seguridad",
+      "description": "Usar internet y buscadores para localizar, extraer y almacenar información, considerando la seguridad de la fuente",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Busca información con buscadores",
+        "Evalúa la seguridad de la fuente",
+        "Cuida su privacidad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cómo reconocer si una página es confiable y qué datos no debe compartir en internet?",
+      "standards": [
+        "cl-bases-2012:TE03.OA.07"
+      ]
+    },
+    {
+      "id": "te4_disenar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Diseñar objetos tecnológicos",
+      "description": "Crear diseños de objetos o sistemas tecnológicos simples para resolver problemas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Dibuja su idea a mano alzada",
+        "Explica qué problema resuelve",
+        "Considera productos existentes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un invento simple que resuelva un problema de la casa?",
+      "standards": [
+        "cl-bases-2012:TE04.OA.01"
+      ]
+    },
+    {
+      "id": "te4_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Planificar la elaboración",
+      "description": "Planificar la elaboración de un objeto tecnológico, incorporando la secuencia de acciones, materiales, herramientas, técnicas y medidas de seguridad necesarias para lograr el resultado deseado, y discutiendo las implicancias ambientales de los recursos utilizados",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Ordena los pasos",
+        "Elige materiales y herramientas",
+        "Considera la seguridad"
+      ],
+      "assessmentPrompt": "Antes de construir algo, ¿puede {{name}} decir qué pasos seguirá y qué materiales necesita?",
+      "standards": [
+        "cl-bases-2012:TE04.OA.02"
+      ]
+    },
+    {
+      "id": "te4_elaborar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Elaborar objetos tecnológicos",
+      "description": "Elaborar un objeto tecnológico para resolver problemas, seleccionando y demostrando dominio de: técnicas y herramientas para medir, marcar, cortar, unir, pintar, perforar, serrar, plegar y pegar, entre otras…",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Mide, corta y une con precisión",
+        "Usa herramientas de forma segura",
+        "Elige materiales adecuados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} construir algo con cartón y pegamento siguiendo un plan?",
+      "standards": [
+        "cl-bases-2012:TE04.OA.03"
+      ]
+    },
+    {
+      "id": "te4_probar_evaluar",
+      "type": "CONCEPTUAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Probar y evaluar trabajos",
+      "description": "Probar y evaluar la calidad de los trabajos propios o de otros, de forma individual o en equipos, aplicando criterios de funcionamiento, técnicos, medioambientales y de seguridad, y dialogando sobre sus resultados e ideas de mejoramiento",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Prueba si su objeto funciona",
+        "Evalúa con criterios",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "Cuando algo que construyó no funciona, ¿puede {{name}} explicar por qué y cómo mejorarlo?",
+      "standards": [
+        "cl-bases-2012:TE04.OA.04"
+      ]
+    },
+    {
+      "id": "te4_presentar_tic",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Presentar y organizar con software",
+      "description": "Usar software para organizar y comunicar ideas e información con diferentes propósitos mediante: programas de presentación para mostrar imágenes, diagramas y textos, entre otros; hojas de cálculo para ordenar datos y elaborar gráficos simples",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Hace una presentación digital",
+        "Organiza ideas con imágenes y texto",
+        "Usa hojas de cálculo si corresponde"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} hacer una presentación digital con imágenes y poco texto?",
+      "standards": [
+        "cl-bases-2012:TE04.OA.05"
+      ]
+    },
+    {
+      "id": "te4_procesador_textos",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Procesador de textos",
+      "description": "Usar procesador de textos para crear, editar, dar formato, incorporar elementos de diseño y guardar un documento",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Crea y edita un documento",
+        "Da formato",
+        "Guarda su archivo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un documento en el computador, darle formato y guardarlo?",
+      "standards": [
+        "cl-bases-2012:TE04.OA.06"
+      ]
+    },
+    {
+      "id": "te4_internet_segura",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Internet con seguridad",
+      "description": "Usar internet y buscadores para localizar, extraer, evaluar y almacenar información, considerando la seguridad de la fuente",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Busca información con buscadores",
+        "Evalúa la seguridad de la fuente",
+        "Cuida su privacidad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cómo reconocer si una página es confiable y qué datos no debe compartir en internet?",
+      "standards": [
+        "cl-bases-2012:TE04.OA.07"
+      ]
+    },
+    {
+      "id": "te5_disenar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Diseñar objetos tecnológicos",
+      "description": "Crear diseños de objetos o sistemas tecnológicos para resolver problemas o aprovechar oportunidades",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Dibuja su idea a mano alzada",
+        "Explica qué problema resuelve",
+        "Considera productos existentes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un invento simple que resuelva un problema de la casa?",
+      "standards": [
+        "cl-bases-2012:TE05.OA.01"
+      ]
+    },
+    {
+      "id": "te5_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Planificar la elaboración",
+      "description": "Planificar la elaboración de objetos tecnológicos, incorporando la secuencia de acciones, materiales, herramientas, técnicas y medidas de seguridad necesarias o alternativas para lograr el resultado deseado, discutiendo las implicancias ambientales y sociales de los recursos utilizados",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Ordena los pasos",
+        "Elige materiales y herramientas",
+        "Considera la seguridad"
+      ],
+      "assessmentPrompt": "Antes de construir algo, ¿puede {{name}} decir qué pasos seguirá y qué materiales necesita?",
+      "standards": [
+        "cl-bases-2012:TE05.OA.02"
+      ]
+    },
+    {
+      "id": "te5_elaborar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Elaborar objetos tecnológicos",
+      "description": "Elaborar un producto tecnológico para resolver problemas y aprovechar oportunidades, seleccionando y demostrando dominio en el uso de: técnicas y herramientas para medir, marcar, cortar, unir, pegar, mezclar, lijar, serrar, perforar y pintar, entre otras…",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Mide, corta y une con precisión",
+        "Usa herramientas de forma segura",
+        "Elige materiales adecuados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} construir algo con cartón y pegamento siguiendo un plan?",
+      "standards": [
+        "cl-bases-2012:TE05.OA.03"
+      ]
+    },
+    {
+      "id": "te5_probar_evaluar",
+      "type": "CONCEPTUAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Probar y evaluar trabajos",
+      "description": "Probar y evaluar la calidad de los trabajos propios o de otros, de forma individual o en equipos, aplicando criterios de funcionamiento, técnicos, medioambientales, estéticos y de seguridad, y dialogando sobre sus resultados e ideas de mejoramiento",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Prueba si su objeto funciona",
+        "Evalúa con criterios",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "Cuando algo que construyó no funciona, ¿puede {{name}} explicar por qué y cómo mejorarlo?",
+      "standards": [
+        "cl-bases-2012:TE05.OA.04"
+      ]
+    },
+    {
+      "id": "te5_presentar_tic",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Presentar y organizar con software",
+      "description": "Usar software para organizar y comunicar los resultados de investigaciones e intercambiar ideas con diferentes propósitos, mediante: programas de presentación para mostrar imágenes, diagramas y textos, entre otros…",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Hace una presentación digital",
+        "Organiza ideas con imágenes y texto",
+        "Usa hojas de cálculo si corresponde"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} hacer una presentación digital con imágenes y poco texto?",
+      "standards": [
+        "cl-bases-2012:TE05.OA.05"
+      ]
+    },
+    {
+      "id": "te5_procesador_textos",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Procesador de textos",
+      "description": "Usar procesador de textos para crear, editar, dar formato, incorporar elementos de diseño y guardar un documento",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Crea y edita un documento",
+        "Da formato",
+        "Guarda su archivo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un documento en el computador, darle formato y guardarlo?",
+      "standards": [
+        "cl-bases-2012:TE05.OA.06"
+      ]
+    },
+    {
+      "id": "te5_internet_segura",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Internet con seguridad",
+      "description": "Usar internet y comunicación en línea para compartir información de diferente carácter con otras personas, considerando la seguridad de la fuente y las normas de privacidad",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Busca información con buscadores",
+        "Evalúa la seguridad de la fuente",
+        "Cuida su privacidad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cómo reconocer si una página es confiable y qué datos no debe compartir en internet?",
+      "standards": [
+        "cl-bases-2012:TE05.OA.07"
+      ]
+    },
+    {
+      "id": "te6_disenar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Diseñar objetos tecnológicos",
+      "description": "Crear diseños de objetos y sistemas tecnológicos para resolver problemas o aprovechar oportunidades",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Dibuja su idea a mano alzada",
+        "Explica qué problema resuelve",
+        "Considera productos existentes"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un invento simple que resuelva un problema de la casa?",
+      "standards": [
+        "cl-bases-2012:TE06.OA.01"
+      ]
+    },
+    {
+      "id": "te6_planificar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Planificar la elaboración",
+      "description": "Planificar la elaboración de objetos o servicios tecnológicos, incorporando la secuencia de acciones, tiempos, costos y recursos necesarios o alternativos para lograr el resultado deseado, y discutiendo las implicancias ambientales y sociales de los elementos considerados",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Ordena los pasos",
+        "Elige materiales y herramientas",
+        "Considera la seguridad"
+      ],
+      "assessmentPrompt": "Antes de construir algo, ¿puede {{name}} decir qué pasos seguirá y qué materiales necesita?",
+      "standards": [
+        "cl-bases-2012:TE06.OA.02"
+      ]
+    },
+    {
+      "id": "te6_elaborar",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Elaborar objetos tecnológicos",
+      "description": "Elaborar un producto tecnológico para resolver problemas y aprovechar oportunidades, seleccionando y demostrando dominio en el uso de: técnicas y herramientas para medir, marcar, cortar, unir, pegar, perforar, mezclar, lijar, serrar y pintar, entre otras…",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Mide, corta y une con precisión",
+        "Usa herramientas de forma segura",
+        "Elige materiales adecuados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} construir algo con cartón y pegamento siguiendo un plan?",
+      "standards": [
+        "cl-bases-2012:TE06.OA.03"
+      ]
+    },
+    {
+      "id": "te6_probar_evaluar",
+      "type": "CONCEPTUAL",
+      "subject": "Tecnología",
+      "domain": "Diseñar, hacer y probar",
+      "name": "Probar y evaluar trabajos",
+      "description": "Probar y evaluar la calidad de los trabajos propios o de otros, de forma individual o en equipos, aplicando criterios de funcionamiento, técnicos, medioambientales, estéticos y de seguridad, dialogando sobre sus resultados y aplicando correcciones según corresponda",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Prueba si su objeto funciona",
+        "Evalúa con criterios",
+        "Propone mejoras"
+      ],
+      "assessmentPrompt": "Cuando algo que construyó no funciona, ¿puede {{name}} explicar por qué y cómo mejorarlo?",
+      "standards": [
+        "cl-bases-2012:TE06.OA.04"
+      ]
+    },
+    {
+      "id": "te6_presentar_tic",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Presentar y organizar con software",
+      "description": "Usar software para organizar y comunicar los resultados de investigaciones e intercambiar ideas con diferentes propósitos, mediante: programas de presentación para mostrar imágenes, diagramas y textos, entre otros…",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Hace una presentación digital",
+        "Organiza ideas con imágenes y texto",
+        "Usa hojas de cálculo si corresponde"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} hacer una presentación digital con imágenes y poco texto?",
+      "standards": [
+        "cl-bases-2012:TE06.OA.05"
+      ]
+    },
+    {
+      "id": "te6_procesador_textos",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Procesador de textos",
+      "description": "Usar procesador de textos para crear, editar, dar formato, incorporar elementos de diseño, revisar y guardar un documento",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Crea y edita un documento",
+        "Da formato",
+        "Guarda su archivo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir un documento en el computador, darle formato y guardarlo?",
+      "standards": [
+        "cl-bases-2012:TE06.OA.06"
+      ]
+    },
+    {
+      "id": "te6_internet_segura",
+      "type": "PROCEDURAL",
+      "subject": "Tecnología",
+      "domain": "Tecnologías de la información y la comunicación",
+      "name": "Internet con seguridad",
+      "description": "Usar internet y comunicación en línea para compartir y publicar información de diferente carácter con otras personas, considerando la seguridad de la fuente y las normas de privacidad y de uso",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Busca información con buscadores",
+        "Evalúa la seguridad de la fuente",
+        "Cuida su privacidad"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} cómo reconocer si una página es confiable y qué datos no debe compartir en internet?",
+      "standards": [
+        "cl-bases-2012:TE06.OA.07"
+      ]
+    },
+    {
+      "id": "or1_autoconocimiento",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Conocerse y valorarse",
+      "description": "Observar, describir y valorar sus características personales, sus habilidades e intereses",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Describe sus características",
+        "Reconoce fortalezas",
+        "Se propone mejorar algo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir tres cosas que hace bien y una que quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:OR01.OA.01"
+      ]
+    },
+    {
+      "id": "or1_emociones",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Reconocer y manejar emociones",
+      "description": "Identificar emociones experimentadas por ellos y por los demás (por ejemplo, pena, rabia, miedo, alegría) y distinguir diversas formas de expresarlas",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Nombra emociones",
+        "Reconoce emociones en otros",
+        "Usa estrategias para calmarse"
+      ],
+      "assessmentPrompt": "Cuando {{name}} siente rabia, ¿puede nombrar la emoción y usar alguna forma de calmarse?",
+      "standards": [
+        "cl-bases-2012:OR01.OA.02"
+      ]
+    },
+    {
+      "id": "or1_afecto",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Expresiones de afecto",
+      "description": "Observar, describir y valorar las expresiones de afecto y cariño, que dan y reciben, en los ámbitos familiar, escolar y social (por ejemplo, compartir tiempo, escuchar a los demás, dar y recibir ayuda)",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Reconoce cómo da y recibe cariño",
+        "Valora el afecto familiar",
+        "Da ejemplos de buen trato"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir cómo demuestra cariño a su familia y cómo lo recibe?",
+      "standards": [
+        "cl-bases-2012:OR01.OA.03"
+      ]
+    },
+    {
+      "id": "or1_autocuidado",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Autocuidado y conductas protectoras",
+      "description": "Identificar y practicar, en forma guiada, conductas protectoras y de autocuidado en relación a: rutinas de higiene; actividades de descanso, recreación y actividad física; hábitos de alimentación; resguardo del cuerpo y la intimidad; la entrega de información personal",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Cuida su cuerpo y su intimidad",
+        "No entrega datos personales a desconocidos",
+        "Sabe a qué adulto de confianza acudir"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} a qué adulto de confianza recurrir si algo lo incomoda o le da miedo?",
+      "standards": [
+        "cl-bases-2012:OR01.OA.04"
+      ]
+    },
+    {
+      "id": "or1_convivencia",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Solidaridad, respeto y buen trato",
+      "description": "Manifestar actitudes de solidaridad y respeto, que favorezcan la convivencia",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Usa formas de buen trato",
+        "Actúa con empatía",
+        "Rechaza la violencia y la discriminación"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} si ve que alguien es excluido o maltratado?",
+      "standards": [
+        "cl-bases-2012:OR01.OA.05"
+      ]
+    },
+    {
+      "id": "or1_conflictos",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Resolver conflictos",
+      "description": "Identificar conflictos que surgen entre pares y practicar formas de solucionarlos como escuchar al otro, ponerse en su lugar, buscar un acuerdo, reconciliarse",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Escucha al otro",
+        "Describe lo que siente el otro",
+        "Busca acuerdos"
+      ],
+      "assessmentPrompt": "Si {{name}} pelea con un amigo, ¿puede proponer una forma de arreglarlo?",
+      "standards": [
+        "cl-bases-2012:OR01.OA.06"
+      ]
+    },
+    {
+      "id": "or1_participacion",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Participación y pertenencia",
+      "name": "Participar en la comunidad",
+      "description": "Reconocer, describir y valorar sus grupos de pertenencia (familia, curso, pares), las personas que los componen y sus características y participar activamente en ellos (por ejemplo, ayudando en el orden de la casa y sala de clases)",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Participa en su curso y familia",
+        "Asume responsabilidades",
+        "Toma decisiones de forma democrática"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en tareas de la casa o del curso de forma responsable?",
+      "standards": [
+        "cl-bases-2012:OR01.OA.07"
+      ]
+    },
+    {
+      "id": "or1_habitos_estudio",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Trabajo escolar",
+      "name": "Hábitos de estudio",
+      "description": "Practicar hábitos y actitudes que favorezcan el proceso de aprendizaje",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "evidence": [
+        "Organiza sus útiles y su tiempo",
+        "Cumple con sus trabajos",
+        "Pregunta cuando no entiende"
+      ],
+      "assessmentPrompt": "¿Organiza {{name}} su mochila y sus tareas sin ayuda?",
+      "standards": [
+        "cl-bases-2012:OR01.OA.08"
+      ]
+    },
+    {
+      "id": "or2_autoconocimiento",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Conocerse y valorarse",
+      "description": "Observar, describir y valorar sus características personales, sus habilidades e intereses",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Describe sus características",
+        "Reconoce fortalezas",
+        "Se propone mejorar algo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir tres cosas que hace bien y una que quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:OR02.OA.01"
+      ]
+    },
+    {
+      "id": "or2_emociones",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Reconocer y manejar emociones",
+      "description": "Identificar emociones experimentadas por ellos y por los demás (por ejemplo, pena, rabia, miedo, alegría) y distinguir diversas formas de expresarlas",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Nombra emociones",
+        "Reconoce emociones en otros",
+        "Usa estrategias para calmarse"
+      ],
+      "assessmentPrompt": "Cuando {{name}} siente rabia, ¿puede nombrar la emoción y usar alguna forma de calmarse?",
+      "standards": [
+        "cl-bases-2012:OR02.OA.02"
+      ]
+    },
+    {
+      "id": "or2_afecto",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Expresiones de afecto",
+      "description": "Observar, describir y valorar las expresiones de afecto y cariño, que dan y reciben, en los ámbitos familiar, escolar y social (por ejemplo, compartir tiempo, escuchar a los demás, dar y recibir ayuda)",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Reconoce cómo da y recibe cariño",
+        "Valora el afecto familiar",
+        "Da ejemplos de buen trato"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir cómo demuestra cariño a su familia y cómo lo recibe?",
+      "standards": [
+        "cl-bases-2012:OR02.OA.03"
+      ]
+    },
+    {
+      "id": "or2_autocuidado",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Autocuidado y conductas protectoras",
+      "description": "Identificar y practicar, en forma guiada, conductas protectoras y de autocuidado en relación a: rutinas de higiene; actividades de descanso, recreación y actividad física; hábitos de alimentación; resguardo del cuerpo y la intimidad; la entrega de información personal",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Cuida su cuerpo y su intimidad",
+        "No entrega datos personales a desconocidos",
+        "Sabe a qué adulto de confianza acudir"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} a qué adulto de confianza recurrir si algo lo incomoda o le da miedo?",
+      "standards": [
+        "cl-bases-2012:OR02.OA.04"
+      ]
+    },
+    {
+      "id": "or2_convivencia",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Solidaridad, respeto y buen trato",
+      "description": "Manifestar actitudes de solidaridad y respeto, que favorezcan la convivencia",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Usa formas de buen trato",
+        "Actúa con empatía",
+        "Rechaza la violencia y la discriminación"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} si ve que alguien es excluido o maltratado?",
+      "standards": [
+        "cl-bases-2012:OR02.OA.05"
+      ]
+    },
+    {
+      "id": "or2_conflictos",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Resolver conflictos",
+      "description": "Identificar conflictos que surgen entre pares y practicar formas de solucionarlos como escuchar al otro, ponerse en su lugar, buscar un acuerdo, reconciliarse",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Escucha al otro",
+        "Describe lo que siente el otro",
+        "Busca acuerdos"
+      ],
+      "assessmentPrompt": "Si {{name}} pelea con un amigo, ¿puede proponer una forma de arreglarlo?",
+      "standards": [
+        "cl-bases-2012:OR02.OA.06"
+      ]
+    },
+    {
+      "id": "or2_participacion",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Participación y pertenencia",
+      "name": "Participar en la comunidad",
+      "description": "Reconocer, describir y valorar sus grupos de pertenencia (familia, curso, pares), las personas que los componen y sus características y participar activamente en ellos (por ejemplo, ayudando en el orden de la casa y sala de clases)",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Participa en su curso y familia",
+        "Asume responsabilidades",
+        "Toma decisiones de forma democrática"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en tareas de la casa o del curso de forma responsable?",
+      "standards": [
+        "cl-bases-2012:OR02.OA.07"
+      ]
+    },
+    {
+      "id": "or2_habitos_estudio",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Trabajo escolar",
+      "name": "Hábitos de estudio",
+      "description": "Practicar hábitos y actitudes que favorezcan el proceso de aprendizaje",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "evidence": [
+        "Organiza sus útiles y su tiempo",
+        "Cumple con sus trabajos",
+        "Pregunta cuando no entiende"
+      ],
+      "assessmentPrompt": "¿Organiza {{name}} su mochila y sus tareas sin ayuda?",
+      "standards": [
+        "cl-bases-2012:OR02.OA.08"
+      ]
+    },
+    {
+      "id": "or3_autoconocimiento",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Conocerse y valorarse",
+      "description": "Observar, describir y valorar sus características, habilidades y fortalezas (en lo familiar, afectivo, académico y social, entre otros) y proponerse acciones concretas para los aspectos que requiera superar",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Describe sus características",
+        "Reconoce fortalezas",
+        "Se propone mejorar algo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir tres cosas que hace bien y una que quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:OR03.OA.01"
+      ]
+    },
+    {
+      "id": "or3_emociones",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Reconocer y manejar emociones",
+      "description": "Identificar y aceptar sus propias emociones y las de los demás, y practicar estrategias personales de manejo emocional (por ejemplo, esperar un tiempo, escuchar al otro y considerar su impacto en los demás)",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Nombra emociones",
+        "Reconoce emociones en otros",
+        "Usa estrategias para calmarse"
+      ],
+      "assessmentPrompt": "Cuando {{name}} siente rabia, ¿puede nombrar la emoción y usar alguna forma de calmarse?",
+      "standards": [
+        "cl-bases-2012:OR03.OA.02"
+      ]
+    },
+    {
+      "id": "or3_sexualidad",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Sexualidad, afecto y vínculos",
+      "description": "Reconocer y valorar la sexualidad como expresión de amor, vínculo e intimidad entre dos personas y como gestora de su propia vida",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Relaciona sexualidad con afecto y respeto",
+        "Usa lenguaje adecuado",
+        "Sabe a quién preguntar"
+      ],
+      "assessmentPrompt": "¿Se siente {{name}} con confianza para hacer preguntas en casa sobre el afecto y las relaciones?",
+      "standards": [
+        "cl-bases-2012:OR03.OA.03"
+      ]
+    },
+    {
+      "id": "or3_autocuidado",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Autocuidado y conductas protectoras",
+      "description": "Identificar y practicar, en forma guiada, conductas protectoras y de autocuidado en relación a: rutinas de higiene; actividades de descanso, recreación y actividad física; hábitos de alimentación; resguardo del cuerpo y la intimidad; la entrega de información personal…",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Cuida su cuerpo y su intimidad",
+        "No entrega datos personales a desconocidos",
+        "Sabe a qué adulto de confianza acudir"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} a qué adulto de confianza recurrir si algo lo incomoda o le da miedo?",
+      "standards": [
+        "cl-bases-2012:OR03.OA.04"
+      ]
+    },
+    {
+      "id": "or3_convivencia",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Solidaridad, respeto y buen trato",
+      "description": "Manifestar actitudes de solidaridad y respeto, que favorezcan la convivencia",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Usa formas de buen trato",
+        "Actúa con empatía",
+        "Rechaza la violencia y la discriminación"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} si ve que alguien es excluido o maltratado?",
+      "standards": [
+        "cl-bases-2012:OR03.OA.05"
+      ]
+    },
+    {
+      "id": "or3_conflictos",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Resolver conflictos",
+      "description": "Resolver conflictos entre pares en forma guiada y aplicar estrategias diversas de resolución de problemas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Escucha al otro",
+        "Describe lo que siente el otro",
+        "Busca acuerdos"
+      ],
+      "assessmentPrompt": "Si {{name}} pelea con un amigo, ¿puede proponer una forma de arreglarlo?",
+      "standards": [
+        "cl-bases-2012:OR03.OA.06"
+      ]
+    },
+    {
+      "id": "or3_participacion",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Participación y pertenencia",
+      "name": "Participar en la comunidad",
+      "description": "Participar en forma guiada en la comunidad escolar y en la organización del curso",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Participa en su curso y familia",
+        "Asume responsabilidades",
+        "Toma decisiones de forma democrática"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en tareas de la casa o del curso de forma responsable?",
+      "standards": [
+        "cl-bases-2012:OR03.OA.07"
+      ]
+    },
+    {
+      "id": "or3_habitos_estudio",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Trabajo escolar",
+      "name": "Hábitos de estudio",
+      "description": "Manifestar hábitos y actitudes de esfuerzo e interés que favorezcan el aprendizaje",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Organiza sus útiles y su tiempo",
+        "Cumple con sus trabajos",
+        "Pregunta cuando no entiende"
+      ],
+      "assessmentPrompt": "¿Organiza {{name}} su mochila y sus tareas sin ayuda?",
+      "standards": [
+        "cl-bases-2012:OR03.OA.08"
+      ]
+    },
+    {
+      "id": "or4_autoconocimiento",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Conocerse y valorarse",
+      "description": "Observar, describir y valorar sus características, habilidades y fortalezas (en lo familiar, afectivo, académico y social, entre otros) y proponerse acciones concretas para los aspectos que requiera superar",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Describe sus características",
+        "Reconoce fortalezas",
+        "Se propone mejorar algo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir tres cosas que hace bien y una que quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.01"
+      ]
+    },
+    {
+      "id": "or4_emociones",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Reconocer y manejar emociones",
+      "description": "Identificar y aceptar sus propias emociones y las de los demás y practicar estrategias personales de manejo emocional (por ejemplo, esperar un tiempo, escuchar al otro y considerar su impacto en los demás)",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Nombra emociones",
+        "Reconoce emociones en otros",
+        "Usa estrategias para calmarse"
+      ],
+      "assessmentPrompt": "Cuando {{name}} siente rabia, ¿puede nombrar la emoción y usar alguna forma de calmarse?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.02"
+      ]
+    },
+    {
+      "id": "or4_sexualidad",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Sexualidad, afecto y vínculos",
+      "description": "Reconocer y valorar la sexualidad como expresión de amor, vínculo e intimidad entre dos personas y como gestora de su propia vida",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Relaciona sexualidad con afecto y respeto",
+        "Usa lenguaje adecuado",
+        "Sabe a quién preguntar"
+      ],
+      "assessmentPrompt": "¿Se siente {{name}} con confianza para hacer preguntas en casa sobre el afecto y las relaciones?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.03"
+      ]
+    },
+    {
+      "id": "or4_pubertad",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Desarrollo afectivo y pubertad",
+      "description": "Reconocer y valorar el proceso de desarrollo afectivo y sexual, describiendo los cambios físicos y afectivos que ocurren en la pubertad y respetar los diferentes ritmos de desarrollo entre sus pares",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Describe cambios de la pubertad",
+        "Respeta distintos ritmos de desarrollo",
+        "Relaciona cambios físicos y afectivos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} conversar en casa sobre los cambios de la pubertad con tranquilidad?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.04"
+      ]
+    },
+    {
+      "id": "or4_autocuidado",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Autocuidado y conductas protectoras",
+      "description": "Identificar y practicar en forma autónoma conductas protectoras y de autocuidado en relación a: rutinas de higiene; actividades de descanso, recreación y actividad física; hábitos de alimentación; resguardo del cuerpo y la intimidad; la entrega de información personal…",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Cuida su cuerpo y su intimidad",
+        "No entrega datos personales a desconocidos",
+        "Sabe a qué adulto de confianza acudir"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} a qué adulto de confianza recurrir si algo lo incomoda o le da miedo?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.05"
+      ]
+    },
+    {
+      "id": "or4_convivencia",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Solidaridad, respeto y buen trato",
+      "description": "Manifestar actitudes de solidaridad y respeto, que favorezcan la convivencia",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Usa formas de buen trato",
+        "Actúa con empatía",
+        "Rechaza la violencia y la discriminación"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} si ve que alguien es excluido o maltratado?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.06"
+      ]
+    },
+    {
+      "id": "or4_conflictos",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Resolver conflictos",
+      "description": "Resolver conflictos entre pares en forma guiada y aplicando estrategias diversas de resolución de problemas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Escucha al otro",
+        "Describe lo que siente el otro",
+        "Busca acuerdos"
+      ],
+      "assessmentPrompt": "Si {{name}} pelea con un amigo, ¿puede proponer una forma de arreglarlo?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.07"
+      ]
+    },
+    {
+      "id": "or4_participacion",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Participación y pertenencia",
+      "name": "Participar en la comunidad",
+      "description": "Participar en forma guiada en la comunidad escolar y en la organización del curso",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Participa en su curso y familia",
+        "Asume responsabilidades",
+        "Toma decisiones de forma democrática"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en tareas de la casa o del curso de forma responsable?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.08"
+      ]
+    },
+    {
+      "id": "or4_habitos_estudio",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Trabajo escolar",
+      "name": "Hábitos de estudio",
+      "description": "Manifestar hábitos y actitudes de esfuerzo e interés que favorezcan el aprendizaje",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Organiza sus útiles y su tiempo",
+        "Cumple con sus trabajos",
+        "Pregunta cuando no entiende"
+      ],
+      "assessmentPrompt": "¿Organiza {{name}} su mochila y sus tareas sin ayuda?",
+      "standards": [
+        "cl-bases-2012:OR04.OA.09"
+      ]
+    },
+    {
+      "id": "or5_autoconocimiento",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Conocerse y valorarse",
+      "description": "Demostrar una valoración positiva de sí mismo reconociendo habilidades, fortalezas y aspectos que requiera superar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Describe sus características",
+        "Reconoce fortalezas",
+        "Se propone mejorar algo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir tres cosas que hace bien y una que quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.01"
+      ]
+    },
+    {
+      "id": "or5_emociones",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Reconocer y manejar emociones",
+      "description": "Distinguir y describir emociones y reconocer y practicar formas apropiadas de expresarlas, considerando el posible impacto en sí mismo y en otros",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Nombra emociones",
+        "Reconoce emociones en otros",
+        "Usa estrategias para calmarse"
+      ],
+      "assessmentPrompt": "Cuando {{name}} siente rabia, ¿puede nombrar la emoción y usar alguna forma de calmarse?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.02"
+      ]
+    },
+    {
+      "id": "or5_pubertad",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Desarrollo afectivo y pubertad",
+      "description": "Reconocer y valorar el proceso de desarrollo afectivo y sexual, que aprecia en sí mismo y en los demás, describiendo los cambios físicos, afectivos y sociales que ocurren en la pubertad, considerando la manifestación de estos en las motivaciones, formas de relacionarse y expresar afecto a los demás",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Describe cambios de la pubertad",
+        "Respeta distintos ritmos de desarrollo",
+        "Relaciona cambios físicos y afectivos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} conversar en casa sobre los cambios de la pubertad con tranquilidad?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.03"
+      ]
+    },
+    {
+      "id": "or5_autocuidado",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Autocuidado y conductas protectoras",
+      "description": "Practicar en forma autónoma conductas protectoras y de autocuidado",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Cuida su cuerpo y su intimidad",
+        "No entrega datos personales a desconocidos",
+        "Sabe a qué adulto de confianza acudir"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} a qué adulto de confianza recurrir si algo lo incomoda o le da miedo?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.04"
+      ]
+    },
+    {
+      "id": "or5_prevencion_drogas",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Prevención del consumo de drogas",
+      "description": "Reconocer y describir causas y consecuencias del consumo de drogas (por ejemplo, tabaco, alcohol, marihuana), identificar factores que lo previenen y proponer estrategias para enfrentarlo, como mantener hábitos de vida saludable y aprender a manejar el stress",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Describe causas y consecuencias",
+        "Identifica factores protectores",
+        "Propone estrategias para enfrentarlo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué haría si alguien le ofrece cigarros, alcohol u otra droga?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.05"
+      ]
+    },
+    {
+      "id": "or5_convivencia",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Solidaridad, respeto y buen trato",
+      "description": "Manifestar actitudes de solidaridad y respeto, que favorezcan la convivencia",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Usa formas de buen trato",
+        "Actúa con empatía",
+        "Rechaza la violencia y la discriminación"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} si ve que alguien es excluido o maltratado?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.06"
+      ]
+    },
+    {
+      "id": "or5_conflictos",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Resolver conflictos",
+      "description": "Resolver conflictos de convivencia en forma autónoma, seleccionando y aplicando diversas estrategias de resolución de problemas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Escucha al otro",
+        "Describe lo que siente el otro",
+        "Busca acuerdos"
+      ],
+      "assessmentPrompt": "Si {{name}} pelea con un amigo, ¿puede proponer una forma de arreglarlo?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.07"
+      ]
+    },
+    {
+      "id": "or5_participacion",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Participación y pertenencia",
+      "name": "Participar en la comunidad",
+      "description": "Participar activa y colaborativamente en la comunidad escolar y en la organización del curso",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Participa en su curso y familia",
+        "Asume responsabilidades",
+        "Toma decisiones de forma democrática"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en tareas de la casa o del curso de forma responsable?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.08"
+      ]
+    },
+    {
+      "id": "or5_habitos_estudio",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Trabajo escolar",
+      "name": "Hábitos de estudio",
+      "description": "Practicar en forma autónoma y perseverante, hábitos y actitudes orientadas a favorecer el aprendizaje y a desarrollar sus intereses",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Organiza sus útiles y su tiempo",
+        "Cumple con sus trabajos",
+        "Pregunta cuando no entiende"
+      ],
+      "assessmentPrompt": "¿Organiza {{name}} su mochila y sus tareas sin ayuda?",
+      "standards": [
+        "cl-bases-2012:OR05.OA.09"
+      ]
+    },
+    {
+      "id": "or6_autoconocimiento",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Conocerse y valorarse",
+      "description": "Demostrar una valoración positiva de sí mismo reconociendo habilidades, fortalezas y aspectos que requiera superar",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe sus características",
+        "Reconoce fortalezas",
+        "Se propone mejorar algo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir tres cosas que hace bien y una que quiere mejorar?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.01"
+      ]
+    },
+    {
+      "id": "or6_emociones",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Reconocer y manejar emociones",
+      "description": "Distinguir y describir emociones y reconocer y practicar formas apropiadas de expresarlas, considerando el posible impacto en sí mismo y en otros",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Nombra emociones",
+        "Reconoce emociones en otros",
+        "Usa estrategias para calmarse"
+      ],
+      "assessmentPrompt": "Cuando {{name}} siente rabia, ¿puede nombrar la emoción y usar alguna forma de calmarse?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.02"
+      ]
+    },
+    {
+      "id": "or6_pubertad",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Desarrollo afectivo y pubertad",
+      "description": "Reconocer y valorar el proceso de desarrollo afectivo y sexual, que aprecia en sí mismo y en los demás, describiendo los cambios físicos, afectivos y sociales que ocurren en la pubertad, considerando la manifestación de estos en las motivaciones, formas de relacionarse y expresar afecto a los demás",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe cambios de la pubertad",
+        "Respeta distintos ritmos de desarrollo",
+        "Relaciona cambios físicos y afectivos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} conversar en casa sobre los cambios de la pubertad con tranquilidad?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.03"
+      ]
+    },
+    {
+      "id": "or6_autocuidado",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Autocuidado y conductas protectoras",
+      "description": "Practicar en forma autónoma conductas protectoras y de autocuidado",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Cuida su cuerpo y su intimidad",
+        "No entrega datos personales a desconocidos",
+        "Sabe a qué adulto de confianza acudir"
+      ],
+      "assessmentPrompt": "¿Sabe {{name}} a qué adulto de confianza recurrir si algo lo incomoda o le da miedo?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.04"
+      ]
+    },
+    {
+      "id": "or6_prevencion_drogas",
+      "type": "CONCEPTUAL",
+      "subject": "Orientación",
+      "domain": "Crecimiento personal",
+      "name": "Prevención del consumo de drogas",
+      "description": "Reconocer y describir causas y consecuencias del consumo de drogas (por ejemplo, tabaco, alcohol, marihuana), identificar factores que lo previenen y proponer estrategias para enfrentarlo, como mantener hábitos de vida saludable y aprender a manejar el stress",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Describe causas y consecuencias",
+        "Identifica factores protectores",
+        "Propone estrategias para enfrentarlo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué haría si alguien le ofrece cigarros, alcohol u otra droga?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.05"
+      ]
+    },
+    {
+      "id": "or6_convivencia",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Solidaridad, respeto y buen trato",
+      "description": "Manifestar actitudes de solidaridad y respeto, que favorezcan la convivencia",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Usa formas de buen trato",
+        "Actúa con empatía",
+        "Rechaza la violencia y la discriminación"
+      ],
+      "assessmentPrompt": "¿Cómo reacciona {{name}} si ve que alguien es excluido o maltratado?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.06"
+      ]
+    },
+    {
+      "id": "or6_conflictos",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Relaciones interpersonales",
+      "name": "Resolver conflictos",
+      "description": "Resolver conflictos de convivencia en forma autónoma, seleccionando y aplicando diversas estrategias de resolución de problemas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Escucha al otro",
+        "Describe lo que siente el otro",
+        "Busca acuerdos"
+      ],
+      "assessmentPrompt": "Si {{name}} pelea con un amigo, ¿puede proponer una forma de arreglarlo?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.07"
+      ]
+    },
+    {
+      "id": "or6_participacion",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Participación y pertenencia",
+      "name": "Participar en la comunidad",
+      "description": "Participar activa y colaborativamente en la comunidad escolar y en la organización del curso",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Participa en su curso y familia",
+        "Asume responsabilidades",
+        "Toma decisiones de forma democrática"
+      ],
+      "assessmentPrompt": "¿Participa {{name}} en tareas de la casa o del curso de forma responsable?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.08"
+      ]
+    },
+    {
+      "id": "or6_habitos_estudio",
+      "type": "PROCEDURAL",
+      "subject": "Orientación",
+      "domain": "Trabajo escolar",
+      "name": "Hábitos de estudio",
+      "description": "Practicar en forma autónoma y perseverante, hábitos y actitudes orientadas a favorecer el aprendizaje y a desarrollar sus intereses",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Organiza sus útiles y su tiempo",
+        "Cumple con sus trabajos",
+        "Pregunta cuando no entiende"
+      ],
+      "assessmentPrompt": "¿Organiza {{name}} su mochila y sus tareas sin ayuda?",
+      "standards": [
+        "cl-bases-2012:OR06.OA.09"
       ]
     }
   ]

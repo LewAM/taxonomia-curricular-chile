@@ -1,10 +1,7 @@
 import _lib, json, re, os
 std = json.load(open(os.path.join(_lib.ROOT, 'data', 'curriculum-standards.json')))
 OA = {t['key'].split(':')[1]: t['data']['description'] for t in std['curricula'][0]['topics']}
-def core(text):
-    """El OA sin la lista de ejemplos: hasta ', por ejemplo', ', como' o ':'."""
-    s = re.split(r',? (?:por ejemplo|como:|como (?=[a-záéíóú]+(?:r|ndo)\b))|:', text)[0].strip().rstrip('.,;')
-    return s
+from te_or_core import core
 SLOTS = [  # (slug, tipo, nombre, evidencias, pregunta)
  ('habilidades_motrices', 'P', 'Habilidades motrices básicas', ['Corre, salta y lanza con control', 'Mantiene el equilibrio', 'Combina habilidades en juegos'], '¿Puede {{name}} saltar, lanzar y atrapar una pelota con buen control en la plaza?'),
  ('juegos_estrategia', 'P', 'Ubicación espacial y estrategias de juego', ['Se ubica bien en el espacio de juego', 'Sigue y propone estrategias', 'Ajusta sus movimientos a otros'], 'En un juego en grupo, ¿se ubica {{name}} bien en el espacio y entiende la estrategia del equipo?'),

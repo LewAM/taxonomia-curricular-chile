@@ -279,7 +279,7 @@ let activeEje=null,selected=null,qaMode=false;
 function applyVisual(){
   TOPICS.forEach(t=>{
     const n=nodes[t.id];
-    const dimEje=activeEje&&t.subject!==activeEje;n.mesh.visible=!dimEje;
+    const dimEje=activeEje&&t.subject!==activeEje;n.mesh.visible=!dimEje;n.glow.visible=!!activeEje||t.id===selected;
     let dimSel=false;
     if(selected){
       const rel=t.id===selected
@@ -421,6 +421,7 @@ function loop(){
     s.el.style.opacity=tmpV.z>1?0:.8;
   });
   edgeObjs.forEach(({e,line})=>{
+    if(!line.visible)return;
     const a=nodes[e.p].mesh.position,b=nodes[e.t].mesh.position;
     const arr=line.geometry.attributes.position.array;
     arr[0]=a.x;arr[1]=a.y;arr[2]=a.z;arr[3]=b.x;arr[4]=b.y;arr[5]=b.z;
