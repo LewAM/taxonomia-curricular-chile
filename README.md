@@ -16,7 +16,7 @@ oficiales (extraídos verbatim del PDF del Mineduc) tienen al menos un micro-tem
 | Lenguaje y Comunicación | 178 | 155 |
 | Matemática | 146 | 182 |
 | Ciencias Naturales | 88 | 88 |
-| Historia. Geografía y Ciencias Sociales | 113 | 113 |
+| Historia, Geografía y Ciencias Sociales | 113 | 113 |
 | Inglés | 32 | 30 |
 | Artes Visuales | 30 | 30 |
 | Música | 46 | 46 |
@@ -25,7 +25,7 @@ oficiales (extraídos verbatim del PDF del Mineduc) tienen al menos un micro-tem
 | Orientación | 51 | 51 |
 | **Total** | **791** | **802** |
 
-**1,154 conexiones de prerrequisito**, de ellas 655 entre cursos y 51 entre asignaturas.
+**1.154 conexiones de prerrequisito**, de ellas 655 entre cursos y 51 entre asignaturas.
 
 Todo el contenido derivado (micro-temas, evidencias, preguntas y conexiones) es
 **borrador**: preparado con IA desde el texto oficial, sin revisión docente todavía.
