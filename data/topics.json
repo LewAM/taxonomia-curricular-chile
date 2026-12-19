@@ -1,6 +1,6 @@
 {
   "version": "pilot-v0.1",
-  "topicCount": 64,
+  "topicCount": 182,
   "topics": [
     {
       "id": "ma1_conteo_1en1_20",
@@ -1218,6 +1218,2248 @@
       "assessmentPrompt": "Si en un pictograma cada pelota vale 5 niños, ¿puede {{name}} decir cuántos niños hay en una fila con 4 pelotas?",
       "standards": [
         "cl-bases-2012:MA02.OA.22"
+      ]
+    },
+    {
+      "id": "ma3_conteo_saltos_1000",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Conteo a saltos hasta 1.000",
+      "description": "Contar de 5 en 5, de 10 en 10 y de 100 en 100 desde cualquier número hasta 1.000, y de 3 en 3 y de 4 en 4 desde un múltiplo",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Cuenta de 100 en 100 desde 250 hasta 950",
+        "Cuenta de 3 en 3 desde 12 sin saltarse números",
+        "Cuenta hacia atrás de 10 en 10 cruzando una centena"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar de 5 en 5 desde 435 hasta 480, y de 4 en 4 desde 8 hasta 40?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.01"
+      ]
+    },
+    {
+      "id": "ma3_lectura_1000",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Lectura y representación hasta 1.000",
+      "description": "Leer y escribir números hasta 1.000 y representarlos con material (bloques, monedas), dibujos y cifras",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Lee en voz alta 607 y 670 sin confundirlos",
+        "Representa 348 con bloques de centenas, decenas y unidades",
+        "Escribe con cifras un número dictado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer el número 905 en voz alta y mostrarlo con monedas de $100, $10 y $1?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.02"
+      ]
+    },
+    {
+      "id": "ma3_valor_posicional_1000",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Unidades, decenas y centenas",
+      "description": "Comprender que en un número de tres cifras cada posición vale diez veces la anterior: 452 son 4 centenas, 5 decenas y 2 unidades",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Dice cuánto vale cada cifra en 452",
+        "Representa 300 + 40 + 6 como un solo número",
+        "Explica por qué 10 decenas forman una centena"
+      ],
+      "assessmentPrompt": "Si le muestras a {{name}} el número 382, ¿puede decir cuánto vale el 8 y por qué?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.05"
+      ]
+    },
+    {
+      "id": "ma3_orden_1000",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Comparar y ordenar hasta 1.000",
+      "description": "Comparar y ordenar números hasta 1.000 usando la tabla posicional y ubicándolos en la recta numérica",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ordena 509, 590 y 95 de menor a mayor",
+        "Ubica 750 aproximadamente en una recta del 0 al 1.000",
+        "Explica cuál es mayor mirando primero las centenas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir cuál es mayor entre 689 y 698, y explicar cómo lo supo?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.03"
+      ]
+    },
+    {
+      "id": "ma3_calculo_mental_100",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Cálculo mental hasta 100",
+      "description": "Sumar y restar mentalmente hasta 100 con estrategias: descomponer, completar la decena, usar dobles, sumar en vez de restar y agrupar sumandos convenientemente",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Calcula 38 + 27 descomponiendo en decenas y unidades",
+        "Resuelve 62 − 58 sumando desde 58",
+        "Agrupa 15 + 23 + 5 como 20 + 23"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular de memoria 47 + 38 y contarte cómo lo hizo?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.04"
+      ]
+    },
+    {
+      "id": "ma3_algoritmo_reserva",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Algoritmos de adición y sustracción con reserva",
+      "description": "Sumar hasta cuatro sumandos y restar números hasta 1.000 con el algoritmo vertical, con y sin reserva (canje)",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Suma 368 + 457 en columna llevando correctamente",
+        "Resta 503 − 268 canjeando una centena",
+        "Revisa una resta sumando el resultado y el sustraendo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} resolver 425 − 187 en columna y explicar qué hace cuando “le falta” para restar?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.06"
+      ]
+    },
+    {
+      "id": "ma3_problemas_combinados",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Problemas de suma y resta hasta 1.000",
+      "description": "Crear y resolver problemas de adición y sustracción hasta 1.000, también con las dos operaciones combinadas, usando material, dibujos y símbolos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Resuelve un problema que requiere sumar y luego restar",
+        "Inventa un problema a partir de una operación dada",
+        "Explica su estrategia con un dibujo o esquema"
+      ],
+      "assessmentPrompt": "Si un curso tiene $850, compra un balón de $390 y recibe $120 de donación, ¿puede {{name}} calcular cuánto les queda?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.06"
+      ]
+    },
+    {
+      "id": "ma3_familia_operaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Familia de operaciones hasta 1.000",
+      "description": "Usar la relación entre adición y sustracción para encontrar términos desconocidos y comprobar resultados con números hasta 1.000",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Escribe las cuatro operaciones de la familia 250, 380, 630",
+        "Usa una suma para comprobar una resta",
+        "Encuentra el número que falta en __ + 245 = 600"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar qué número sumado a 250 da 600, y comprobarlo con una resta?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.07"
+      ]
+    },
+    {
+      "id": "ma3_distributividad",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Construir tablas con la distributividad",
+      "description": "Construir tablas nuevas a partir de las conocidas separando un factor: 7 · 6 es 5 · 6 más 2 · 6",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Calcula 6 · 8 como 5 · 8 + 8",
+        "Explica con un dibujo de filas por qué funciona",
+        "Usa la tabla del 2 y del 5 para obtener la del 7"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular 7 por 6 usando lo que sabe de 5 por 6 y 2 por 6?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.08"
+      ]
+    },
+    {
+      "id": "ma3_tablas_10",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Tablas de multiplicar hasta el 10",
+      "description": "Recordar los productos de las tablas hasta 10 · 10 sin calcular y usarlos para resolver problemas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Responde productos salteados de las tablas en pocos segundos",
+        "Representa una multiplicación como suma de sumandos iguales o arreglo",
+        "Resuelve problemas de grupos iguales"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir rápido cuánto es 8 por 7, 6 por 9 y 4 por 8?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.08"
+      ]
+    },
+    {
+      "id": "ma3_division_reparto",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "La división como reparto y agrupación",
+      "description": "Comprender la división como repartir en partes iguales o formar grupos iguales, y como resta repetida, con material y dibujos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Reparte 24 fichas en 4 grupos iguales y dice cuántas hay en cada uno",
+        "Forma grupos de 6 con 30 objetos y cuenta los grupos",
+        "Muestra 20 : 5 restando 5 varias veces"
+      ],
+      "assessmentPrompt": "Si hay 18 galletas para 3 niños, ¿puede {{name}} repartirlas en partes iguales y decir cuántas le tocan a cada uno?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.09"
+      ]
+    },
+    {
+      "id": "ma3_division_inversa",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "División y multiplicación como operaciones inversas",
+      "description": "Usar las tablas para dividir: si 6 · 7 = 42, entonces 42 : 7 = 6, y crear y resolver problemas de división",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Escribe la división que corresponde a una multiplicación",
+        "Resuelve 56 : 8 pensando en la tabla del 8",
+        "Inventa un problema de reparto y lo resuelve"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cómo saber cuánto es 35 dividido por 5 usando la tabla del 5?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.09"
+      ]
+    },
+    {
+      "id": "ma3_problemas_dinero",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Problemas con dinero y las cuatro operaciones",
+      "description": "Resolver problemas rutinarios de la vida diaria con dinero que requieren una de las cuatro operaciones",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Elige la operación adecuada para cada problema",
+        "Calcula el vuelto de una compra",
+        "Calcula el precio de varias unidades iguales"
+      ],
+      "assessmentPrompt": "Si 4 helados cuestan $600 cada uno, ¿puede {{name}} calcular cuánto se paga y cuánto vuelto dan con $3.000?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.10"
+      ]
+    },
+    {
+      "id": "ma3_fraccion_parte_todo",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "La fracción como parte de un todo",
+      "description": "Comprender que una fracción como 1/4, 1/3, 1/2, 2/3 o 3/4 representa partes iguales de un todo, y reconocer situaciones donde se usan",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Divide una figura en cuartos iguales y pinta 3/4",
+        "Explica por qué partes desiguales no son cuartos",
+        "Nombra situaciones cotidianas con medios y cuartos"
+      ],
+      "assessmentPrompt": "Si partes una pizza en 4 partes iguales y te comes 3, ¿puede {{name}} decir qué fracción comiste?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.11"
+      ]
+    },
+    {
+      "id": "ma3_comparar_fracciones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Comparar fracciones de un mismo todo",
+      "description": "Comparar fracciones de un mismo todo y de igual denominador (2/3 y 1/3; 3/4 y 1/4) con material y dibujos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Indica cuál es mayor entre 1/4 y 3/4 de una misma barra",
+        "Explica que con igual denominador gana el numerador mayor",
+        "Representa ambas fracciones para comprobar"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir si es más 2/3 o 1/3 de una misma barra de chocolate, y explicar por qué?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.11"
+      ]
+    },
+    {
+      "id": "ma3_patrones_tabla100",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Patrones numéricos en la tabla del 100",
+      "description": "Generar, describir y registrar patrones numéricos en la tabla del 100, como los múltiplos de 3 o las diagonales",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Pinta los múltiplos de 4 y describe el dibujo que forman",
+        "Explica la regla de un patrón en una columna",
+        "Predice el siguiente número del patrón"
+      ],
+      "assessmentPrompt": "En una tabla del 1 al 100, ¿puede {{name}} pintar los números de 3 en 3 y describir el dibujo que aparece?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.12"
+      ]
+    },
+    {
+      "id": "ma3_ecuaciones_un_paso",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Ecuaciones de un paso",
+      "description": "Resolver igualdades con un número desconocido representado por un símbolo, en sumas y restas hasta 100: ■ + 25 = 60",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Encuentra el valor de ■ en ■ + 18 = 45",
+        "Comprueba su respuesta reemplazando el símbolo",
+        "Representa la ecuación con una balanza o dibujo"
+      ],
+      "assessmentPrompt": "Si ▲ + 30 = 75, ¿puede {{name}} decir cuánto vale el triángulo y cómo lo comprueba?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.13"
+      ]
+    },
+    {
+      "id": "ma3_cuadricula",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Ubicación en mapas y cuadrículas",
+      "description": "Describir la ubicación de un objeto en un mapa simple o una cuadrícula, usando filas, columnas y direcciones",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Indica la casilla de un objeto en una cuadrícula",
+        "Da instrucciones para llegar de un punto a otro en un plano",
+        "Ubica un lugar en un mapa simple del barrio"
+      ],
+      "assessmentPrompt": "En un plano simple de la casa o el barrio, ¿puede {{name}} explicar cómo llegar desde la puerta hasta su pieza?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.14"
+      ]
+    },
+    {
+      "id": "ma3_caras_aristas_vertices",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Caras, aristas y vértices",
+      "description": "Describir cubos, paralelepípedos, esferas, conos, cilindros y pirámides según la forma de sus caras y el número de aristas y vértices",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Cuenta caras, aristas y vértices de un cubo",
+        "Nombra la forma de las caras de una pirámide",
+        "Distingue un cilindro de un cono por sus caras"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} contar cuántas caras, aristas y vértices tiene una caja de fósforos?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.16"
+      ]
+    },
+    {
+      "id": "ma3_redes_3d",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Redes de figuras 3D",
+      "description": "Relacionar figuras 3D con sus redes (plantillas): armar un cuerpo desde una red y desplegarlo",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Arma un cubo a partir de una red de papel",
+        "Despliega una caja y reconoce sus caras",
+        "Identifica qué red forma un cubo y cuál no"
+      ],
+      "assessmentPrompt": "Si desarmas una caja de té, ¿puede {{name}} decir qué figuras forman la plantilla y volver a armarla?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.15"
+      ]
+    },
+    {
+      "id": "ma3_transformaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Traslaciones, reflexiones y rotaciones",
+      "description": "Reconocer en el entorno figuras 2D que han sido trasladadas, reflejadas o rotadas",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Identifica un reflejo en un diseño o una baldosa",
+        "Distingue una traslación de una rotación",
+        "Encuentra ejemplos en mosaicos o tejidos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar en la casa un dibujo o una baldosa que se repite girada o como en un espejo?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.17"
+      ]
+    },
+    {
+      "id": "ma3_angulos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Concepto de ángulo",
+      "description": "Reconocer ángulos en el entorno y estimar su medida usando como referentes los ángulos de 45° y 90°",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Identifica ángulos rectos en una puerta o un libro",
+        "Estima si un ángulo es mayor o menor que 90°",
+        "Usa una esquina de papel doblada para comparar con 45°"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar un ángulo recto en la casa y otro que sea más pequeño?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.18"
+      ]
+    },
+    {
+      "id": "ma3_lineas_tiempo",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Líneas de tiempo y calendarios",
+      "description": "Leer e interpretar líneas de tiempo y calendarios para ubicar y ordenar eventos y calcular cuánto tiempo pasa entre ellos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ubica eventos de su vida en una línea de tiempo",
+        "Calcula cuántos días faltan para una fecha",
+        "Interpreta un calendario mensual de actividades"
+      ],
+      "assessmentPrompt": "Con un calendario, ¿puede {{name}} decir cuántas semanas faltan para las vacaciones de invierno?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.19"
+      ]
+    },
+    {
+      "id": "ma3_reloj_analogo",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Hora en relojes análogos y digitales",
+      "description": "Leer y registrar la hora en horas, medias horas, cuartos de hora y minutos en relojes de agujas y digitales",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Lee 3:15 en un reloj de agujas como “tres y cuarto”",
+        "Dibuja las agujas para una hora dada",
+        "Relaciona la misma hora en reloj análogo y digital"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir qué hora marca un reloj de agujas cuando son las 8:45?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.20"
+      ]
+    },
+    {
+      "id": "ma3_perimetro",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Perímetro",
+      "description": "Comprender el perímetro como la longitud del contorno de una figura, medirlo en figuras del entorno y calcularlo en cuadrados y rectángulos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Mide el contorno de un cuaderno y suma los lados",
+        "Explica que el perímetro es el “borde” de la figura",
+        "Calcula el perímetro de un rectángulo de 5 cm por 3 cm"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular cuánta cinta se necesita para rodear el borde de un cuaderno?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.21"
+      ]
+    },
+    {
+      "id": "ma3_peso",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Medir el peso en gramos y kilogramos",
+      "description": "Comparar, estimar y medir el peso de objetos en gramos y kilogramos, sabiendo que 1 kg son 1.000 g y usando fracciones como 1/2 kg",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ordena tres objetos del más liviano al más pesado",
+        "Estima si un objeto pesa más o menos de 1 kg",
+        "Lee el peso en una balanza y lo registra"
+      ],
+      "assessmentPrompt": "En el supermercado o la feria, ¿puede {{name}} decir si un paquete de 500 g es más o menos que medio kilo?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.22"
+      ]
+    },
+    {
+      "id": "ma3_encuestas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Encuestas y gráficos de barra",
+      "description": "Realizar encuestas, clasificar y organizar los datos en tablas y mostrarlos en gráficos de barra",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Formula una pregunta de encuesta para su curso",
+        "Organiza las respuestas en una tabla de frecuencias",
+        "Construye el gráfico de barras y lo interpreta"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} preguntar a la familia su fruta favorita y mostrar los resultados en un gráfico de barras?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.23"
+      ]
+    },
+    {
+      "id": "ma3_rango_datos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Ordenar datos: menor, mayor y punto medio",
+      "description": "Registrar y ordenar los datos de juegos aleatorios con dados y monedas, encontrando el menor, el mayor y estimando el punto medio entre ambos",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Ordena de menor a mayor los resultados registrados",
+        "Identifica el dato menor y el mayor",
+        "Estima el valor que está a medio camino entre ambos"
+      ],
+      "assessmentPrompt": "Si al sumar dos dados salen 4, 9, 7, 3 y 11, ¿puede {{name}} ordenar los números y decir cuál está al medio entre el menor y el mayor?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.24"
+      ]
+    },
+    {
+      "id": "ma3_graficos_escala",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Pictogramas y gráficos de barra con escala",
+      "description": "Construir, leer e interpretar pictogramas y gráficos de barra con escala (cada cuadro vale 2, 5 o 10)",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Lee una barra que termina entre dos marcas de la escala",
+        "Elige una escala adecuada para sus datos",
+        "Compara categorías usando la escala"
+      ],
+      "assessmentPrompt": "En un gráfico de barras donde cada cuadrito vale 10, ¿puede {{name}} decir cuántos votos tiene una barra de 4 cuadritos y medio?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.25"
+      ]
+    },
+    {
+      "id": "ma3_diagrama_puntos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Diagramas de puntos",
+      "description": "Representar datos numéricos con diagramas de puntos sobre una recta, marcando un punto por cada dato",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "evidence": [
+        "Construye un diagrama de puntos con las edades del curso",
+        "Lee qué valor se repite más",
+        "Compara la forma de dos diagramas"
+      ],
+      "assessmentPrompt": "Si anotan cuántos hermanos tiene cada primo, ¿puede {{name}} hacer un diagrama de puntos y decir el número más común?",
+      "standards": [
+        "cl-bases-2012:MA03.OA.26"
+      ]
+    },
+    {
+      "id": "ma4_numeros_10000",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Números hasta 10.000",
+      "description": "Contar de 10, 100 y 1.000 en 1.000, leer, escribir, representar, comparar y ordenar números hasta 10.000 en la recta numérica y la tabla posicional",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Lee y escribe 7.045 correctamente",
+        "Ordena 4.390, 4.039 y 4.903",
+        "Cuenta de 1.000 en 1.000 desde 2.500"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer en voz alta el número 6.087 y decir si es mayor o menor que 6.800?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.01"
+      ]
+    },
+    {
+      "id": "ma4_valor_posicional_10000",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Valor posicional hasta la decena de mil",
+      "description": "Identificar el valor de cada dígito hasta la decena de mil y componer y descomponer números hasta 10.000 según su valor posicional",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Descompone 8.352 como 8.000 + 300 + 50 + 2",
+        "Dice cuánto vale el 4 en 4.910",
+        "Forma el número que tiene 6 unidades de mil, 0 centenas y 7 decenas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cuánto vale el 5 en 5.230 y en 2.530?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.01"
+      ]
+    },
+    {
+      "id": "ma4_calculo_mental_mult",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Cálculo mental de multiplicaciones y divisiones",
+      "description": "Calcular mentalmente productos hasta 10 · 10 y sus divisiones con estrategias como doblar y dividir por 2, el doble del doble y la descomposición",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Calcula 4 · 7 como el doble del doble de 7",
+        "Calcula 8 · 6 doblando 4 · 6",
+        "Resuelve 48 : 6 pensando en la multiplicación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular 4 por 9 usando el doble del doble, y contarte cómo lo pensó?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.02"
+      ]
+    },
+    {
+      "id": "ma4_suma_resta_estimacion",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Estimar y resolver problemas de suma y resta",
+      "description": "Sumar y restar hasta 1.000 con estrategias propias y algoritmos, estimar resultados redondeando y resolver problemas rutinarios y no rutinarios",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Estima 398 + 205 como 400 + 200",
+        "Usa la estimación para detectar un resultado imposible",
+        "Resuelve un problema no rutinario con varios pasos"
+      ],
+      "assessmentPrompt": "Antes de sumar 489 + 312, ¿puede {{name}} estimar el resultado y luego comprobar si se acercó?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.03"
+      ]
+    },
+    {
+      "id": "ma4_propiedades_0_1",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Propiedades del 0 y del 1",
+      "description": "Explicar y aplicar que cualquier número por 0 da 0, por 1 da el mismo número, y que dividido por 1 da el mismo número",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Explica por qué 0 · 357 = 0 con un ejemplo de grupos",
+        "Aplica las propiedades para calcular rápido",
+        "Justifica por qué 9 : 1 = 9"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué 245 multiplicado por 0 da 0?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.04"
+      ]
+    },
+    {
+      "id": "ma4_mult_distributiva",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Multiplicar descomponiendo un factor",
+      "description": "Multiplicar números de tres dígitos por un dígito descomponiendo el número grande según su valor posicional: 4 · 123 = 4 · 100 + 4 · 20 + 4 · 3",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Descompone 3 · 214 y calcula cada parte",
+        "Representa la multiplicación con un rectángulo dividido",
+        "Estima el producto antes de calcular"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular 3 por 125 separando el 125 en 100, 20 y 5?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.05"
+      ]
+    },
+    {
+      "id": "ma4_algoritmo_mult",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Algoritmo de la multiplicación",
+      "description": "Aplicar el algoritmo de la multiplicación de un número de tres dígitos por uno de un dígito y usarlo para resolver problemas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Multiplica 348 · 6 en columna con reserva",
+        "Compara su resultado con una estimación",
+        "Resuelve un problema de grupos iguales con números grandes"
+      ],
+      "assessmentPrompt": "Si un bus lleva 45 pasajeros y salen 6 buses, ¿puede {{name}} calcular cuántos pasajeros viajan en total?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.05"
+      ]
+    },
+    {
+      "id": "ma4_division_estrategias",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Estrategias para dividir",
+      "description": "Dividir números de dos dígitos por uno de un dígito usando la relación con la multiplicación, estimando el cociente y descomponiendo el dividendo",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Calcula 72 : 3 como 60 : 3 + 12 : 3",
+        "Estima entre qué decenas está el cociente",
+        "Comprueba la división con una multiplicación"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dividir 84 en 4 partes iguales separando el 84 en 80 y 4?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.06"
+      ]
+    },
+    {
+      "id": "ma4_algoritmo_division",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Algoritmo de la división",
+      "description": "Aplicar el algoritmo de la división con dividendos de dos dígitos y divisor de un dígito, incluyendo divisiones con resto",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Resuelve 95 : 4 con el algoritmo e indica el resto",
+        "Interpreta el resto en un problema",
+        "Comprueba: divisor · cociente + resto = dividendo"
+      ],
+      "assessmentPrompt": "Si hay 58 láminas para 5 amigos, ¿puede {{name}} decir cuántas le tocan a cada uno y cuántas sobran?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.06"
+      ]
+    },
+    {
+      "id": "ma4_problemas_dinero",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Problemas con dinero",
+      "description": "Resolver problemas rutinarios y no rutinarios de la vida diaria con dinero, eligiendo la operación adecuada",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Decide qué operación usar y lo explica",
+        "Resuelve problemas de varios pasos con compras",
+        "Revisa si la respuesta tiene sentido"
+      ],
+      "assessmentPrompt": "Con $5.000, ¿puede {{name}} decidir cuántos cuadernos de $1.200 alcanza a comprar y cuánto le sobra?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.07"
+      ]
+    },
+    {
+      "id": "ma4_fracciones_recta",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Fracciones de un todo, de un grupo y en la recta",
+      "description": "Comprender una fracción como parte de un todo, como parte de un grupo de objetos y como un punto en la recta numérica, con denominadores hasta 12 y 100",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Pinta 3/8 de una figura y 3/8 de un grupo de 16 fichas",
+        "Ubica 3/4 en una recta numérica entre 0 y 1",
+        "Describe situaciones donde se usan fracciones"
+      ],
+      "assessmentPrompt": "Si de 12 huevos se usan 3, ¿puede {{name}} decir qué fracción de los huevos se usó?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.08"
+      ]
+    },
+    {
+      "id": "ma4_fracciones_equivalentes",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Fracciones equivalentes",
+      "description": "Mostrar que una misma cantidad puede escribirse con fracciones diferentes, como 1/2 = 2/4 = 5/10, usando material y dibujos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Muestra con tiras que 1/2 y 4/8 cubren lo mismo",
+        "Encuentra otra fracción equivalente a 2/3",
+        "Explica la equivalencia con un dibujo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar con una hoja doblada que la mitad es lo mismo que dos cuartos?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.08"
+      ]
+    },
+    {
+      "id": "ma4_ordenar_fracciones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Comparar y ordenar fracciones",
+      "description": "Comparar y ordenar fracciones, como las fracciones unitarias 1/100, 1/8, 1/5, 1/4 y 1/2, con material concreto y pictórico",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Ordena 1/8, 1/2 y 1/4 y explica que más partes las hacen más pequeñas",
+        "Compara 3/5 y 3/8",
+        "Usa tiras de fracciones para comprobar"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué 1/8 de una torta es más chico que 1/4 de la misma torta?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.08"
+      ]
+    },
+    {
+      "id": "ma4_suma_fracciones",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Sumar y restar fracciones de igual denominador",
+      "description": "Sumar y restar fracciones con igual denominador con material y dibujos, en problemas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Calcula 2/8 + 3/8 con un dibujo",
+        "Explica que el denominador no cambia",
+        "Resuelve un problema de lo que queda de una pizza"
+      ],
+      "assessmentPrompt": "Si se comen 3/8 de una pizza al almuerzo y 2/8 en la once, ¿puede {{name}} decir qué fracción se comieron?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.09"
+      ]
+    },
+    {
+      "id": "ma4_numeros_mixtos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Fracciones propias y números mixtos",
+      "description": "Identificar, escribir y representar fracciones propias y números mixtos hasta 5, como 2 1/4, en problemas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Representa 2 1/2 con dibujos de enteros y partes",
+        "Distingue una fracción propia de un número mixto",
+        "Usa números mixtos en una receta"
+      ],
+      "assessmentPrompt": "Si una receta usa 1 taza y media de harina, ¿puede {{name}} escribirlo como número mixto y dibujarlo?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.10"
+      ]
+    },
+    {
+      "id": "ma4_decimales",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Décimos y centésimos",
+      "description": "Representar, comparar y ordenar números decimales hasta la centésima, relacionándolos con fracciones de denominador 10 y 100",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Representa 0,3 y 0,25 en una cuadrícula de 100",
+        "Ordena 0,5; 0,45 y 0,05",
+        "Relaciona 0,7 con 7/10"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cuál es mayor, 0,5 o 0,25, usando un dibujo o dinero?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.11"
+      ]
+    },
+    {
+      "id": "ma4_suma_decimales",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Sumar y restar decimales",
+      "description": "Sumar y restar decimales hasta la centésima alineando según el valor posicional, en problemas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Suma 2,35 + 1,4 alineando la coma",
+        "Resta medidas en metros con decimales",
+        "Estima el resultado antes de calcular"
+      ],
+      "assessmentPrompt": "Si una cinta mide 1,25 m y otra 0,8 m, ¿puede {{name}} calcular cuánto miden juntas?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.12"
+      ]
+    },
+    {
+      "id": "ma4_patrones_tablas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Patrones en tablas con una operación",
+      "description": "Identificar y describir patrones numéricos en tablas de entrada y salida que involucran una operación",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Completa una tabla donde la salida es la entrada por 3",
+        "Describe la regla con palabras",
+        "Predice un valor que no está en la tabla"
+      ],
+      "assessmentPrompt": "Si 1 entrada de cine cuesta $3.000, ¿puede {{name}} completar una tabla con el precio de 2, 3 y 4 entradas y decir la regla?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.13"
+      ]
+    },
+    {
+      "id": "ma4_ecuaciones_inecuaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Ecuaciones e inecuaciones de un paso",
+      "description": "Resolver ecuaciones e inecuaciones de un paso con sumas y restas hasta 100, comprobando con dibujos y usando la operación inversa",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Resuelve x + 25 = 70 y comprueba",
+        "Encuentra valores que cumplen x + 10 < 30",
+        "Explica la diferencia entre = y <"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar todos los números que sumados a 10 dan menos que 15?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.14"
+      ]
+    },
+    {
+      "id": "ma4_coordenadas_informales",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Coordenadas informales en mapas",
+      "description": "Describir la ubicación absoluta de un objeto en un mapa con coordenadas de letras y números (B4) y su ubicación relativa a otros objetos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Indica la casilla C3 en un mapa cuadriculado",
+        "Describe dónde está un lugar respecto de otro",
+        "Sigue indicaciones con coordenadas"
+      ],
+      "assessmentPrompt": "En un mapa con letras y números, ¿puede {{name}} decir en qué casilla está la plaza y qué hay al lado?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.15"
+      ]
+    },
+    {
+      "id": "ma4_vistas_3d",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Vistas de figuras 3D",
+      "description": "Determinar cómo se ve una figura 3D o una construcción de cubos desde el frente, desde el lado y desde arriba",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Dibuja la vista superior de una construcción de cubos",
+        "Identifica a qué vista corresponde un dibujo",
+        "Construye una figura a partir de sus vistas"
+      ],
+      "assessmentPrompt": "Con unos dados o cubos apilados, ¿puede {{name}} dibujar cómo se ve la construcción desde arriba?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.16"
+      ]
+    },
+    {
+      "id": "ma4_simetria",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Simetría",
+      "description": "Identificar y crear figuras simétricas en 2D, y dibujar una o más líneas de simetría",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Dobla una figura para encontrar su línea de simetría",
+        "Completa la mitad que falta de un dibujo simétrico",
+        "Encuentra figuras con más de una línea de simetría"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar una letra del abecedario que sea simétrica y mostrar su línea de simetría?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.17"
+      ]
+    },
+    {
+      "id": "ma4_transformar_figuras",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Trasladar, rotar y reflejar figuras",
+      "description": "Realizar traslaciones, rotaciones y reflexiones de figuras 2D en una cuadrícula",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Traslada una figura 3 cuadros a la derecha",
+        "Refleja una figura respecto de una línea",
+        "Rota una figura un cuarto de vuelta"
+      ],
+      "assessmentPrompt": "En papel cuadriculado, ¿puede {{name}} dibujar una figura y su reflejo como en un espejo?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.18"
+      ]
+    },
+    {
+      "id": "ma4_transportador",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Medir y construir ángulos con transportador",
+      "description": "Usar el transportador para medir, construir y comparar ángulos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Ubica correctamente el centro y la base del transportador",
+        "Construye un ángulo de 60°",
+        "Compara dos ángulos midiéndolos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} medir con un transportador el ángulo que forman las agujas del reloj a las 2:00?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.19"
+      ]
+    },
+    {
+      "id": "ma4_am_pm_24h",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "A.M., P.M. y formato de 24 horas",
+      "description": "Leer y registrar la hora en relojes de agujas y digitales usando a.m., p.m. y el formato de 24 horas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Escribe las 3 de la tarde como 15:00",
+        "Distingue 8:00 a.m. de 8:00 p.m.",
+        "Lee un horario de buses en formato 24 horas"
+      ],
+      "assessmentPrompt": "Si un bus sale a las 17:30, ¿puede {{name}} decir a qué hora de la tarde es?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.20"
+      ]
+    },
+    {
+      "id": "ma4_conversion_tiempo",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Convertir unidades de tiempo",
+      "description": "Convertir entre segundos y minutos, minutos y horas, días y meses, y meses y años para resolver problemas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Dice cuántos minutos hay en 2 horas y media",
+        "Calcula cuántos meses hay en 3 años",
+        "Resuelve problemas de duración"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular cuántos minutos dura una película de 2 horas y cuarto?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.21"
+      ]
+    },
+    {
+      "id": "ma4_conversion_m_cm",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Medir y convertir metros y centímetros",
+      "description": "Medir longitudes en metros y centímetros y transformar entre ambas unidades en problemas",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Expresa 2 m 35 cm como 235 cm",
+        "Convierte 450 cm a metros",
+        "Elige la unidad adecuada para medir"
+      ],
+      "assessmentPrompt": "Si una cama mide 190 cm, ¿puede {{name}} decir cuántos metros y centímetros son?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.22"
+      ]
+    },
+    {
+      "id": "ma4_area",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Concepto de área",
+      "description": "Comprender que el área mide la superficie cubierta y se mide en unidades cuadradas, eligiendo entre cm² y m² según el objeto",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Cubre una figura con cuadrados y cuenta",
+        "Explica la diferencia entre área y perímetro",
+        "Elige m² para el piso y cm² para una hoja"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar la diferencia entre medir el borde de una mesa y medir cuánto espacio ocupa su cubierta?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.23"
+      ]
+    },
+    {
+      "id": "ma4_area_rectangulos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Área de rectángulos y cuadrados",
+      "description": "Determinar el área de rectángulos y cuadrados en cm² y m², y construir rectángulos distintos que tengan la misma área",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Calcula el área de un rectángulo de 6 cm por 4 cm",
+        "Dibuja dos rectángulos diferentes de 12 cm²",
+        "Calcula el área de una pieza en m²"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar dos rectángulos distintos que tengan 12 cuadritos cada uno?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.23"
+      ]
+    },
+    {
+      "id": "ma4_volumen",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Concepto de volumen",
+      "description": "Comprender el volumen como el espacio que ocupa un cuerpo, medirlo con unidades no estandarizadas y en cubos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Construye un cuerpo con cubos y cuenta su volumen",
+        "Compara el volumen de dos cajas llenándolas",
+        "Explica por qué se usan cubos para medir volumen"
+      ],
+      "assessmentPrompt": "Si llenas una caja con dados, ¿puede {{name}} decir cuántos caben y qué significa ese número?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.24"
+      ]
+    },
+    {
+      "id": "ma4_muestras",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Encuestas y muestras aleatorias",
+      "description": "Realizar encuestas, analizar los datos y compararlos con los de muestras aleatorias, usando tablas y gráficos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Encuesta a su curso y a una muestra al azar del colegio",
+        "Compara los resultados de ambos grupos",
+        "Explica por qué pueden ser distintos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué preguntar solo a sus amigos podría dar resultados distintos que preguntar al azar?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.25"
+      ]
+    },
+    {
+      "id": "ma4_experimentos_aleatorios",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Experimentos aleatorios",
+      "description": "Realizar experimentos aleatorios como lanzar dados o sacar fichas de una bolsa, tabular los resultados y representarlos en gráficos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Registra 30 lanzamientos de un dado en una tabla",
+        "Grafica los resultados",
+        "Describe qué resultado salió más y si era esperable"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} sacar fichas de colores de una bolsa 20 veces, anotar cada color y hacer un gráfico?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.26"
+      ]
+    },
+    {
+      "id": "ma4_conclusiones_graficos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Sacar conclusiones de gráficos",
+      "description": "Leer e interpretar pictogramas y gráficos de barra con escala, y comunicar conclusiones basadas en los datos",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "evidence": [
+        "Responde preguntas que requieren comparar barras",
+        "Escribe una conclusión a partir de un gráfico",
+        "Detecta una conclusión que no se apoya en los datos"
+      ],
+      "assessmentPrompt": "Mirando un gráfico del diario o de una revista, ¿puede {{name}} decir una conclusión que se pueda sacar de él?",
+      "standards": [
+        "cl-bases-2012:MA04.OA.27"
+      ]
+    },
+    {
+      "id": "ma5_grandes_numeros",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Números hasta 1.000 millones",
+      "description": "Leer, escribir, comparar y ordenar números naturales de más de 6 dígitos y menores que 1.000 millones, con ejemplos reales como poblaciones o distancias",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Lee 12.450.000 en voz alta",
+        "Ordena las poblaciones de tres regiones",
+        "Da un ejemplo real de un número en millones"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} leer en voz alta la población de Chile (unos 20 millones) escrita con cifras?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.01"
+      ]
+    },
+    {
+      "id": "ma5_valor_posicional_millones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Valor posicional hasta los millones",
+      "description": "Identificar el valor de cada dígito hasta las centenas de millón, componer y descomponer en forma estándar y expandida, y aproximar cantidades",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Escribe 3.405.200 en forma expandida",
+        "Dice cuánto vale el 7 en 70.000.000",
+        "Aproxima 4.837.000 a la unidad de millón"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar cuánto vale el 4 en 4.500.000 y redondear ese número al millón?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.01"
+      ]
+    },
+    {
+      "id": "ma5_calculo_mental_mult",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Cálculo mental con propiedades",
+      "description": "Multiplicar mentalmente agregando ceros al multiplicar por múltiplos de 10, doblando y dividiendo por 2, y usando las propiedades conmutativa, asociativa y distributiva",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Calcula 25 · 40 como 100 · 10",
+        "Calcula 16 · 5 como 8 · 10",
+        "Reordena 4 · 7 · 25 para calcular más fácil"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular 30 por 400 de memoria y explicar qué hace con los ceros?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.02"
+      ]
+    },
+    {
+      "id": "ma5_mult_2x2",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Multiplicar números de dos dígitos",
+      "description": "Multiplicar números de dos dígitos por números de dos dígitos estimando, con cálculo mental y con el algoritmo, en problemas rutinarios y no rutinarios",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Calcula 34 · 27 con el algoritmo",
+        "Estima el producto redondeando",
+        "Resuelve un problema de filas y columnas"
+      ],
+      "assessmentPrompt": "Si un auditorio tiene 24 filas de 18 asientos, ¿puede {{name}} calcular cuántos asientos hay?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.03"
+      ]
+    },
+    {
+      "id": "ma5_division_3x1",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Dividir números de tres dígitos",
+      "description": "Dividir números de tres dígitos por uno de un dígito, interpretando el resto según el contexto del problema",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Calcula 745 : 6 e indica el resto",
+        "Decide si el resto se descarta o obliga a agregar uno más",
+        "Resuelve problemas de reparto con números grandes"
+      ],
+      "assessmentPrompt": "Si 125 personas van de paseo en autos de 4 asientos, ¿puede {{name}} decir cuántos autos se necesitan?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.04"
+      ]
+    },
+    {
+      "id": "ma5_orden_operaciones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Orden de las operaciones",
+      "description": "Calcular expresiones con las cuatro operaciones respetando los paréntesis y la prioridad de la multiplicación y la división",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Calcula 5 + 3 · 4 como 17 y no 32",
+        "Usa paréntesis para cambiar el resultado",
+        "Explica la regla de prioridad"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular 20 − 4 · 3 y explicar qué operación hizo primero?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.05"
+      ]
+    },
+    {
+      "id": "ma5_problemas_cuatro_ops",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Problemas con las cuatro operaciones",
+      "description": "Resolver problemas rutinarios y no rutinarios que combinan las cuatro operaciones, incluido dinero, usando la calculadora con números mayores que 10.000",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Planifica los pasos de un problema de varias operaciones",
+        "Usa la calculadora y revisa si el resultado es razonable",
+        "Explica su solución"
+      ],
+      "assessmentPrompt": "Si una familia gasta $45.000 a la semana en comida, ¿puede {{name}} calcular con calculadora cuánto gasta en un año?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.06"
+      ]
+    },
+    {
+      "id": "ma5_equivalentes_simplificar",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Amplificar y simplificar fracciones",
+      "description": "Crear grupos de fracciones equivalentes amplificando o simplificando, con material, dibujos y símbolos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Amplifica 2/3 a sextos y novenos",
+        "Simplifica 8/12 a su mínima expresión",
+        "Muestra con un dibujo que 3/4 = 6/8"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} encontrar dos fracciones que valgan lo mismo que 2/5?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.07"
+      ]
+    },
+    {
+      "id": "ma5_comparar_fracciones_propias",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Comparar fracciones propias",
+      "description": "Representar fracciones propias y compararlas cuando tienen igual o distinto denominador, buscando un denominador común si hace falta",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Compara 3/4 y 5/8 llevándolas a octavos",
+        "Ordena tres fracciones propias",
+        "Explica su estrategia con un dibujo"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir si es más 2/3 o 3/5 de una barra, y cómo lo comprobó?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.07"
+      ]
+    },
+    {
+      "id": "ma5_fracciones_impropias",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Fracciones impropias y números mixtos",
+      "description": "Representar fracciones impropias de uso común, convertirlas en números mixtos y viceversa, y ubicarlas en la recta numérica",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Escribe 11/4 como 2 3/4",
+        "Ubica 7/3 en la recta numérica",
+        "Representa 5/2 con dibujos de enteros"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué 7/4 de pizza es más de una pizza entera?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.08"
+      ]
+    },
+    {
+      "id": "ma5_suma_fracciones_distinto",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Sumar y restar fracciones de distinto denominador",
+      "description": "Sumar y restar fracciones propias con denominadores hasta 12, amplificando o simplificando para tener un denominador común",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Calcula 1/3 + 1/4 llevando a doceavos",
+        "Simplifica el resultado",
+        "Representa la operación con un dibujo"
+      ],
+      "assessmentPrompt": "Si se usa 1/2 litro de leche y luego 1/4 litro, ¿puede {{name}} calcular cuánto se usó en total?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.09"
+      ]
+    },
+    {
+      "id": "ma5_fraccion_decimal",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "De fracción a decimal",
+      "description": "Determinar el número decimal que corresponde a fracciones con denominador 2, 4, 5 y 10",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Escribe 3/4 como 0,75",
+        "Escribe 2/5 como 0,4",
+        "Explica la relación con los décimos y centésimos"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué medio litro es lo mismo que 0,5 litros?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.10"
+      ]
+    },
+    {
+      "id": "ma5_ordenar_milesimas",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Comparar decimales hasta la milésima",
+      "description": "Comparar y ordenar números decimales hasta la milésima usando el valor posicional",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Ordena 0,45; 0,405 y 0,5",
+        "Explica por qué 0,3 es mayor que 0,29",
+        "Ubica decimales en la recta numérica"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir quién ganó una carrera si los tiempos fueron 12,305 y 12,35 segundos?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.11"
+      ]
+    },
+    {
+      "id": "ma5_suma_decimales_milesimas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Sumar y restar decimales hasta la milésima",
+      "description": "Sumar y restar decimales hasta la milésima alineando por valor posicional",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Calcula 3,125 + 0,48",
+        "Resta 2 − 0,375 completando con ceros",
+        "Estima antes de calcular"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular cuánto suman 1,25 kg y 0,875 kg de fruta?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.12"
+      ]
+    },
+    {
+      "id": "ma5_problemas_fracciones_decimales",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Problemas con fracciones y decimales",
+      "description": "Resolver problemas rutinarios y no rutinarios que requieren sumar o restar fracciones propias o decimales hasta la milésima",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Elige si conviene trabajar con fracciones o decimales",
+        "Resuelve problemas de medidas y recetas",
+        "Comprueba si la respuesta es razonable"
+      ],
+      "assessmentPrompt": "Si una receta pide 3/4 taza de azúcar y solo hay 1/2 taza, ¿puede {{name}} calcular cuánto falta?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.13"
+      ]
+    },
+    {
+      "id": "ma5_sucesiones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Reglas de sucesiones",
+      "description": "Descubrir la regla que explica una sucesión y usarla para predecir términos lejanos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Describe la regla de 3, 7, 11, 15…",
+        "Predice el término 10 sin escribir todos",
+        "Distingue sucesiones que suman de las que multiplican"
+      ],
+      "assessmentPrompt": "En la sucesión 2, 6, 18, 54…, ¿puede {{name}} descubrir la regla y decir el número que sigue?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.14"
+      ]
+    },
+    {
+      "id": "ma5_problemas_ecuaciones",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Problemas con ecuaciones e inecuaciones",
+      "description": "Plantear y resolver problemas con ecuaciones e inecuaciones de un paso que involucran adiciones y sustracciones",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Escribe una ecuación que representa un problema",
+        "Resuelve y comprueba la solución",
+        "Usa una inecuación para un problema de “como máximo”"
+      ],
+      "assessmentPrompt": "Si tienes $2.000 y quieres comprar algo de $3.500, ¿puede {{name}} escribir una ecuación para saber cuánto falta?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.15"
+      ]
+    },
+    {
+      "id": "ma5_plano_cartesiano",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Primer cuadrante del plano cartesiano",
+      "description": "Identificar y dibujar puntos en el primer cuadrante del plano cartesiano, dadas sus coordenadas en números naturales",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Ubica el punto (3, 5)",
+        "Escribe las coordenadas de un punto marcado",
+        "Explica que el orden de las coordenadas importa"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} marcar el punto (4, 2) en una cuadrícula y explicar por qué no es lo mismo que (2, 4)?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.16"
+      ]
+    },
+    {
+      "id": "ma5_paralelas_perpendiculares",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Paralelas, perpendiculares e intersecciones",
+      "description": "Reconocer y dar ejemplos de lados y aristas que son paralelos, que se cortan y que son perpendiculares en figuras 2D y 3D",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Señala aristas paralelas en una caja",
+        "Identifica lados perpendiculares en un rectángulo",
+        "Da ejemplos en la sala de clases"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar en la casa dos líneas paralelas y dos perpendiculares?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.17"
+      ]
+    },
+    {
+      "id": "ma5_congruencia",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Congruencia",
+      "description": "Comprender que dos figuras son congruentes si una se puede llevar sobre la otra trasladando, reflejando o rotando",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Decide si dos figuras en una cuadrícula son congruentes",
+        "Describe la transformación que las relaciona",
+        "Explica qué cambia y qué no al transformar"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué dos piezas de un rompecabezas iguales pero giradas tienen la misma forma y tamaño?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.18"
+      ]
+    },
+    {
+      "id": "ma5_medir_mm",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Medir en m, cm y mm",
+      "description": "Medir longitudes en metros, centímetros y milímetros con precisión, en problemas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Mide un objeto pequeño en mm",
+        "Expresa una medida como 4 cm 7 mm",
+        "Elige la unidad adecuada"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} medir el largo de una goma de borrar en milímetros?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.19"
+      ]
+    },
+    {
+      "id": "ma5_conversion_longitud",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Convertir unidades de longitud",
+      "description": "Transformar entre km, m, cm y mm y viceversa",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Convierte 3,5 km a metros",
+        "Convierte 250 mm a cm",
+        "Explica por qué se multiplica o divide por 10, 100 o 1.000"
+      ],
+      "assessmentPrompt": "Si la casa queda a 1.800 metros del colegio, ¿puede {{name}} decir cuántos kilómetros son?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.20"
+      ]
+    },
+    {
+      "id": "ma5_rectangulos_area_perimetro",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Rectángulos con área o perímetro dados",
+      "description": "Diseñar y construir rectángulos con un perímetro o un área dados y sacar conclusiones, como que igual área no implica igual perímetro",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Construye rectángulos de 24 cm² y compara sus perímetros",
+        "Encuentra el rectángulo de mayor área para un perímetro dado",
+        "Escribe una conclusión"
+      ],
+      "assessmentPrompt": "Con 20 metros de reja, ¿puede {{name}} dibujar dos huertos rectangulares distintos y decir cuál tiene más espacio?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.21"
+      ]
+    },
+    {
+      "id": "ma5_area_triangulos_paralelogramos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Área de triángulos, paralelogramos y trapecios",
+      "description": "Calcular el área de triángulos, paralelogramos y trapecios comparándolos con rectángulos o completándolos por traslación",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Transforma un paralelogramo en rectángulo y calcula su área",
+        "Explica por qué un triángulo es la mitad de un rectángulo",
+        "Calcula el área de un trapecio"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar con un dibujo por qué el área de un triángulo es la mitad de la de un rectángulo?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.22"
+      ]
+    },
+    {
+      "id": "ma5_area_irregular",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Estimar áreas irregulares",
+      "description": "Estimar el área de figuras irregulares contando cuadrículas completas y partes",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Cuenta cuadrados enteros y medios dentro de una hoja de árbol",
+        "Da una estimación razonable",
+        "Compara con la estimación de otra persona"
+      ],
+      "assessmentPrompt": "Si dibujas la silueta de la mano de {{name}} en papel cuadriculado, ¿puede estimar cuántos cuadritos ocupa?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.22"
+      ]
+    },
+    {
+      "id": "ma5_promedio",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Promedio",
+      "description": "Calcular el promedio de un conjunto de datos e interpretarlo en su contexto",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Calcula el promedio de sus notas",
+        "Explica el promedio como “repartir en partes iguales”",
+        "Interpreta qué dice el promedio de un grupo"
+      ],
+      "assessmentPrompt": "Si sus notas fueron 6,0; 5,5 y 6,5, ¿puede {{name}} calcular su promedio?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.23"
+      ]
+    },
+    {
+      "id": "ma5_posibilidad",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Seguro, posible, poco posible, imposible",
+      "description": "Describir la posibilidad de que ocurra un evento usando los términos seguro, posible, poco posible e imposible, a partir de experimentos",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Clasifica eventos de un dado como seguros o imposibles",
+        "Justifica por qué algo es poco posible",
+        "Da ejemplos de la vida diaria"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} decir si es seguro, posible o imposible sacar un 7 con un dado normal?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.24"
+      ]
+    },
+    {
+      "id": "ma5_comparar_probabilidades",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Comparar probabilidades sin calcular",
+      "description": "Comparar qué evento es más o menos probable que otro, sin calcular probabilidades",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Decide qué color es más probable sacar de una bolsa",
+        "Explica su razonamiento",
+        "Ordena eventos de menos a más probable"
+      ],
+      "assessmentPrompt": "Si una bolsa tiene 8 dulces rojos y 2 verdes, ¿puede {{name}} decir qué color es más probable sacar y por qué?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.25"
+      ]
+    },
+    {
+      "id": "ma5_graficos_linea",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Gráficos de línea",
+      "description": "Leer, interpretar y completar tablas, gráficos de barra y gráficos de línea, y comunicar conclusiones",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Lee la temperatura de un día en un gráfico de línea",
+        "Describe cuándo sube y cuándo baja",
+        "Completa un gráfico a partir de una tabla"
+      ],
+      "assessmentPrompt": "Mirando un gráfico de temperaturas de la semana, ¿puede {{name}} decir qué día hizo más frío?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.26"
+      ]
+    },
+    {
+      "id": "ma5_tallo_hojas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Diagramas de tallo y hojas",
+      "description": "Representar datos de muestras aleatorias con diagramas de tallo y hojas",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "evidence": [
+        "Organiza las estaturas del curso en tallo y hojas",
+        "Lee el dato mayor y el menor",
+        "Identifica dónde se concentran los datos"
+      ],
+      "assessmentPrompt": "Con las edades de la familia, ¿puede {{name}} hacer un diagrama de tallo y hojas?",
+      "standards": [
+        "cl-bases-2012:MA05.OA.27"
+      ]
+    },
+    {
+      "id": "ma6_multiplos_factores",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Múltiplos y factores",
+      "description": "Determinar los múltiplos y los factores de números naturales menores que 100 y usarlos para resolver problemas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Lista los factores de 36",
+        "Encuentra múltiplos comunes de 4 y 6",
+        "Resuelve un problema de “cada cuántos días coinciden”"
+      ],
+      "assessmentPrompt": "Si un bus pasa cada 6 minutos y otro cada 8, ¿puede {{name}} calcular cada cuánto pasan juntos?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.01"
+      ]
+    },
+    {
+      "id": "ma6_primos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Números primos y compuestos",
+      "description": "Identificar números primos (solo divisibles por 1 y por sí mismos) y compuestos menores que 100",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Clasifica números del 1 al 30 en primos y compuestos",
+        "Explica por qué 1 no es primo",
+        "Descompone un número compuesto en factores"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} explicar por qué 13 es primo y 15 no lo es?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.01"
+      ]
+    },
+    {
+      "id": "ma6_calculadora_problemas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Problemas con calculadora",
+      "description": "Resolver problemas con las cuatro operaciones usando la calculadora con números mayores que 10.000, y evaluar si el resultado es razonable",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Elige las operaciones y las ingresa en orden",
+        "Estima antes para detectar errores de tecleo",
+        "Interpreta el resultado en el contexto"
+      ],
+      "assessmentPrompt": "Si la cuenta de la luz fue $38.450 al mes, ¿puede {{name}} calcular con calculadora cuánto se paga en un año?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.02"
+      ]
+    },
+    {
+      "id": "ma6_razon",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Razón",
+      "description": "Comprender la razón como una comparación entre dos cantidades (3 es a 2) y representarla con material, dibujos y símbolos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Escribe la razón entre niños y niñas de su curso",
+        "Representa una razón con fichas de dos colores",
+        "Encuentra razones equivalentes"
+      ],
+      "assessmentPrompt": "Si un jugo se prepara con 1 parte de concentrado y 4 de agua, ¿puede {{name}} explicar qué significa esa razón?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.03"
+      ]
+    },
+    {
+      "id": "ma6_porcentaje",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Porcentaje",
+      "description": "Comprender el porcentaje como una razón con base 100, representarlo y calcularlo en situaciones cotidianas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Pinta 25% de una cuadrícula de 100",
+        "Relaciona 50% con la mitad y 25% con un cuarto",
+        "Calcula el 10% de un precio"
+      ],
+      "assessmentPrompt": "Si un polerón de $20.000 tiene 25% de descuento, ¿puede {{name}} calcular cuánto se ahorra?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.04"
+      ]
+    },
+    {
+      "id": "ma6_mixtos_recta",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Fracciones impropias y mixtos en la recta",
+      "description": "Determinar equivalencias entre fracciones impropias y números mixtos y representarlos en la recta numérica",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Convierte 17/5 en número mixto",
+        "Ubica 2 3/4 en la recta",
+        "Compara 9/4 con 2 1/3"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} ubicar 2 y medio y 11/4 en una recta numérica y decir cuál es mayor?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.05"
+      ]
+    },
+    {
+      "id": "ma6_suma_mixtos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Sumar y restar fracciones y números mixtos",
+      "description": "Sumar y restar fracciones propias e impropias y números mixtos con numeradores y denominadores de hasta dos dígitos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Calcula 2 1/3 + 1 3/4",
+        "Resta números mixtos canjeando un entero",
+        "Simplifica el resultado"
+      ],
+      "assessmentPrompt": "Si hay 3 1/2 kilos de harina y se usan 1 3/4 kilos, ¿puede {{name}} calcular cuánto queda?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.06"
+      ]
+    },
+    {
+      "id": "ma6_mult_div_decimales",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Multiplicar y dividir decimales",
+      "description": "Multiplicar y dividir decimales hasta la milésima por números naturales de un dígito y por múltiplos de 10",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Calcula 2,35 · 4",
+        "Calcula 7,5 : 10 moviendo la coma",
+        "Explica con dinero o medidas"
+      ],
+      "assessmentPrompt": "Si una botella tiene 1,25 litros, ¿puede {{name}} calcular cuántos litros hay en 4 botellas?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.07"
+      ]
+    },
+    {
+      "id": "ma6_problemas_fracciones",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Números y operaciones",
+      "name": "Problemas con fracciones, mixtos y decimales",
+      "description": "Resolver problemas rutinarios y no rutinarios de suma y resta con fracciones propias, impropias, números mixtos o decimales hasta la milésima",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Elige la forma numérica más conveniente",
+        "Resuelve problemas de varios pasos",
+        "Comprueba si la respuesta es razonable"
+      ],
+      "assessmentPrompt": "Si una carrera es de 5 km y llevan 2 3/4 km, ¿puede {{name}} calcular cuánto falta, en fracción y en decimal?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.08"
+      ]
+    },
+    {
+      "id": "ma6_tablas_regla",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Reglas en tablas de valores",
+      "description": "Identificar la relación entre los valores de una tabla, formularla como regla en lenguaje matemático y usarla para resolver problemas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Completa una tabla y escribe la regla “salida = 3 · entrada + 1”",
+        "Usa la regla para un valor lejano",
+        "Explica la regla con palabras"
+      ],
+      "assessmentPrompt": "Si una mesa sienta a 4 personas y dos mesas juntas a 6, ¿puede {{name}} descubrir cuántas personas caben en 10 mesas juntas?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.09"
+      ]
+    },
+    {
+      "id": "ma6_expresiones_letras",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Expresiones con letras",
+      "description": "Representar relaciones generales entre números usando letras y ecuaciones, como n + n = 2 · n",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Escribe con una letra “el doble de un número”",
+        "Representa una situación con una expresión",
+        "Evalúa una expresión para un valor dado"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} escribir con una letra “el precio de n cuadernos de $800”?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.10"
+      ]
+    },
+    {
+      "id": "ma6_ecuaciones_primer_grado",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Patrones y álgebra",
+      "name": "Ecuaciones de primer grado",
+      "description": "Resolver ecuaciones de primer grado con una incógnita usando la balanza, la correspondencia entre ambos lados y procedimientos formales",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Resuelve 3x + 5 = 20 y comprueba",
+        "Representa la ecuación con una balanza",
+        "Explica por qué se hace lo mismo en ambos lados"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} resolver 2 · x + 3 = 15 y explicar cada paso?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.11"
+      ]
+    },
+    {
+      "id": "ma6_triangulos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Clasificar y construir triángulos",
+      "description": "Construir y comparar triángulos según la medida de sus lados (equilátero, isósceles, escaleno) y de sus ángulos (acutángulo, rectángulo, obtusángulo)",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Construye un triángulo isósceles con regla y transportador",
+        "Clasifica triángulos por lados y por ángulos",
+        "Explica por qué no siempre se puede construir un triángulo con tres medidas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un triángulo que tenga un ángulo recto y decir cómo se llama?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.12"
+      ]
+    },
+    {
+      "id": "ma6_area_redes",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Área de superficie con redes",
+      "description": "Comprender el área de la superficie de cubos y paralelepípedos como la suma de las áreas de las caras de su red",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Dibuja la red de una caja y calcula cada cara",
+        "Suma las áreas para obtener la superficie",
+        "Explica qué representa ese número"
+      ],
+      "assessmentPrompt": "Si se quiere forrar una caja de zapatos, ¿puede {{name}} calcular cuánto papel se necesita?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.13"
+      ]
+    },
+    {
+      "id": "ma6_teselados",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Teselados",
+      "description": "Cubrir el plano sin huecos ni superposiciones con figuras 2D, usando traslaciones, reflexiones y rotaciones",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Crea un teselado con un cuadrilátero",
+        "Identifica qué transformación usó",
+        "Explica por qué algunas figuras no teselan solas"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar en un piso o una muralla un teselado y explicar cómo se repite la figura?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.14"
+      ]
+    },
+    {
+      "id": "ma6_tipos_angulos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Construir tipos de ángulos",
+      "description": "Construir ángulos agudos, obtusos, rectos, extendidos y completos con instrumentos geométricos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Construye un ángulo obtuso de 120°",
+        "Clasifica ángulos según su medida",
+        "Explica qué es un ángulo extendido"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} dibujar un ángulo obtuso y otro agudo, y explicar la diferencia?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.15"
+      ]
+    },
+    {
+      "id": "ma6_angulos_rectas",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Ángulos entre rectas que se cortan",
+      "description": "Identificar los ángulos opuestos por el vértice y los pares de ángulos complementarios que se forman entre rectas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Marca ángulos opuestos por el vértice en dos rectas",
+        "Explica que miden lo mismo",
+        "Encuentra el complementario de 35°"
+      ],
+      "assessmentPrompt": "Si dos calles se cruzan formando un ángulo de 70°, ¿puede {{name}} decir cuánto mide el ángulo opuesto?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.16"
+      ]
+    },
+    {
+      "id": "ma6_suma_angulos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Geometría",
+      "name": "Suma de ángulos de triángulos y cuadriláteros",
+      "description": "Mostrar de forma concreta y simbólica que los ángulos interiores de un triángulo suman 180° y los de un cuadrilátero 360°",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Recorta las esquinas de un triángulo y las junta en línea recta",
+        "Calcula un ángulo faltante",
+        "Divide un cuadrilátero en dos triángulos para explicar 360°"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} mostrar con un triángulo de papel que sus tres esquinas juntas forman media vuelta?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.17"
+      ]
+    },
+    {
+      "id": "ma6_superficie_cuerpos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Calcular la superficie de cubos y paralelepípedos",
+      "description": "Calcular el área de la superficie de cubos y paralelepípedos y expresarla en cm² y m²",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Calcula la superficie de un cubo de 5 cm de arista",
+        "Expresa el resultado en la unidad adecuada",
+        "Resuelve problemas de pintar o forrar"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular cuánto cartón tiene una caja cúbica de 10 cm de lado?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.18"
+      ]
+    },
+    {
+      "id": "ma6_volumen_cuerpos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Calcular el volumen de cubos y paralelepípedos",
+      "description": "Calcular el volumen de cubos y paralelepípedos multiplicando largo, ancho y alto, y expresarlo en cm³, m³ o mm³",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Calcula el volumen de una caja de 4 · 3 · 5 cm",
+        "Explica la fórmula con capas de cubos",
+        "Elige la unidad adecuada"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} calcular cuántos cubos de 1 cm caben en una caja de 10 cm por 5 cm por 4 cm?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.19"
+      ]
+    },
+    {
+      "id": "ma6_medir_angulos",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Estimar y medir ángulos en grados",
+      "description": "Estimar la medida de ángulos y comprobarla con el transportador, expresándola en grados",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Estima un ángulo antes de medirlo",
+        "Mide con precisión de un grado",
+        "Compara estimación y medida"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} estimar cuántos grados mide la abertura de una tijera y luego medirla?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.20"
+      ]
+    },
+    {
+      "id": "ma6_angulos_paralelas",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Medición",
+      "name": "Ángulos en paralelas y triángulos",
+      "description": "Calcular ángulos desconocidos en rectas paralelas cortadas por una transversal y en triángulos",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Identifica ángulos correspondientes y alternos",
+        "Calcula un ángulo usando que suman 180°",
+        "Justifica cada paso"
+      ],
+      "assessmentPrompt": "En el dibujo de dos líneas paralelas cortadas por otra, ¿puede {{name}} encontrar los ángulos que miden lo mismo?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.21"
+      ]
+    },
+    {
+      "id": "ma6_comparar_distribuciones",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Comparar distribuciones de datos",
+      "description": "Comparar los datos de dos grupos de muestras aleatorias usando diagramas de puntos y de tallo y hojas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Construye diagramas de dos cursos",
+        "Compara dónde se concentran los datos",
+        "Escribe una conclusión prudente"
+      ],
+      "assessmentPrompt": "¿Puede {{name}} comparar los tiempos de dos equipos en una carrera usando un diagrama y decir cuál fue más parejo?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.22"
+      ]
+    },
+    {
+      "id": "ma6_tendencia_experimentos",
+      "type": "CONCEPTUAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Tendencias al repetir experimentos",
+      "description": "Hacer conjeturas sobre la tendencia de los resultados cuando se repite muchas veces un experimento con dados o monedas",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Lanza una moneda 50 veces y registra la proporción de caras",
+        "Compara con 10 lanzamientos",
+        "Conjetura qué pasa con muchos lanzamientos"
+      ],
+      "assessmentPrompt": "Si lanzas una moneda 100 veces, ¿puede {{name}} predecir aproximadamente cuántas caras saldrán y por qué?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.23"
+      ]
+    },
+    {
+      "id": "ma6_graficos_circulares",
+      "type": "PROCEDURAL",
+      "subject": "Matemática",
+      "domain": "Datos y probabilidades",
+      "name": "Gráficos de barra doble y circulares",
+      "description": "Leer e interpretar gráficos de barra doble y gráficos circulares y comunicar conclusiones",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "evidence": [
+        "Compara dos grupos en un gráfico de barra doble",
+        "Relaciona un sector circular con un porcentaje",
+        "Escribe una conclusión"
+      ],
+      "assessmentPrompt": "En un gráfico circular de cómo se gasta el presupuesto familiar, ¿puede {{name}} decir en qué se gasta más?",
+      "standards": [
+        "cl-bases-2012:MA06.OA.24"
       ]
     }
   ]

@@ -55,7 +55,14 @@ def lines_of(page):
             text = text.replace("\u00a0", " ").strip()
             out.append({"x": l["bbox"][0], "y": l["bbox"][1], "size": spans[0]["size"],
                         "font": spans[0]["font"], "text": text})
-    out.sort(key=lambda d: (round(d["y"]), d["x"]))
+    # misma fila si las líneas están a menos de 3 pt de altura (número y texto del OA)
+    out.sort(key=lambda d: d["y"])
+    row, y0 = -1, -99
+    for d in out:
+        if d["y"] - y0 > 3:
+            row, y0 = row + 1, d["y"]
+        d["row"] = row
+    out.sort(key=lambda d: (d["row"], d["x"]))
     return out
 
 

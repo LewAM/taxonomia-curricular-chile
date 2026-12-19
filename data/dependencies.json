@@ -1,7 +1,7 @@
 {
   "version": "pilot-v0.1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 108,
+  "edgeCount": 331,
   "dependencies": [
     {
       "topicId": "ma1_conteo_1en1_100",
@@ -650,6 +650,1344 @@
       "prerequisiteId": "ma2_multiplicacion",
       "strength": "soft",
       "reason": "Leer íconos que valen 5 es sumar sumandos iguales, como en la multiplicación"
+    },
+    {
+      "topicId": "ma3_conteo_saltos_1000",
+      "prerequisiteId": "ma2_conteo_1000",
+      "strength": "hard",
+      "reason": "Extiende el conteo a saltos a los saltos de 3 y 4 y a cualquier punto de partida"
+    },
+    {
+      "topicId": "ma3_lectura_1000",
+      "prerequisiteId": "ma2_lectura_100",
+      "strength": "hard",
+      "reason": "Lleva la lectura de números de dos cifras a tres cifras"
+    },
+    {
+      "topicId": "ma3_lectura_1000",
+      "prerequisiteId": "ma2_valor_posicional",
+      "strength": "hard",
+      "reason": "Leer números de tres cifras se apoya en unidades y decenas"
+    },
+    {
+      "topicId": "ma3_valor_posicional_1000",
+      "prerequisiteId": "ma2_valor_posicional",
+      "strength": "hard",
+      "reason": "Agrega la centena al sistema de unidades y decenas"
+    },
+    {
+      "topicId": "ma3_valor_posicional_1000",
+      "prerequisiteId": "ma3_lectura_1000",
+      "strength": "soft",
+      "reason": "Leer y representar números hasta 1.000 da sentido a cada posición"
+    },
+    {
+      "topicId": "ma3_orden_1000",
+      "prerequisiteId": "ma3_valor_posicional_1000",
+      "strength": "hard",
+      "reason": "Comparar números de tres cifras exige mirar primero las centenas"
+    },
+    {
+      "topicId": "ma3_orden_1000",
+      "prerequisiteId": "ma2_orden_100",
+      "strength": "hard",
+      "reason": "Extiende la comparación y el orden hasta 1.000"
+    },
+    {
+      "topicId": "ma3_calculo_mental_100",
+      "prerequisiteId": "ma2_compensacion",
+      "strength": "hard",
+      "reason": "Las estrategias hasta 20 se amplían al ámbito del 100"
+    },
+    {
+      "topicId": "ma3_calculo_mental_100",
+      "prerequisiteId": "ma2_composicion_100",
+      "strength": "hard",
+      "reason": "Descomponer números hasta 100 es la base de varias estrategias"
+    },
+    {
+      "topicId": "ma3_calculo_mental_100",
+      "prerequisiteId": "ma2_dobles_mitades",
+      "strength": "soft",
+      "reason": "Usar dobles es una de las estrategias del OA"
+    },
+    {
+      "topicId": "ma3_algoritmo_reserva",
+      "prerequisiteId": "ma2_algoritmo",
+      "strength": "hard",
+      "reason": "Agrega la reserva al algoritmo vertical sin reserva"
+    },
+    {
+      "topicId": "ma3_algoritmo_reserva",
+      "prerequisiteId": "ma3_valor_posicional_1000",
+      "strength": "hard",
+      "reason": "Canjear 10 unidades por una decena exige entender el valor posicional"
+    },
+    {
+      "topicId": "ma3_problemas_combinados",
+      "prerequisiteId": "ma2_adicion_sustraccion_100",
+      "strength": "hard",
+      "reason": "Extiende la resolución de problemas aditivos a números hasta 1.000"
+    },
+    {
+      "topicId": "ma3_problemas_combinados",
+      "prerequisiteId": "ma3_algoritmo_reserva",
+      "strength": "soft",
+      "reason": "Los algoritmos permiten calcular con números grandes"
+    },
+    {
+      "topicId": "ma3_problemas_combinados",
+      "prerequisiteId": "ma3_calculo_mental_100",
+      "strength": "soft",
+      "reason": "El cálculo mental ayuda a estimar y verificar"
+    },
+    {
+      "topicId": "ma3_familia_operaciones",
+      "prerequisiteId": "ma2_familia_operaciones",
+      "strength": "hard",
+      "reason": "Extiende la familia de operaciones hasta 1.000"
+    },
+    {
+      "topicId": "ma3_familia_operaciones",
+      "prerequisiteId": "ma3_problemas_combinados",
+      "strength": "soft",
+      "reason": "Los problemas muestran cuándo conviene usar la operación inversa"
+    },
+    {
+      "topicId": "ma3_distributividad",
+      "prerequisiteId": "ma2_tablas",
+      "strength": "hard",
+      "reason": "Las tablas del 2, 5 y 10 son las piezas para construir las demás"
+    },
+    {
+      "topicId": "ma3_distributividad",
+      "prerequisiteId": "ma2_multiplicacion",
+      "strength": "hard",
+      "reason": "Separar un factor supone entender la multiplicación como grupos iguales"
+    },
+    {
+      "topicId": "ma3_tablas_10",
+      "prerequisiteId": "ma3_distributividad",
+      "strength": "hard",
+      "reason": "Las tablas nuevas se construyen a partir de las conocidas"
+    },
+    {
+      "topicId": "ma3_tablas_10",
+      "prerequisiteId": "ma3_conteo_saltos_1000",
+      "strength": "soft",
+      "reason": "Contar de 3 en 3 y de 4 en 4 recorre las tablas del 3 y del 4"
+    },
+    {
+      "topicId": "ma3_division_reparto",
+      "prerequisiteId": "ma2_multiplicacion",
+      "strength": "soft",
+      "reason": "Formar grupos iguales es la misma idea que multiplicar, al revés"
+    },
+    {
+      "topicId": "ma3_division_reparto",
+      "prerequisiteId": "ma1_concepto_sustraccion",
+      "strength": "soft",
+      "reason": "La división como resta repetida se apoya en el concepto de quitar"
+    },
+    {
+      "topicId": "ma3_division_inversa",
+      "prerequisiteId": "ma3_division_reparto",
+      "strength": "hard",
+      "reason": "Relacionar división y multiplicación requiere entender qué es dividir"
+    },
+    {
+      "topicId": "ma3_division_inversa",
+      "prerequisiteId": "ma3_tablas_10",
+      "strength": "hard",
+      "reason": "Dividir con rapidez usa los resultados de las tablas"
+    },
+    {
+      "topicId": "ma3_division_inversa",
+      "prerequisiteId": "ma3_familia_operaciones",
+      "strength": "soft",
+      "reason": "La relación inversa ya se conoce entre suma y resta"
+    },
+    {
+      "topicId": "ma3_problemas_dinero",
+      "prerequisiteId": "ma3_problemas_combinados",
+      "strength": "hard",
+      "reason": "Los problemas aditivos con dinero son parte de este OA"
+    },
+    {
+      "topicId": "ma3_problemas_dinero",
+      "prerequisiteId": "ma3_tablas_10",
+      "strength": "hard",
+      "reason": "Los problemas multiplicativos con dinero usan las tablas"
+    },
+    {
+      "topicId": "ma3_problemas_dinero",
+      "prerequisiteId": "ma3_division_inversa",
+      "strength": "soft",
+      "reason": "Algunos problemas requieren repartir dinero"
+    },
+    {
+      "topicId": "ma3_fraccion_parte_todo",
+      "prerequisiteId": "ma3_division_reparto",
+      "strength": "soft",
+      "reason": "Una fracción nace de dividir un todo en partes iguales"
+    },
+    {
+      "topicId": "ma3_fraccion_parte_todo",
+      "prerequisiteId": "ma2_dobles_mitades",
+      "strength": "soft",
+      "reason": "La mitad es la primera fracción que se conoce"
+    },
+    {
+      "topicId": "ma3_comparar_fracciones",
+      "prerequisiteId": "ma3_fraccion_parte_todo",
+      "strength": "hard",
+      "reason": "Comparar fracciones exige entender qué representan"
+    },
+    {
+      "topicId": "ma3_patrones_tabla100",
+      "prerequisiteId": "ma2_patrones_faltantes",
+      "strength": "hard",
+      "reason": "Describir la regla de un patrón se aprendió completando patrones"
+    },
+    {
+      "topicId": "ma3_patrones_tabla100",
+      "prerequisiteId": "ma3_conteo_saltos_1000",
+      "strength": "soft",
+      "reason": "Los patrones de la tabla del 100 son conteos a saltos"
+    },
+    {
+      "topicId": "ma3_ecuaciones_un_paso",
+      "prerequisiteId": "ma2_igualdad_20",
+      "strength": "hard",
+      "reason": "Una ecuación es una igualdad en equilibrio con un dato oculto"
+    },
+    {
+      "topicId": "ma3_ecuaciones_un_paso",
+      "prerequisiteId": "ma3_familia_operaciones",
+      "strength": "hard",
+      "reason": "Despejar el término desconocido usa la operación inversa"
+    },
+    {
+      "topicId": "ma3_cuadricula",
+      "prerequisiteId": "ma2_derecha_izquierda",
+      "strength": "hard",
+      "reason": "Dar indicaciones en un plano usa derecha, izquierda y otros puntos de vista"
+    },
+    {
+      "topicId": "ma3_caras_aristas_vertices",
+      "prerequisiteId": "ma2_figuras_3d",
+      "strength": "hard",
+      "reason": "Agrega el conteo de aristas y vértices a la descripción de figuras 3D"
+    },
+    {
+      "topicId": "ma3_redes_3d",
+      "prerequisiteId": "ma1_relacion_2d_3d",
+      "strength": "hard",
+      "reason": "Una red es la forma concreta de ver las caras 2D de un cuerpo 3D"
+    },
+    {
+      "topicId": "ma3_redes_3d",
+      "prerequisiteId": "ma3_caras_aristas_vertices",
+      "strength": "soft",
+      "reason": "Saber qué caras tiene un cuerpo ayuda a imaginar su red"
+    },
+    {
+      "topicId": "ma3_transformaciones",
+      "prerequisiteId": "ma2_figuras_2d",
+      "strength": "hard",
+      "reason": "Reconocer una figura movida exige reconocer la figura"
+    },
+    {
+      "topicId": "ma3_transformaciones",
+      "prerequisiteId": "ma2_derecha_izquierda",
+      "strength": "soft",
+      "reason": "La reflexión invierte derecha e izquierda"
+    },
+    {
+      "topicId": "ma3_angulos",
+      "prerequisiteId": "ma2_figuras_2d",
+      "strength": "soft",
+      "reason": "Los vértices de las figuras 2D muestran ángulos"
+    },
+    {
+      "topicId": "ma3_angulos",
+      "prerequisiteId": "ma1_lineas",
+      "strength": "soft",
+      "reason": "Un ángulo se forma entre dos líneas rectas"
+    },
+    {
+      "topicId": "ma3_lineas_tiempo",
+      "prerequisiteId": "ma2_calendario",
+      "strength": "hard",
+      "reason": "Interpretar calendarios extiende el uso que ya conoce"
+    },
+    {
+      "topicId": "ma3_lineas_tiempo",
+      "prerequisiteId": "ma3_orden_1000",
+      "strength": "soft",
+      "reason": "Una línea de tiempo es una recta numérica de fechas"
+    },
+    {
+      "topicId": "ma3_reloj_analogo",
+      "prerequisiteId": "ma2_hora_digital",
+      "strength": "hard",
+      "reason": "Agrega cuartos de hora y minutos, y el reloj de agujas"
+    },
+    {
+      "topicId": "ma3_reloj_analogo",
+      "prerequisiteId": "ma3_conteo_saltos_1000",
+      "strength": "hard",
+      "reason": "Los minutos del reloj de agujas se cuentan de 5 en 5"
+    },
+    {
+      "topicId": "ma3_reloj_analogo",
+      "prerequisiteId": "ma3_fraccion_parte_todo",
+      "strength": "soft",
+      "reason": "Cuarto y media hora son fracciones de una hora"
+    },
+    {
+      "topicId": "ma3_perimetro",
+      "prerequisiteId": "ma2_medir_cm_m",
+      "strength": "hard",
+      "reason": "Medir el perímetro requiere medir lados en cm"
+    },
+    {
+      "topicId": "ma3_perimetro",
+      "prerequisiteId": "ma3_problemas_combinados",
+      "strength": "soft",
+      "reason": "Calcular el perímetro es sumar varias longitudes"
+    },
+    {
+      "topicId": "ma3_peso",
+      "prerequisiteId": "ma2_medir_no_estandar",
+      "strength": "soft",
+      "reason": "Comparar antes de medir con unidades es la misma lógica que en longitud"
+    },
+    {
+      "topicId": "ma3_peso",
+      "prerequisiteId": "ma3_lectura_1000",
+      "strength": "hard",
+      "reason": "Relacionar 1 kg con 1.000 g exige leer números hasta 1.000"
+    },
+    {
+      "topicId": "ma3_peso",
+      "prerequisiteId": "ma3_fraccion_parte_todo",
+      "strength": "soft",
+      "reason": "Medio kilo y un cuarto de kilo son fracciones de uso común"
+    },
+    {
+      "topicId": "ma3_encuestas",
+      "prerequisiteId": "ma2_graficos_barra",
+      "strength": "hard",
+      "reason": "Construir gráficos de barra a partir de una encuesta propia"
+    },
+    {
+      "topicId": "ma3_encuestas",
+      "prerequisiteId": "ma2_datos_juegos",
+      "strength": "hard",
+      "reason": "Recolectar y registrar datos se aprendió con juegos"
+    },
+    {
+      "topicId": "ma3_rango_datos",
+      "prerequisiteId": "ma2_azar",
+      "strength": "hard",
+      "reason": "Ordena resultados de juegos aleatorios que ya sabe registrar"
+    },
+    {
+      "topicId": "ma3_rango_datos",
+      "prerequisiteId": "ma3_orden_1000",
+      "strength": "soft",
+      "reason": "Encontrar el menor y el mayor es ordenar números"
+    },
+    {
+      "topicId": "ma3_graficos_escala",
+      "prerequisiteId": "ma2_pictograma_escala",
+      "strength": "hard",
+      "reason": "Extiende la escala de los pictogramas a los gráficos de barra"
+    },
+    {
+      "topicId": "ma3_graficos_escala",
+      "prerequisiteId": "ma2_graficos_barra",
+      "strength": "hard",
+      "reason": "Agrega escala a los gráficos de barra simple"
+    },
+    {
+      "topicId": "ma3_graficos_escala",
+      "prerequisiteId": "ma3_tablas_10",
+      "strength": "soft",
+      "reason": "Leer una escala de 2, 5 o 10 se apoya en las tablas"
+    },
+    {
+      "topicId": "ma3_diagrama_puntos",
+      "prerequisiteId": "ma3_encuestas",
+      "strength": "soft",
+      "reason": "Los datos de una encuesta numérica se pueden mostrar con puntos"
+    },
+    {
+      "topicId": "ma3_diagrama_puntos",
+      "prerequisiteId": "ma3_orden_1000",
+      "strength": "soft",
+      "reason": "El diagrama de puntos ubica datos en una recta ordenada"
+    },
+    {
+      "topicId": "ma4_numeros_10000",
+      "prerequisiteId": "ma3_orden_1000",
+      "strength": "hard",
+      "reason": "Extiende lectura, comparación y orden hasta 10.000"
+    },
+    {
+      "topicId": "ma4_numeros_10000",
+      "prerequisiteId": "ma3_conteo_saltos_1000",
+      "strength": "soft",
+      "reason": "Contar de 1.000 en 1.000 sigue la lógica de los saltos conocidos"
+    },
+    {
+      "topicId": "ma4_valor_posicional_10000",
+      "prerequisiteId": "ma3_valor_posicional_1000",
+      "strength": "hard",
+      "reason": "Agrega la unidad de mil y la decena de mil al sistema posicional"
+    },
+    {
+      "topicId": "ma4_valor_posicional_10000",
+      "prerequisiteId": "ma4_numeros_10000",
+      "strength": "soft",
+      "reason": "Leer y representar números grandes da sentido a cada posición"
+    },
+    {
+      "topicId": "ma4_calculo_mental_mult",
+      "prerequisiteId": "ma3_tablas_10",
+      "strength": "hard",
+      "reason": "Las estrategias aceleran el uso de las tablas"
+    },
+    {
+      "topicId": "ma4_calculo_mental_mult",
+      "prerequisiteId": "ma3_distributividad",
+      "strength": "hard",
+      "reason": "Descomponer un factor es una de las estrategias"
+    },
+    {
+      "topicId": "ma4_calculo_mental_mult",
+      "prerequisiteId": "ma3_division_inversa",
+      "strength": "soft",
+      "reason": "Las divisiones correspondientes se obtienen de las multiplicaciones"
+    },
+    {
+      "topicId": "ma4_suma_resta_estimacion",
+      "prerequisiteId": "ma3_problemas_combinados",
+      "strength": "hard",
+      "reason": "Agrega la estimación y los problemas no rutinarios"
+    },
+    {
+      "topicId": "ma4_suma_resta_estimacion",
+      "prerequisiteId": "ma3_algoritmo_reserva",
+      "strength": "hard",
+      "reason": "Usa los algoritmos con reserva ya aprendidos"
+    },
+    {
+      "topicId": "ma4_propiedades_0_1",
+      "prerequisiteId": "ma3_tablas_10",
+      "strength": "hard",
+      "reason": "Las tablas muestran la regularidad del 0 y del 1"
+    },
+    {
+      "topicId": "ma4_propiedades_0_1",
+      "prerequisiteId": "ma3_division_inversa",
+      "strength": "soft",
+      "reason": "La propiedad del 1 en la división se deduce de la multiplicación"
+    },
+    {
+      "topicId": "ma4_mult_distributiva",
+      "prerequisiteId": "ma3_distributividad",
+      "strength": "hard",
+      "reason": "La misma propiedad se aplica ahora a números de tres dígitos"
+    },
+    {
+      "topicId": "ma4_mult_distributiva",
+      "prerequisiteId": "ma4_valor_posicional_10000",
+      "strength": "hard",
+      "reason": "Se descompone el factor según su valor posicional"
+    },
+    {
+      "topicId": "ma4_algoritmo_mult",
+      "prerequisiteId": "ma4_mult_distributiva",
+      "strength": "hard",
+      "reason": "El algoritmo resume la multiplicación por partes"
+    },
+    {
+      "topicId": "ma4_algoritmo_mult",
+      "prerequisiteId": "ma4_calculo_mental_mult",
+      "strength": "soft",
+      "reason": "Recordar productos con rapidez agiliza el algoritmo"
+    },
+    {
+      "topicId": "ma4_division_estrategias",
+      "prerequisiteId": "ma3_division_inversa",
+      "strength": "hard",
+      "reason": "Dividir usando la multiplicación ya se practicó con las tablas"
+    },
+    {
+      "topicId": "ma4_division_estrategias",
+      "prerequisiteId": "ma4_valor_posicional_10000",
+      "strength": "soft",
+      "reason": "Descomponer el dividendo usa decenas y unidades"
+    },
+    {
+      "topicId": "ma4_algoritmo_division",
+      "prerequisiteId": "ma4_division_estrategias",
+      "strength": "hard",
+      "reason": "El algoritmo ordena la estrategia de descomponer el dividendo"
+    },
+    {
+      "topicId": "ma4_algoritmo_division",
+      "prerequisiteId": "ma4_calculo_mental_mult",
+      "strength": "soft",
+      "reason": "Cada paso requiere recordar productos"
+    },
+    {
+      "topicId": "ma4_problemas_dinero",
+      "prerequisiteId": "ma3_problemas_dinero",
+      "strength": "hard",
+      "reason": "Agrega problemas no rutinarios y de varios pasos"
+    },
+    {
+      "topicId": "ma4_problemas_dinero",
+      "prerequisiteId": "ma4_algoritmo_mult",
+      "strength": "soft",
+      "reason": "Muchos problemas de compras requieren multiplicar"
+    },
+    {
+      "topicId": "ma4_problemas_dinero",
+      "prerequisiteId": "ma4_algoritmo_division",
+      "strength": "soft",
+      "reason": "Otros requieren repartir"
+    },
+    {
+      "topicId": "ma4_fracciones_recta",
+      "prerequisiteId": "ma3_fraccion_parte_todo",
+      "strength": "hard",
+      "reason": "Agrega la fracción de un grupo y en la recta numérica"
+    },
+    {
+      "topicId": "ma4_fracciones_recta",
+      "prerequisiteId": "ma3_division_reparto",
+      "strength": "soft",
+      "reason": "Una fracción de un grupo se obtiene repartiendo"
+    },
+    {
+      "topicId": "ma4_fracciones_equivalentes",
+      "prerequisiteId": "ma4_fracciones_recta",
+      "strength": "hard",
+      "reason": "Equivalencia es que dos fracciones ocupan el mismo lugar o la misma parte"
+    },
+    {
+      "topicId": "ma4_ordenar_fracciones",
+      "prerequisiteId": "ma3_comparar_fracciones",
+      "strength": "hard",
+      "reason": "Agrega la comparación de fracciones con distinto denominador"
+    },
+    {
+      "topicId": "ma4_ordenar_fracciones",
+      "prerequisiteId": "ma4_fracciones_recta",
+      "strength": "hard",
+      "reason": "Ordenar es ubicar en la recta"
+    },
+    {
+      "topicId": "ma4_suma_fracciones",
+      "prerequisiteId": "ma4_fracciones_recta",
+      "strength": "hard",
+      "reason": "Sumar fracciones exige entender qué cuentan el numerador y el denominador"
+    },
+    {
+      "topicId": "ma4_suma_fracciones",
+      "prerequisiteId": "ma3_comparar_fracciones",
+      "strength": "soft",
+      "reason": "Trabajar con un mismo denominador ya es conocido"
+    },
+    {
+      "topicId": "ma4_numeros_mixtos",
+      "prerequisiteId": "ma4_fracciones_recta",
+      "strength": "hard",
+      "reason": "Un número mixto ubica enteros y partes en la recta"
+    },
+    {
+      "topicId": "ma4_numeros_mixtos",
+      "prerequisiteId": "ma4_suma_fracciones",
+      "strength": "soft",
+      "reason": "Sumar fracciones muestra cuándo se completa un entero"
+    },
+    {
+      "topicId": "ma4_decimales",
+      "prerequisiteId": "ma4_fracciones_recta",
+      "strength": "hard",
+      "reason": "Décimos y centésimos son fracciones de denominador 10 y 100"
+    },
+    {
+      "topicId": "ma4_decimales",
+      "prerequisiteId": "ma4_valor_posicional_10000",
+      "strength": "hard",
+      "reason": "Los decimales extienden el valor posicional a la derecha de la coma"
+    },
+    {
+      "topicId": "ma4_suma_decimales",
+      "prerequisiteId": "ma4_decimales",
+      "strength": "hard",
+      "reason": "Sumar decimales exige leer y alinear décimos y centésimos"
+    },
+    {
+      "topicId": "ma4_suma_decimales",
+      "prerequisiteId": "ma3_algoritmo_reserva",
+      "strength": "hard",
+      "reason": "Usa el mismo algoritmo con reserva"
+    },
+    {
+      "topicId": "ma4_patrones_tablas",
+      "prerequisiteId": "ma3_patrones_tabla100",
+      "strength": "hard",
+      "reason": "Pasa de patrones en la tabla del 100 a reglas con una operación"
+    },
+    {
+      "topicId": "ma4_patrones_tablas",
+      "prerequisiteId": "ma3_tablas_10",
+      "strength": "soft",
+      "reason": "Muchas reglas son multiplicaciones"
+    },
+    {
+      "topicId": "ma4_ecuaciones_inecuaciones",
+      "prerequisiteId": "ma3_ecuaciones_un_paso",
+      "strength": "hard",
+      "reason": "Agrega las inecuaciones a las ecuaciones de un paso"
+    },
+    {
+      "topicId": "ma4_ecuaciones_inecuaciones",
+      "prerequisiteId": "ma2_mayor_menor",
+      "strength": "soft",
+      "reason": "Las inecuaciones usan los símbolos > y <"
+    },
+    {
+      "topicId": "ma4_coordenadas_informales",
+      "prerequisiteId": "ma3_cuadricula",
+      "strength": "hard",
+      "reason": "Las coordenadas con letras y números formalizan la cuadrícula"
+    },
+    {
+      "topicId": "ma4_vistas_3d",
+      "prerequisiteId": "ma3_caras_aristas_vertices",
+      "strength": "soft",
+      "reason": "Conocer las caras de un cuerpo ayuda a predecir sus vistas"
+    },
+    {
+      "topicId": "ma4_vistas_3d",
+      "prerequisiteId": "ma3_redes_3d",
+      "strength": "soft",
+      "reason": "Pasar entre 3D y 2D se practicó con las redes"
+    },
+    {
+      "topicId": "ma4_simetria",
+      "prerequisiteId": "ma3_transformaciones",
+      "strength": "hard",
+      "reason": "La simetría es una reflexión de la figura sobre sí misma"
+    },
+    {
+      "topicId": "ma4_transformar_figuras",
+      "prerequisiteId": "ma3_transformaciones",
+      "strength": "hard",
+      "reason": "Pasa de reconocer transformaciones a realizarlas"
+    },
+    {
+      "topicId": "ma4_transformar_figuras",
+      "prerequisiteId": "ma4_coordenadas_informales",
+      "strength": "soft",
+      "reason": "La cuadrícula permite describir cuánto se mueve la figura"
+    },
+    {
+      "topicId": "ma4_transportador",
+      "prerequisiteId": "ma3_angulos",
+      "strength": "hard",
+      "reason": "Medir ángulos con precisión parte de entender qué es un ángulo"
+    },
+    {
+      "topicId": "ma4_am_pm_24h",
+      "prerequisiteId": "ma3_reloj_analogo",
+      "strength": "hard",
+      "reason": "Agrega a.m., p.m. y 24 horas a la lectura de la hora"
+    },
+    {
+      "topicId": "ma4_conversion_tiempo",
+      "prerequisiteId": "ma3_reloj_analogo",
+      "strength": "hard",
+      "reason": "Saber que una hora tiene 60 minutos viene de leer el reloj"
+    },
+    {
+      "topicId": "ma4_conversion_tiempo",
+      "prerequisiteId": "ma3_lineas_tiempo",
+      "strength": "soft",
+      "reason": "Días, meses y años se relacionan en el calendario"
+    },
+    {
+      "topicId": "ma4_conversion_tiempo",
+      "prerequisiteId": "ma4_calculo_mental_mult",
+      "strength": "soft",
+      "reason": "Convertir unidades es multiplicar o dividir"
+    },
+    {
+      "topicId": "ma4_conversion_m_cm",
+      "prerequisiteId": "ma2_medir_cm_m",
+      "strength": "hard",
+      "reason": "Pasa de medir en cm y m a transformar entre ambos"
+    },
+    {
+      "topicId": "ma4_conversion_m_cm",
+      "prerequisiteId": "ma4_valor_posicional_10000",
+      "strength": "soft",
+      "reason": "Multiplicar por 100 se entiende con el valor posicional"
+    },
+    {
+      "topicId": "ma4_area",
+      "prerequisiteId": "ma3_perimetro",
+      "strength": "soft",
+      "reason": "Distinguir área de perímetro requiere conocer el perímetro"
+    },
+    {
+      "topicId": "ma4_area",
+      "prerequisiteId": "ma3_tablas_10",
+      "strength": "soft",
+      "reason": "Contar cuadrados en filas iguales es multiplicar"
+    },
+    {
+      "topicId": "ma4_area_rectangulos",
+      "prerequisiteId": "ma4_area",
+      "strength": "hard",
+      "reason": "Calcular áreas requiere entender las unidades cuadradas"
+    },
+    {
+      "topicId": "ma4_area_rectangulos",
+      "prerequisiteId": "ma4_algoritmo_mult",
+      "strength": "soft",
+      "reason": "Áreas grandes requieren multiplicar"
+    },
+    {
+      "topicId": "ma4_volumen",
+      "prerequisiteId": "ma4_area",
+      "strength": "soft",
+      "reason": "El volumen extiende al espacio la idea de cubrir con unidades"
+    },
+    {
+      "topicId": "ma4_volumen",
+      "prerequisiteId": "ma3_caras_aristas_vertices",
+      "strength": "soft",
+      "reason": "Conocer los cuerpos ayuda a medirlos"
+    },
+    {
+      "topicId": "ma4_muestras",
+      "prerequisiteId": "ma3_encuestas",
+      "strength": "hard",
+      "reason": "Agrega la comparación con muestras aleatorias"
+    },
+    {
+      "topicId": "ma4_experimentos_aleatorios",
+      "prerequisiteId": "ma3_rango_datos",
+      "strength": "hard",
+      "reason": "Registrar datos de juegos aleatorios ya es conocido"
+    },
+    {
+      "topicId": "ma4_experimentos_aleatorios",
+      "prerequisiteId": "ma3_graficos_escala",
+      "strength": "soft",
+      "reason": "Representa los resultados en gráficos"
+    },
+    {
+      "topicId": "ma4_conclusiones_graficos",
+      "prerequisiteId": "ma3_graficos_escala",
+      "strength": "hard",
+      "reason": "Interpretar exige leer bien la escala"
+    },
+    {
+      "topicId": "ma4_conclusiones_graficos",
+      "prerequisiteId": "ma4_muestras",
+      "strength": "soft",
+      "reason": "Saber de dónde vienen los datos ayuda a sacar conclusiones válidas"
+    },
+    {
+      "topicId": "ma5_grandes_numeros",
+      "prerequisiteId": "ma4_numeros_10000",
+      "strength": "hard",
+      "reason": "Extiende la lectura y el orden a los millones"
+    },
+    {
+      "topicId": "ma5_valor_posicional_millones",
+      "prerequisiteId": "ma4_valor_posicional_10000",
+      "strength": "hard",
+      "reason": "Agrega nuevas posiciones al sistema conocido"
+    },
+    {
+      "topicId": "ma5_valor_posicional_millones",
+      "prerequisiteId": "ma5_grandes_numeros",
+      "strength": "soft",
+      "reason": "Leer números grandes da sentido a sus posiciones"
+    },
+    {
+      "topicId": "ma5_calculo_mental_mult",
+      "prerequisiteId": "ma4_calculo_mental_mult",
+      "strength": "hard",
+      "reason": "Amplía las estrategias de cálculo mental"
+    },
+    {
+      "topicId": "ma5_calculo_mental_mult",
+      "prerequisiteId": "ma4_valor_posicional_10000",
+      "strength": "soft",
+      "reason": "Agregar ceros se explica con el valor posicional"
+    },
+    {
+      "topicId": "ma5_mult_2x2",
+      "prerequisiteId": "ma4_algoritmo_mult",
+      "strength": "hard",
+      "reason": "Extiende el algoritmo a dos dígitos en ambos factores"
+    },
+    {
+      "topicId": "ma5_mult_2x2",
+      "prerequisiteId": "ma5_calculo_mental_mult",
+      "strength": "soft",
+      "reason": "El cálculo mental permite estimar productos"
+    },
+    {
+      "topicId": "ma5_division_3x1",
+      "prerequisiteId": "ma4_algoritmo_division",
+      "strength": "hard",
+      "reason": "Extiende el algoritmo a dividendos de tres dígitos"
+    },
+    {
+      "topicId": "ma5_orden_operaciones",
+      "prerequisiteId": "ma5_mult_2x2",
+      "strength": "soft",
+      "reason": "Combina operaciones que ya domina"
+    },
+    {
+      "topicId": "ma5_orden_operaciones",
+      "prerequisiteId": "ma4_suma_resta_estimacion",
+      "strength": "soft",
+      "reason": "Combina sumas y restas con multiplicaciones"
+    },
+    {
+      "topicId": "ma5_problemas_cuatro_ops",
+      "prerequisiteId": "ma5_orden_operaciones",
+      "strength": "hard",
+      "reason": "Los problemas combinados requieren respetar el orden de las operaciones"
+    },
+    {
+      "topicId": "ma5_problemas_cuatro_ops",
+      "prerequisiteId": "ma4_problemas_dinero",
+      "strength": "hard",
+      "reason": "Amplía los problemas con dinero a números mayores"
+    },
+    {
+      "topicId": "ma5_problemas_cuatro_ops",
+      "prerequisiteId": "ma5_division_3x1",
+      "strength": "soft",
+      "reason": "Muchos problemas requieren dividir"
+    },
+    {
+      "topicId": "ma5_equivalentes_simplificar",
+      "prerequisiteId": "ma4_fracciones_equivalentes",
+      "strength": "hard",
+      "reason": "Amplificar y simplificar formaliza la equivalencia"
+    },
+    {
+      "topicId": "ma5_equivalentes_simplificar",
+      "prerequisiteId": "ma3_tablas_10",
+      "strength": "soft",
+      "reason": "Amplificar y simplificar es multiplicar y dividir"
+    },
+    {
+      "topicId": "ma5_comparar_fracciones_propias",
+      "prerequisiteId": "ma5_equivalentes_simplificar",
+      "strength": "hard",
+      "reason": "Comparar con distinto denominador requiere amplificar"
+    },
+    {
+      "topicId": "ma5_comparar_fracciones_propias",
+      "prerequisiteId": "ma4_ordenar_fracciones",
+      "strength": "hard",
+      "reason": "Amplía la comparación a cualquier fracción propia"
+    },
+    {
+      "topicId": "ma5_fracciones_impropias",
+      "prerequisiteId": "ma4_numeros_mixtos",
+      "strength": "hard",
+      "reason": "Relaciona los números mixtos con las fracciones impropias"
+    },
+    {
+      "topicId": "ma5_fracciones_impropias",
+      "prerequisiteId": "ma4_fracciones_recta",
+      "strength": "soft",
+      "reason": "Ubicar en la recta ya se hizo con fracciones propias"
+    },
+    {
+      "topicId": "ma5_suma_fracciones_distinto",
+      "prerequisiteId": "ma4_suma_fracciones",
+      "strength": "hard",
+      "reason": "Agrega el paso de buscar un denominador común"
+    },
+    {
+      "topicId": "ma5_suma_fracciones_distinto",
+      "prerequisiteId": "ma5_equivalentes_simplificar",
+      "strength": "hard",
+      "reason": "El denominador común se obtiene amplificando"
+    },
+    {
+      "topicId": "ma5_fraccion_decimal",
+      "prerequisiteId": "ma4_decimales",
+      "strength": "hard",
+      "reason": "Relaciona fracciones conocidas con décimos y centésimos"
+    },
+    {
+      "topicId": "ma5_fraccion_decimal",
+      "prerequisiteId": "ma5_equivalentes_simplificar",
+      "strength": "soft",
+      "reason": "Amplificar a décimos o centésimos da el decimal"
+    },
+    {
+      "topicId": "ma5_ordenar_milesimas",
+      "prerequisiteId": "ma4_decimales",
+      "strength": "hard",
+      "reason": "Agrega la milésima a la comparación de decimales"
+    },
+    {
+      "topicId": "ma5_suma_decimales_milesimas",
+      "prerequisiteId": "ma4_suma_decimales",
+      "strength": "hard",
+      "reason": "Extiende la suma y resta de decimales a la milésima"
+    },
+    {
+      "topicId": "ma5_suma_decimales_milesimas",
+      "prerequisiteId": "ma5_ordenar_milesimas",
+      "strength": "soft",
+      "reason": "Alinear exige reconocer cada posición decimal"
+    },
+    {
+      "topicId": "ma5_problemas_fracciones_decimales",
+      "prerequisiteId": "ma5_suma_fracciones_distinto",
+      "strength": "hard",
+      "reason": "Usa la suma de fracciones en problemas"
+    },
+    {
+      "topicId": "ma5_problemas_fracciones_decimales",
+      "prerequisiteId": "ma5_suma_decimales_milesimas",
+      "strength": "hard",
+      "reason": "Usa la suma de decimales en problemas"
+    },
+    {
+      "topicId": "ma5_problemas_fracciones_decimales",
+      "prerequisiteId": "ma5_fraccion_decimal",
+      "strength": "soft",
+      "reason": "Pasar de fracción a decimal permite elegir la forma más cómoda"
+    },
+    {
+      "topicId": "ma5_sucesiones",
+      "prerequisiteId": "ma4_patrones_tablas",
+      "strength": "hard",
+      "reason": "Pasa de reglas en tablas a reglas en sucesiones"
+    },
+    {
+      "topicId": "ma5_problemas_ecuaciones",
+      "prerequisiteId": "ma4_ecuaciones_inecuaciones",
+      "strength": "hard",
+      "reason": "Aplica ecuaciones e inecuaciones a problemas"
+    },
+    {
+      "topicId": "ma5_plano_cartesiano",
+      "prerequisiteId": "ma4_coordenadas_informales",
+      "strength": "hard",
+      "reason": "Formaliza las coordenadas con números en dos ejes"
+    },
+    {
+      "topicId": "ma5_paralelas_perpendiculares",
+      "prerequisiteId": "ma3_caras_aristas_vertices",
+      "strength": "hard",
+      "reason": "Describe las aristas que ya sabe contar"
+    },
+    {
+      "topicId": "ma5_paralelas_perpendiculares",
+      "prerequisiteId": "ma3_angulos",
+      "strength": "soft",
+      "reason": "Perpendicular significa que forman un ángulo recto"
+    },
+    {
+      "topicId": "ma5_congruencia",
+      "prerequisiteId": "ma4_transformar_figuras",
+      "strength": "hard",
+      "reason": "La congruencia se define mediante transformaciones"
+    },
+    {
+      "topicId": "ma5_medir_mm",
+      "prerequisiteId": "ma4_conversion_m_cm",
+      "strength": "hard",
+      "reason": "Agrega el milímetro a las unidades conocidas"
+    },
+    {
+      "topicId": "ma5_medir_mm",
+      "prerequisiteId": "ma4_decimales",
+      "strength": "soft",
+      "reason": "Las medidas con mm se escriben a menudo con decimales"
+    },
+    {
+      "topicId": "ma5_conversion_longitud",
+      "prerequisiteId": "ma5_medir_mm",
+      "strength": "hard",
+      "reason": "Convierte entre unidades que ya sabe medir"
+    },
+    {
+      "topicId": "ma5_conversion_longitud",
+      "prerequisiteId": "ma5_calculo_mental_mult",
+      "strength": "soft",
+      "reason": "Multiplicar por 10, 100 y 1.000 es agregar ceros"
+    },
+    {
+      "topicId": "ma5_rectangulos_area_perimetro",
+      "prerequisiteId": "ma4_area_rectangulos",
+      "strength": "hard",
+      "reason": "Construir rectángulos con área dada ya se inició"
+    },
+    {
+      "topicId": "ma5_rectangulos_area_perimetro",
+      "prerequisiteId": "ma3_perimetro",
+      "strength": "hard",
+      "reason": "Relaciona área y perímetro"
+    },
+    {
+      "topicId": "ma5_area_triangulos_paralelogramos",
+      "prerequisiteId": "ma4_area_rectangulos",
+      "strength": "hard",
+      "reason": "Las nuevas áreas se obtienen desde el rectángulo"
+    },
+    {
+      "topicId": "ma5_area_triangulos_paralelogramos",
+      "prerequisiteId": "ma4_transformar_figuras",
+      "strength": "soft",
+      "reason": "Completar figuras por traslación usa transformaciones"
+    },
+    {
+      "topicId": "ma5_area_irregular",
+      "prerequisiteId": "ma4_area",
+      "strength": "hard",
+      "reason": "Estimar áreas es contar unidades cuadradas"
+    },
+    {
+      "topicId": "ma5_promedio",
+      "prerequisiteId": "ma4_division_estrategias",
+      "strength": "hard",
+      "reason": "El promedio reparte el total en partes iguales"
+    },
+    {
+      "topicId": "ma5_promedio",
+      "prerequisiteId": "ma4_suma_resta_estimacion",
+      "strength": "soft",
+      "reason": "Primero hay que sumar todos los datos"
+    },
+    {
+      "topicId": "ma5_posibilidad",
+      "prerequisiteId": "ma4_experimentos_aleatorios",
+      "strength": "hard",
+      "reason": "Describe la posibilidad a partir de experimentos realizados"
+    },
+    {
+      "topicId": "ma5_comparar_probabilidades",
+      "prerequisiteId": "ma5_posibilidad",
+      "strength": "hard",
+      "reason": "Comparar exige saber describir cada posibilidad"
+    },
+    {
+      "topicId": "ma5_graficos_linea",
+      "prerequisiteId": "ma4_conclusiones_graficos",
+      "strength": "hard",
+      "reason": "Agrega el gráfico de línea a los gráficos conocidos"
+    },
+    {
+      "topicId": "ma5_graficos_linea",
+      "prerequisiteId": "ma5_plano_cartesiano",
+      "strength": "soft",
+      "reason": "Un gráfico de línea ubica puntos en dos ejes"
+    },
+    {
+      "topicId": "ma5_tallo_hojas",
+      "prerequisiteId": "ma3_diagrama_puntos",
+      "strength": "soft",
+      "reason": "Otra forma de mostrar cómo se distribuyen los datos"
+    },
+    {
+      "topicId": "ma5_tallo_hojas",
+      "prerequisiteId": "ma4_valor_posicional_10000",
+      "strength": "hard",
+      "reason": "El tallo son las decenas y las hojas las unidades"
+    },
+    {
+      "topicId": "ma5_tallo_hojas",
+      "prerequisiteId": "ma4_muestras",
+      "strength": "soft",
+      "reason": "Los datos provienen de muestras aleatorias"
+    },
+    {
+      "topicId": "ma6_multiplos_factores",
+      "prerequisiteId": "ma4_calculo_mental_mult",
+      "strength": "hard",
+      "reason": "Los múltiplos y factores se obtienen de las tablas"
+    },
+    {
+      "topicId": "ma6_multiplos_factores",
+      "prerequisiteId": "ma5_division_3x1",
+      "strength": "soft",
+      "reason": "Saber si un número divide a otro es dividir sin resto"
+    },
+    {
+      "topicId": "ma6_primos",
+      "prerequisiteId": "ma6_multiplos_factores",
+      "strength": "hard",
+      "reason": "Un primo es un número con solo dos factores"
+    },
+    {
+      "topicId": "ma6_calculadora_problemas",
+      "prerequisiteId": "ma5_problemas_cuatro_ops",
+      "strength": "hard",
+      "reason": "Amplía los problemas combinados con calculadora"
+    },
+    {
+      "topicId": "ma6_razon",
+      "prerequisiteId": "ma4_fracciones_recta",
+      "strength": "soft",
+      "reason": "La razón compara cantidades como la fracción compara partes"
+    },
+    {
+      "topicId": "ma6_razon",
+      "prerequisiteId": "ma6_tablas_regla",
+      "strength": "soft",
+      "reason": "Las razones equivalentes forman tablas de valores"
+    },
+    {
+      "topicId": "ma6_porcentaje",
+      "prerequisiteId": "ma6_razon",
+      "strength": "hard",
+      "reason": "Un porcentaje es una razón con base 100"
+    },
+    {
+      "topicId": "ma6_porcentaje",
+      "prerequisiteId": "ma5_fraccion_decimal",
+      "strength": "hard",
+      "reason": "Relaciona 25% con 1/4 y 0,25"
+    },
+    {
+      "topicId": "ma6_mixtos_recta",
+      "prerequisiteId": "ma5_fracciones_impropias",
+      "strength": "hard",
+      "reason": "Extiende las equivalencias a cualquier fracción impropia"
+    },
+    {
+      "topicId": "ma6_suma_mixtos",
+      "prerequisiteId": "ma5_suma_fracciones_distinto",
+      "strength": "hard",
+      "reason": "Usa el denominador común con fracciones impropias y mixtos"
+    },
+    {
+      "topicId": "ma6_suma_mixtos",
+      "prerequisiteId": "ma6_mixtos_recta",
+      "strength": "hard",
+      "reason": "Convertir entre mixtos e impropias es parte del cálculo"
+    },
+    {
+      "topicId": "ma6_mult_div_decimales",
+      "prerequisiteId": "ma5_suma_decimales_milesimas",
+      "strength": "soft",
+      "reason": "Manejar la coma ya se practicó al sumar"
+    },
+    {
+      "topicId": "ma6_mult_div_decimales",
+      "prerequisiteId": "ma5_calculo_mental_mult",
+      "strength": "hard",
+      "reason": "Multiplicar por múltiplos de 10 mueve la coma como agregar ceros"
+    },
+    {
+      "topicId": "ma6_problemas_fracciones",
+      "prerequisiteId": "ma6_suma_mixtos",
+      "strength": "hard",
+      "reason": "Aplica la suma de mixtos a problemas"
+    },
+    {
+      "topicId": "ma6_problemas_fracciones",
+      "prerequisiteId": "ma5_problemas_fracciones_decimales",
+      "strength": "hard",
+      "reason": "Amplía los problemas a fracciones impropias y mixtos"
+    },
+    {
+      "topicId": "ma6_tablas_regla",
+      "prerequisiteId": "ma5_sucesiones",
+      "strength": "hard",
+      "reason": "Formula como regla lo que antes describía con palabras"
+    },
+    {
+      "topicId": "ma6_tablas_regla",
+      "prerequisiteId": "ma4_patrones_tablas",
+      "strength": "soft",
+      "reason": "Las tablas de una operación son el punto de partida"
+    },
+    {
+      "topicId": "ma6_expresiones_letras",
+      "prerequisiteId": "ma6_tablas_regla",
+      "strength": "hard",
+      "reason": "Una regla general se escribe con letras"
+    },
+    {
+      "topicId": "ma6_ecuaciones_primer_grado",
+      "prerequisiteId": "ma5_problemas_ecuaciones",
+      "strength": "hard",
+      "reason": "Extiende las ecuaciones de un paso a dos pasos"
+    },
+    {
+      "topicId": "ma6_ecuaciones_primer_grado",
+      "prerequisiteId": "ma6_expresiones_letras",
+      "strength": "hard",
+      "reason": "La incógnita se representa con una letra"
+    },
+    {
+      "topicId": "ma6_ecuaciones_primer_grado",
+      "prerequisiteId": "ma5_orden_operaciones",
+      "strength": "soft",
+      "reason": "Despejar respeta el orden de las operaciones"
+    },
+    {
+      "topicId": "ma6_triangulos",
+      "prerequisiteId": "ma4_transportador",
+      "strength": "hard",
+      "reason": "Construir triángulos por ángulos requiere el transportador"
+    },
+    {
+      "topicId": "ma6_triangulos",
+      "prerequisiteId": "ma5_medir_mm",
+      "strength": "soft",
+      "reason": "Construir por lados requiere medir con precisión"
+    },
+    {
+      "topicId": "ma6_area_redes",
+      "prerequisiteId": "ma3_redes_3d",
+      "strength": "hard",
+      "reason": "Usa las redes conocidas para calcular áreas"
+    },
+    {
+      "topicId": "ma6_area_redes",
+      "prerequisiteId": "ma4_area_rectangulos",
+      "strength": "hard",
+      "reason": "Cada cara es un rectángulo cuya área ya sabe calcular"
+    },
+    {
+      "topicId": "ma6_teselados",
+      "prerequisiteId": "ma5_congruencia",
+      "strength": "hard",
+      "reason": "Un teselado repite figuras congruentes"
+    },
+    {
+      "topicId": "ma6_teselados",
+      "prerequisiteId": "ma4_transformar_figuras",
+      "strength": "soft",
+      "reason": "Usa traslaciones, reflexiones y rotaciones"
+    },
+    {
+      "topicId": "ma6_tipos_angulos",
+      "prerequisiteId": "ma4_transportador",
+      "strength": "hard",
+      "reason": "Construir ángulos de distintos tipos con instrumentos"
+    },
+    {
+      "topicId": "ma6_angulos_rectas",
+      "prerequisiteId": "ma6_tipos_angulos",
+      "strength": "hard",
+      "reason": "Reconocer pares de ángulos exige conocer los tipos de ángulos"
+    },
+    {
+      "topicId": "ma6_angulos_rectas",
+      "prerequisiteId": "ma5_paralelas_perpendiculares",
+      "strength": "soft",
+      "reason": "Las rectas que se cortan ya se describieron"
+    },
+    {
+      "topicId": "ma6_suma_angulos",
+      "prerequisiteId": "ma6_triangulos",
+      "strength": "hard",
+      "reason": "Se demuestra con triángulos que sabe construir"
+    },
+    {
+      "topicId": "ma6_suma_angulos",
+      "prerequisiteId": "ma6_tipos_angulos",
+      "strength": "soft",
+      "reason": "180° es un ángulo extendido y 360° uno completo"
+    },
+    {
+      "topicId": "ma6_superficie_cuerpos",
+      "prerequisiteId": "ma6_area_redes",
+      "strength": "hard",
+      "reason": "Aplica el cálculo con redes a problemas"
+    },
+    {
+      "topicId": "ma6_volumen_cuerpos",
+      "prerequisiteId": "ma4_volumen",
+      "strength": "hard",
+      "reason": "Formaliza el conteo de cubos con una multiplicación"
+    },
+    {
+      "topicId": "ma6_volumen_cuerpos",
+      "prerequisiteId": "ma5_mult_2x2",
+      "strength": "soft",
+      "reason": "Calcular volúmenes requiere multiplicar varios factores"
+    },
+    {
+      "topicId": "ma6_medir_angulos",
+      "prerequisiteId": "ma4_transportador",
+      "strength": "hard",
+      "reason": "Agrega la estimación a la medición con transportador"
+    },
+    {
+      "topicId": "ma6_angulos_paralelas",
+      "prerequisiteId": "ma6_angulos_rectas",
+      "strength": "hard",
+      "reason": "Usa ángulos opuestos por el vértice y suplementarios"
+    },
+    {
+      "topicId": "ma6_angulos_paralelas",
+      "prerequisiteId": "ma6_suma_angulos",
+      "strength": "hard",
+      "reason": "En triángulos usa que los ángulos suman 180°"
+    },
+    {
+      "topicId": "ma6_comparar_distribuciones",
+      "prerequisiteId": "ma5_tallo_hojas",
+      "strength": "hard",
+      "reason": "Compara usando diagramas que ya sabe construir"
+    },
+    {
+      "topicId": "ma6_comparar_distribuciones",
+      "prerequisiteId": "ma5_promedio",
+      "strength": "soft",
+      "reason": "El promedio ayuda a comparar grupos"
+    },
+    {
+      "topicId": "ma6_tendencia_experimentos",
+      "prerequisiteId": "ma5_comparar_probabilidades",
+      "strength": "hard",
+      "reason": "Pasa de comparar posibilidades a observar tendencias"
+    },
+    {
+      "topicId": "ma6_tendencia_experimentos",
+      "prerequisiteId": "ma4_experimentos_aleatorios",
+      "strength": "soft",
+      "reason": "Repite experimentos que ya sabe registrar"
+    },
+    {
+      "topicId": "ma6_graficos_circulares",
+      "prerequisiteId": "ma5_graficos_linea",
+      "strength": "hard",
+      "reason": "Amplía los tipos de gráficos que sabe leer"
+    },
+    {
+      "topicId": "ma6_graficos_circulares",
+      "prerequisiteId": "ma6_porcentaje",
+      "strength": "hard",
+      "reason": "Cada sector representa un porcentaje del total"
     }
   ]
 }
