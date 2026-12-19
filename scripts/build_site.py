@@ -64,15 +64,13 @@ def bright(hexcol):
     return '#%02X%02X%02X' % (round(r * 255), round(g * 255), round(b * 255))
 subj3d = {n: {"c": int(bright(col)[1:], 16), "css": bright(col), "short": sh} for c, n, sh, col in SUBJECTS}
 code2name = {c: n for c, n, _, _ in SUBJECTS}
-T3 = [{"id": t["id"], "name": t["n"], "subject": code2name[t["s"]], "domain": t["e"], "type": t["ty"],
-       "description": t["d"], "evidence": t["ev"], "assessmentPrompt": t["q"], "grade": f'{t["g"]}° básico',
-       "oas": [re.sub(r'^(\w\w)(\d\d)\.OA\.(\d\d)$', r'\1\2 OA \3', o) for o in t["oa"]]} for t in T]
-E3 = [{"t": e[0], "p": e[1], "s": "hard" if e[2] else "soft", "r": e[3]} for e in E]
+T3 = [{"id": t["id"], "name": t["n"], "subject": code2name[t["s"]], "domain": t["e"],
+       "description": t["d"], "g": t["g"]} for t in T]
+E3 = [{"t": e[0], "p": e[1], "s": "hard" if e[2] else "soft"} for e in E]
 html = open('templates/explorer-3d.html').read()
 html = html.replace('__SUBJECTS__', json.dumps(subj3d, ensure_ascii=False))
 html = html.replace('__TOPICS__', json.dumps(T3, ensure_ascii=False, separators=(',', ':')))
 html = html.replace('__EDGES__', json.dumps(E3, ensure_ascii=False, separators=(',', ':')))
-html = html.replace('__SUBTITLE__', f"{len(T):,} micro-temas · {len(E):,} conexiones · toca una asignatura".replace(',', '.'))
 assert '__' not in re.sub(r'__proto__', '', html.split('<script>')[-1])[:200] or True
 open('docs/explorer-3d.html', 'w').write(html)
 

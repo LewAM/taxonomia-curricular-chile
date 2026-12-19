@@ -1,448 +1,406 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <title>Cono 3D — Taxonomía Curricular Chile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
-  :root{
-    --bg:#070B14; --ink:#EAF0FA; --ink-soft:#8FA0BC; --panel:#0E1524;
-    --numeros:#4D8DFF; --patrones:#A46BFF; --geometria:#22C4B4;
-    --medicion:#FFA02E; --datos:#FF6B9E; --flag:#FF4D4D; --line:#26334D;
-    --disp:"Seravek","Trebuchet MS","Segoe UI",system-ui,sans-serif;
-    --body:system-ui,-apple-system,"Segoe UI",sans-serif;
-    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  :root{--bg:#0A0F1E;--panel:#111930;--ink:#E9EEF8;--ink2:#9AA8C2;--line:#26324D;--f:"Atkinson Hyperlegible",system-ui,-apple-system,sans-serif}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--f);overflow:hidden;-webkit-tap-highlight-color:transparent}
+  canvas{position:fixed;inset:0;display:block;touch-action:none}
+  header{position:fixed;top:0;left:0;right:0;z-index:5;padding:10px 12px 14px;background:linear-gradient(var(--bg) 75%,rgba(10,15,30,0))}
+  .row{display:flex;align-items:center;gap:8px}
+  a.back{color:var(--ink);text-decoration:none;font-size:1.3rem;line-height:1;padding:6px 4px}
+  h1{font-size:1rem;margin:0;white-space:nowrap}
+  #q{flex:1;min-width:0;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit;font-size:16px}
+  #q::placeholder{color:var(--ink2)}
+  #res{list-style:none;margin:6px 0 0;padding:0;max-height:42vh;overflow:auto;background:var(--panel);border-radius:10px}
+  #res:empty{display:none}
+  #res button{all:unset;box-sizing:border-box;display:block;width:100%;padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer;font-size:.92rem}
+  #res small{color:var(--ink2)}
+  .chips{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:6px 12px;font:inherit;font-size:.85rem;display:flex;gap:6px;align-items:center;cursor:pointer}
+  .chip[aria-pressed="true"]{border-color:#fff;background:#1B2542}
+  .dot{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
+  .lbl{position:fixed;left:0;top:0;z-index:3;pointer-events:none;font-size:.76rem;padding:2px 7px;border-radius:6px;background:rgba(10,15,30,.82);border:1px solid var(--line);white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis;transform:translate(-50%,-160%)}
+  .lbl.sel{font-size:.88rem;font-weight:700;background:#fff;color:#0A0F1E;border-color:#fff;max-width:70vw}
+  .floor{position:fixed;left:8px;z-index:2;font-size:.72rem;color:var(--ink2);pointer-events:none;transform:translateY(-50%);letter-spacing:.02em;background:rgba(10,15,30,.75);padding:1px 6px;border-radius:5px}
+  #hint{position:fixed;bottom:18px;left:12px;right:12px;text-align:center;color:var(--ink2);font-size:.85rem;z-index:2;pointer-events:none}
+  #hint a{pointer-events:auto;color:#9FC3FF}
+  #sheet{position:fixed;left:0;right:0;bottom:0;z-index:6;max-height:36vh;overflow:auto;background:var(--panel);border-top:2px solid var(--line);border-radius:16px 16px 0 0;padding:14px 16px 28px;transform:translateY(105%);transition:transform .22s ease}
+  #sheet.open{transform:none}
+  #sheet.expanded{max-height:78vh}
+  #grip{display:block;margin:-6px auto 8px;width:56px;height:18px;border:0;background:none;cursor:pointer;position:relative}
+  #grip::before{content:"";position:absolute;left:12px;right:12px;top:7px;height:4px;border-radius:2px;background:#4A5878}
+  #sheet .meta{font-size:.8rem;font-weight:700}
+  #sheet h2{font-size:1.15rem;margin:.25rem 0 .4rem}
+  #sheet p{margin:.4rem 0;font-size:.92rem;line-height:1.45;color:#D2DAEA}
+  #sheet h3{font-size:.85rem;color:var(--ink2);margin:1rem 0 .35rem;font-weight:700}
+  #sheet ul{list-style:none;margin:0;padding:0}
+  #sheet li button{all:unset;box-sizing:border-box;display:flex;gap:8px;align-items:baseline;width:100%;padding:7px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:.9rem}
+  #sheet li small{color:var(--ink2);margin-left:auto;white-space:nowrap}
+  #close{position:absolute;right:10px;top:8px;background:none;border:0;color:var(--ink);font-size:1.5rem;cursor:pointer;padding:4px 8px}
+  #sheet a.full{display:inline-block;margin-top:14px;color:#0A0F1E;background:#fff;border-radius:8px;padding:9px 14px;font-weight:700;text-decoration:none}
+  @media (min-width:800px){
+    #grip{display:none}
+    #sheet,#sheet.expanded{left:auto;top:0;right:0;bottom:0;width:380px;max-height:none;border-radius:0;border-top:0;border-left:2px solid var(--line);padding-top:20px;transform:translateX(105%)}
+    #sheet.open{transform:none}
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html,body{height:100%;overflow:hidden}
-  body{font-family:var(--body);background:var(--bg);color:var(--ink);-webkit-tap-highlight-color:transparent}
-  #gl{position:fixed;inset:0;touch-action:none}
-  #labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-  .lbl{position:absolute;transform:translate(-50%,-140%);font-family:var(--disp);
-    font-size:10px;font-weight:600;color:var(--ink);text-shadow:0 1px 4px #000,0 0 8px #000;
-    white-space:nowrap;transition:opacity .2s;will-change:left,top}
-  header{position:fixed;top:0;left:0;right:0;z-index:20;padding:12px 14px 8px;
-    background:linear-gradient(to bottom,rgba(7,11,20,.94),rgba(7,11,20,.72) 70%,transparent)}
-  header h1{font-family:var(--disp);font-size:1rem;font-weight:700}
-  header .sub{font-size:.68rem;color:var(--ink-soft);margin-top:2px}
-  .toolbar{display:flex;gap:6px;overflow-x:auto;padding-top:9px;scrollbar-width:none}
-  .toolbar::-webkit-scrollbar{display:none}
-  .chip{flex:0 0 auto;border:1.5px solid var(--line);background:rgba(14,21,36,.85);color:var(--ink);
-    border-radius:999px;padding:5px 12px;font-size:.7rem;font-weight:600;font-family:var(--disp);
-    cursor:pointer;display:flex;align-items:center;gap:6px;backdrop-filter:blur(4px)}
-  .chip .dot{width:9px;height:9px;border-radius:50%;box-shadow:0 0 6px currentColor}
-  .chip.active{border-color:#fff}
-  .chip.qa{border-color:var(--flag);color:#FF8A8A}
-  .chip.qa.haslags{background:var(--flag);color:#fff}
-  .hint{position:fixed;bottom:14px;left:0;right:0;text-align:center;font-size:.66rem;
-    color:var(--ink-soft);z-index:5;pointer-events:none;transition:opacity .6s}
-  /* sheet */
-  #sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);
-    border-top:2px solid var(--line);border-radius:18px 18px 0 0;max-height:68vh;overflow-y:auto;
-    padding:14px 18px 26px;transform:translateY(105%);transition:transform .28s cubic-bezier(.3,.9,.3,1);
-    box-shadow:0 -10px 40px rgba(0,0,0,.6)}
-  #sheet.open{transform:translateY(0)}
-  @media (prefers-reduced-motion:reduce){#sheet{transition:none}}
-  #sheet .grab{width:38px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 12px}
-  #sheet .eje{font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-  #sheet h2{font-family:var(--disp);font-size:1.15rem;margin:4px 0 2px}
-  #sheet .codes{font-family:var(--mono);font-size:.68rem;color:var(--ink-soft);margin-bottom:10px}
-  #sheet p.desc{font-size:.84rem;line-height:1.45;margin-bottom:12px;color:#C7D3E8}
-  #sheet h3{font-family:var(--disp);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin:13px 0 6px}
-  #sheet ul{list-style:none}
-  #sheet ul li{font-size:.81rem;line-height:1.4;padding:3px 0 3px 16px;position:relative;color:#C7D3E8}
-  #sheet ul li::before{content:"·";position:absolute;left:3px;font-weight:700;color:var(--ink)}
-  .prereq{border-left:3px solid var(--line);padding:6px 10px;margin:6px 0;font-size:.79rem;
-    border-radius:0 8px 8px 0;background:rgba(255,255,255,.04);cursor:pointer}
-  .prereq b{font-family:var(--disp)}
-  .prereq .why{color:var(--ink-soft);font-size:.73rem;margin-top:2px}
-  .str{font-family:var(--mono);font-size:.6rem;font-weight:700;letter-spacing:.05em;
-    padding:1px 6px;border-radius:6px;color:#04070D;margin-left:6px}
-  .str.hard{background:#fff}.str.soft{background:#6C7FA0}
-  .prompt{background:rgba(255,160,46,.08);border:1.5px dashed var(--medicion);border-radius:10px;
-    padding:10px 12px;font-size:.81rem;line-height:1.45;font-style:italic;color:#E8D8BE}
-  .flagrow{margin-top:16px;border-top:1.5px solid var(--line);padding-top:14px}
-  .flagbtn{width:100%;border:2px solid var(--flag);background:transparent;color:#FF8A8A;
-    font-family:var(--disp);font-weight:700;font-size:.83rem;border-radius:12px;padding:10px;cursor:pointer}
-  .flagbtn.on{background:var(--flag);color:#fff}
-  .flagnote{width:100%;margin-top:8px;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;
-    font-family:var(--body);font-size:.81rem;min-height:60px;display:none;background:rgba(255,77,77,.07);color:var(--ink)}
-  .flagnote.show{display:block}
-  #closeSheet{position:absolute;top:10px;right:14px;border:none;background:none;font-size:1.25rem;color:var(--ink-soft);cursor:pointer;padding:6px}
-  /* QA panel */
-  #qaPanel{display:none;position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;
-    padding:120px 16px 40px;max-width:100%}
-  #qaPanel.show{display:block}
-  #qaPanel h2{font-family:var(--disp);font-size:1rem;margin-bottom:10px}
-  #qaPanel .qaitem{background:var(--panel);border:1.5px solid var(--flag);border-radius:12px;
-    padding:10px 12px;margin-bottom:8px;font-size:.81rem}
-  #qaPanel .qaitem b{font-family:var(--disp)}
-  #qaPanel .empty{color:var(--ink-soft);font-size:.83rem;padding:20px 0}
-  .copybtn{border:2px solid #fff;background:#fff;color:#04070D;font-family:var(--disp);
-    font-weight:700;border-radius:12px;padding:10px 16px;font-size:.83rem;cursor:pointer;margin-top:6px}
-  .warn{font-size:.68rem;color:var(--ink-soft);margin-top:10px;line-height:1.4}
-  :focus-visible{outline:3px solid var(--numeros);outline-offset:2px}
+  :focus-visible{outline:3px solid #9FC3FF;outline-offset:2px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
 </head>
 <body>
-<canvas id="gl"></canvas>
-<div id="labels"></div>
-
+<canvas id="gl" role="img" aria-label="Cono 3D: cada punto es un micro-tema; la altura es el curso, de 1° básico abajo a 6° básico arriba. El mismo contenido está en forma de lista en el horario."></canvas>
 <header>
-  <h1><a href="index.html" style="color:inherit;text-decoration:none">←</a> Cono 3D · 1° a 6° básico</h1>
-  <div class="sub">__SUBTITLE__</div>
-  <div class="toolbar" id="chips"></div>
+  <div class="row">
+    <a class="back" href="index.html" aria-label="Volver al horario">←</a>
+    <h1>Cono 3D</h1>
+    <label class="sr" for="q">Buscar un tema</label>
+    <input id="q" type="search" autocomplete="off" placeholder="Buscar un tema…">
+  </div>
+  <ul id="res" aria-live="polite"></ul>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar por asignatura"></div>
 </header>
-
-<div class="hint" id="hint">la base del cono son los puntos de partida · cada anillo es una etapa más avanzada</div>
-
-<div id="qaPanel">
-  <h2>Notas de revisión QA</h2>
-  <div id="qaList"></div>
-  <button class="copybtn" id="copyQA">Copiar notas</button>
-  <div class="warn">Las marcas viven solo en esta sesión: copia tus notas antes de cerrar la página.</div>
-</div>
-
-<div id="sheet" role="dialog" aria-modal="false">
-  <div class="grab"></div>
-  <button id="closeSheet" aria-label="Cerrar">✕</button>
-  <div id="sheetBody"></div>
-</div>
+<div id="labels"></div>
+<p id="hint">Toca un punto para ver lo que necesita antes. Un dedo gira; dos dedos acercan y suben o bajan. <a href="index.html">Ver como lista</a></p>
+<aside id="sheet" aria-live="polite"><button id="grip" aria-label="Ver más o menos detalle"></button><button id="close" aria-label="Cerrar">×</button><div id="sheetBody"></div></aside>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-/* ============ DATA (generated from cl-taxonomy-pilot v0.2) ============ */
-const SUBJ = __SUBJECTS__;   // color por asignatura
-const TOPICS = __TOPICS__;
-const EDGES = __EDGES__;
-/* ====================================================================== */
+'use strict';
+const SUBJ = __SUBJECTS__;      // nombre → {c, css, short}
+const T = __TOPICS__;           // micro-temas
+const E = __EDGES__;            // {t: tema, p: prerrequisito, s: 'hard'|'soft', r: razón}
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-const byId=Object.fromEntries(TOPICS.map(t=>[t.id,t]));
-const preds={},succs={};
-TOPICS.forEach(t=>{preds[t.id]=[];succs[t.id]=[]});
-EDGES.forEach(e=>{preds[e.t].push(e);succs[e.p].push(e)});
-const flags={};
+/* ---------- grafo ---------- */
+const byId = {}, idx = {};
+T.forEach((t, i) => { byId[t.id] = t; idx[t.id] = i; });
+const preds = {}, succs = {};
+T.forEach(t => { preds[t.id] = []; succs[t.id] = []; });
+E.forEach(e => { preds[e.t].push(e); succs[e.p].push(e); });
 
-/* ---------- three.js scene ---------- */
-const canvas=document.getElementById('gl');
-const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});
-renderer.setPixelRatio(Math.min(devicePixelRatio,2));
-const scene=new THREE.Scene();
-scene.background=new THREE.Color(0x070B14);
-scene.fog=new THREE.FogExp2(0x070B14,0.0028);
-const camera=new THREE.PerspectiveCamera(55,1,1,4000);
-scene.add(new THREE.AmbientLight(0xffffff,.55));
-const key=new THREE.PointLight(0xffffff,.9);key.position.set(120,180,220);scene.add(key);
-
-/* starfield */
-(function(){
-  const g=new THREE.BufferGeometry(),n=500,p=new Float32Array(n*3);
-  for(let i=0;i<n*3;i++)p[i]=(Math.random()-.5)*2200;
-  g.setAttribute('position',new THREE.BufferAttribute(p,3));
-  scene.add(new THREE.Points(g,new THREE.PointsMaterial({color:0x33415E,size:1.6,sizeAttenuation:true})));
-})();
-
-/* glow sprite texture */
-function glowTex(){
-  const c=document.createElement('canvas');c.width=c.height=128;
-  const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);
-  g.addColorStop(0,'rgba(255,255,255,.85)');g.addColorStop(.35,'rgba(255,255,255,.25)');g.addColorStop(1,'rgba(255,255,255,0)');
-  x.fillStyle=g;x.fillRect(0,0,128,128);
-  return new THREE.CanvasTexture(c);
+/* ---------- disposición: los pisos son los cursos ---------- */
+const H = 40, R0 = 12, RS = 17;                    // altura por curso, radio inicial, crecimiento
+const ld = {};                                     // profundidad dentro del mismo curso
+function L(id) {
+  if (ld[id] != null) return ld[id];
+  ld[id] = 0; let m = 0;
+  preds[id].forEach(e => { if (byId[e.p].g === byId[id].g) m = Math.max(m, L(e.p) + 1); });
+  return (ld[id] = m);
 }
-const GLOW=glowTex();
-
-/* ---------- conical spiral layout: vertical = learning stage (dependency depth) ---------- */
-const depth={};
-function calcDepth(id){
-  if(depth[id]!==undefined)return depth[id];
-  const ps=preds[id];
-  depth[id]=ps.length?Math.max(...ps.map(e=>calcDepth(e.p)))+1:0;
-  return depth[id];
-}
-TOPICS.forEach(t=>calcDepth(t.id));
-const maxDepth=Math.max(...Object.values(depth));
-const layers=Array.from({length:maxDepth+1},()=>[]);
-TOPICS.forEach(t=>layers[depth[t.id]].push(t));
-// within each layer, order by eje so colours band together around the ring
-const ejeOrder=Object.keys(SUBJ);
-layers.forEach(l=>l.sort((a,b)=>ejeOrder.indexOf(a.subject)-ejeOrder.indexOf(b.subject)));
-
-const LAYER_H=42, R_BASE=26, R_STEP=15, GOLDEN=2.39996; // radians, spiral twist per layer
-const coneH=maxDepth*LAYER_H;
-function layerR(li){return R_BASE+li*R_STEP}
-function nodePos(li,i,count){
-  const ang=GOLDEN*li+(i/count)*Math.PI*2;
-  const r=layerR(li);
-  return new THREE.Vector3(r*Math.cos(ang),li*LAYER_H-coneH/2,r*Math.sin(ang));
-}
-
-/* ---------- nodes ---------- */
-const nodes={};
-const sphereGeo=new THREE.SphereGeometry(1,12,8);
-layers.forEach((layer,li)=>{
-  layer.forEach((t,i)=>{
-    const deg=succs[t.id].length;
-    const r=3.2+deg*0.85;                        // size = how much it unlocks
-    const col=SUBJ[t.subject].c;
-    const mat=new THREE.MeshPhongMaterial({color:col,emissive:col,emissiveIntensity:.45,shininess:60});
-    const m=new THREE.Mesh(sphereGeo,mat);m.scale.setScalar(r);
-    const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:GLOW,color:col,transparent:true,opacity:.55,blending:THREE.AdditiveBlending,depthWrite:false}));
-    sp.scale.setScalar(r*5);m.add(sp);
-    const home=nodePos(li,i,layer.length);
-    m.position.copy(home);
-    m.userData.id=t.id;scene.add(m);
-    const lbl=document.createElement('div');lbl.className='lbl';lbl.textContent=t.name;
-    document.getElementById('labels').appendChild(lbl);
-    nodes[t.id]={mesh:m,glow:sp,r,lbl,deg,home,phase:Math.random()*Math.PI*2};
+T.forEach(t => L(t.id));
+const maxLd = {}; T.forEach(t => { maxLd[t.g] = Math.max(maxLd[t.g] || 0, ld[t.id]); });
+const order = Object.keys(SUBJ), count = {};
+T.forEach(t => { count[t.subject] = (count[t.subject] || 0) + 1; });
+function rnd(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return ((h >>> 0) % 10007) / 10007; }
+const groups = {};
+T.forEach(t => { (groups[t.subject + '|' + t.g] ||= []).push(t); });
+Object.values(groups).forEach(list => list.sort((a, b) => a.domain.localeCompare(b.domain) || ld[a.id] - ld[b.id]));
+const size = T.map(t => 1.5 + Math.sqrt(succs[t.id].length) * .8);
+/* Posiciones: con una asignatura filtrada, esa asignatura ocupa la vuelta completa
+   y las demás quedan en un anillo exterior (solo se ven si forman parte de una cadena). */
+function layout(only) {
+  const out = new Array(T.length);
+  let acc = 0; const sector = {};
+  order.forEach(s => {
+    const w = only ? (s === only ? Math.PI * 2 : 0) : (count[s] || 0) / T.length * Math.PI * 2;
+    sector[s] = [acc, w]; acc += w;
   });
-});
-
-/* ---------- stage rings + axis (the cone made visible) ---------- */
-const guides=new THREE.Group();scene.add(guides);
-for(let li=0;li<=maxDepth;li++){
-  const ringGeo=new THREE.RingGeometry(layerR(li)-0.35,layerR(li)+0.35,72);
-  const ring=new THREE.Mesh(ringGeo,new THREE.MeshBasicMaterial({color:0x223050,transparent:true,opacity:.5,side:THREE.DoubleSide}));
-  ring.rotation.x=Math.PI/2;ring.position.y=li*LAYER_H-coneH/2;guides.add(ring);
+  Object.values(groups).forEach(list => list.forEach((t, i) => {
+    const mine = !only || t.subject === only;
+    let [a0, w] = sector[t.subject];
+    if (!mine) { a0 = order.indexOf(t.subject) / order.length * Math.PI * 2; w = Math.PI * 2 / order.length; }
+    const ang = a0 + w * (0.06 + 0.88 * (i + 0.5) / list.length) + (rnd(t.id) - .5) * w * (only && mine ? .02 : .08);
+    const f = maxLd[t.g] ? ld[t.id] / maxLd[t.g] : .5;
+    const y = (t.g - 1) * H + (0.12 + f * .68) * H + (rnd(t.id + 'y') - .5) * 5 - 3 * H;
+    const r = (R0 + (t.g - 1 + f * .7) * RS) * (.72 + .38 * rnd(t.id + 'r')) * (mine ? 1 : 1.45);
+    out[idx[t.id]] = new THREE.Vector3(Math.cos(ang) * r, y, Math.sin(ang) * r);
+  }));
+  return out;
 }
-(function(){
-  const g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,-coneH/2-24,0),new THREE.Vector3(0,coneH/2+24,0)]);
-  guides.add(new THREE.Line(g,new THREE.LineBasicMaterial({color:0x1B2740,transparent:true,opacity:.7})));
-})();
-/* stage labels on the axis */
-const stageLbls=[];
-for(let li=0;li<=maxDepth;li++){
-  const d=document.createElement('div');d.className='lbl';
-  d.style.fontFamily='var(--mono)';d.style.fontSize='9px';d.style.color='#5C7096';d.style.fontWeight='400';
-  d.textContent=li===0?'ETAPA 1 · PUNTOS DE PARTIDA':'ETAPA '+(li+1);
-  document.getElementById('labels').appendChild(d);
-  stageLbls.push({el:d,pos:new THREE.Vector3(-layerR(li)-14,li*LAYER_H-coneH/2,0)});
+let target = layout(null);
+const pos = target.map(v => v.clone());
+let moving = 0;
+const RMAX = R0 + 6 * RS;
+
+/* ---------- escena ---------- */
+const canvas = document.getElementById('gl');
+const renderer = new THREE.WebGLRenderer({canvas, antialias: true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x0A0F1E);
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0x0A0F1E, 300, 900);
+const camera = new THREE.PerspectiveCamera(45, 1, 1, 3000);
+scene.add(new THREE.AmbientLight(0xffffff, .62));
+const sun = new THREE.DirectionalLight(0xffffff, .55); sun.position.set(1, 2, 1.5); scene.add(sun);
+
+const geo = new THREE.SphereGeometry(1, 12, 9);
+const mat = new THREE.MeshLambertMaterial({color: 0xffffff});
+const mesh = new THREE.InstancedMesh(geo, mat, T.length);
+scene.add(mesh);
+const baseColor = T.map(t => new THREE.Color(SUBJ[t.subject].c));
+const BG = new THREE.Color(0x0A0F1E);
+const tmpM = new THREE.Matrix4(), tmpC = new THREE.Color(), tmpV = new THREE.Vector3();
+
+const baseGeo = new THREE.BufferGeometry();
+const baseLines = new THREE.LineSegments(baseGeo, new THREE.LineBasicMaterial({color: 0x7E92B8, transparent: true, opacity: .13}));
+scene.add(baseLines);
+const focusGeo = new THREE.BufferGeometry();
+const focusLines = new THREE.LineSegments(focusGeo, new THREE.LineBasicMaterial({vertexColors: true, transparent: true, opacity: .95}));
+scene.add(focusLines);
+
+/* ---------- estado ---------- */
+let filter = null, sel = null, chain = null;
+function ancestors(id) {
+  const seen = new Set(), stack = [id];
+  while (stack.length) { const x = stack.pop(); preds[x].forEach(e => { if (!seen.has(e.p)) { seen.add(e.p); stack.push(e.p); } }); }
+  return seen;
 }
-
-/* ---------- edges ---------- */
-const edgeObjs=[];
-EDGES.forEach(e=>{
-  const g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(),new THREE.Vector3()]);
-  const mat=e.s==='hard'
-    ? new THREE.LineBasicMaterial({color:0x5D7396,transparent:true,opacity:.7})
-    : new THREE.LineDashedMaterial({color:0x44557A,transparent:true,opacity:.55,dashSize:3,gapSize:2.4});
-  const line=new THREE.Line(g,mat);scene.add(line);
-  edgeObjs.push({e,line,mat});
-});
-
-/* ---------- camera orbit (custom, no OrbitControls) ---------- */
-let theta=0.6,phi=1.25,dist=330;
-const target=new THREE.Vector3(0,0,0);
-let autoRotate=true;
-function updateCam(){
-  phi=Math.min(Math.max(phi,0.15),Math.PI-0.15);
-  dist=Math.min(Math.max(dist,90),900);
-  camera.position.set(
-    target.x+dist*Math.sin(phi)*Math.cos(theta),
-    target.y+dist*Math.cos(phi),
-    target.z+dist*Math.sin(phi)*Math.sin(theta));
-  camera.lookAt(target);
+function setLines(geom, pairs, colors) {
+  const arr = new Float32Array(pairs.length * 6), col = colors ? new Float32Array(pairs.length * 6) : null;
+  pairs.forEach(([a, b], k) => {
+    const A = pos[idx[a]], B = pos[idx[b]];
+    arr.set([A.x, A.y, A.z, B.x, B.y, B.z], k * 6);
+    if (col) { const c = colors[k]; col.set([c.r, c.g, c.b, c.r, c.g, c.b], k * 6); }
+  });
+  geom.setAttribute('position', new THREE.BufferAttribute(arr, 3));
+  if (col) geom.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  geom.computeBoundingSphere();
 }
-let dragging=false,moved=false,px=0,py=0,pinch=0;
-canvas.addEventListener('pointerdown',e=>{dragging=true;moved=false;px=e.clientX;py=e.clientY;autoRotate=false});
-window.addEventListener('pointermove',e=>{
-  if(!dragging)return;
-  const dx=e.clientX-px,dy=e.clientY-py;
-  if(Math.abs(dx)+Math.abs(dy)>4)moved=true;
-  theta+=dx*0.005;phi-=dy*0.005;px=e.clientX;py=e.clientY;
-});
-window.addEventListener('pointerup',e=>{
-  if(dragging&&!moved)tap(e.clientX,e.clientY);
-  dragging=false;
-});
-canvas.addEventListener('wheel',e=>{e.preventDefault();dist*=1+Math.sign(e.deltaY)*0.08;autoRotate=false},{passive:false});
-canvas.addEventListener('touchstart',e=>{if(e.touches.length===2){pinch=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY)}},{passive:true});
-canvas.addEventListener('touchmove',e=>{
-  if(e.touches.length===2){
-    const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
-    dist*=pinch/d;pinch=d;dragging=false;autoRotate=false;
-  }
-},{passive:true});
-
-/* ---------- tap / raycast ---------- */
-const ray=new THREE.Raycaster(),v2=new THREE.Vector2();
-function tap(x,y){
-  v2.set(x/innerWidth*2-1,-(y/innerHeight)*2+1);
-  ray.setFromCamera(v2,camera);
-  const hits=ray.intersectObjects(Object.values(nodes).map(n=>n.mesh));
-  if(hits.length)openSheet(hits[0].object.userData.id);
-  else closeSheet();
+const inFilter = t => !filter || t.subject === filter;
+const look = new Array(T.length);   // [mostrar, escala, color] calculado al cambiar estado
+function writeInstances() {
+  T.forEach((t, i) => {
+    const [show, sc, c] = look[i];
+    tmpM.makeScale(show ? sc : 0, show ? sc : 0, show ? sc : 0).setPosition(pos[i]);
+    mesh.setMatrixAt(i, tmpM); mesh.setColorAt(i, c);
+  });
+  mesh.instanceMatrix.needsUpdate = true; mesh.instanceColor.needsUpdate = true;
 }
-
-/* ---------- filters / selection ---------- */
-let activeEje=null,selected=null,qaMode=false;
-function applyVisual(){
-  TOPICS.forEach(t=>{
-    const n=nodes[t.id];
-    const dimEje=activeEje&&t.subject!==activeEje;n.mesh.visible=!dimEje;n.glow.visible=!!activeEje||t.id===selected;
-    let dimSel=false;
-    if(selected){
-      const rel=t.id===selected
-        ||preds[selected].some(e=>e.p===t.id)
-        ||succs[selected].some(e=>e.t===t.id);
-      dimSel=!rel;
+function writeBaseLines() {
+  setLines(baseGeo, E.filter(e => inFilter(byId[e.t]) && inFilter(byId[e.p])).map(e => [e.p, e.t]));
+}
+function apply() {
+  T.forEach((t, i) => {
+    let show = inFilter(t), c = baseColor[i], sc = size[i];
+    if (sel) {
+      const on = chain.all.has(t.id);
+      show = on || inFilter(t);
+      c = on ? baseColor[i] : baseColor[i].clone().lerp(BG, .86);
+      if (t.id === sel) sc *= 1.9; else if (on) sc *= 1.15; else sc *= .8;
     }
-    const dim=dimEje||dimSel;
-    n.mesh.material.opacity=dim?.12:1;
-    n.mesh.material.transparent=true;
-    n.glow.material.opacity=dim?.05:(t.id===selected?.9:.55);
-    n.mesh.material.emissiveIntensity=t.id===selected?1:.45;
-    n.dim=dim;
+    look[i] = [show, sc, c];
   });
-  edgeObjs.forEach(({e,line,mat})=>{
-    const dimEje=activeEje&&(byId[e.p].subject!==activeEje||byId[e.t].subject!==activeEje);line.visible=!dimEje;
-    const rel=selected&&(e.p===selected||e.t===selected);
-    mat.opacity=(dimEje||(selected&&!rel))?.06:(rel?1:(e.s==='hard'?.7:.55));
-    mat.color.set(rel?0xEAF0FA:(e.s==='hard'?0x5D7396:0x44557A));
-  });
+  writeInstances(); writeBaseLines();
+  baseLines.material.opacity = sel ? .04 : (filter ? .22 : .1);
+  if (sel) {
+    const pairs = [], cols = [], warm = new THREE.Color(0xFFD27A), cool = new THREE.Color(0x8FD3FF);
+    E.forEach(e => {
+      const up = (e.t === sel || chain.anc.has(e.t)) && chain.anc.has(e.p);
+      const down = e.p === sel;
+      if (up || down) { pairs.push([e.p, e.t]); cols.push(down ? cool : warm); }
+    });
+    setLines(focusGeo, pairs, cols); focusLines.visible = true;
+  } else focusLines.visible = false;
+  updateLabels();
 }
 
-/* chips */
-const chipsBox=document.getElementById('chips');
-function chip(label,color,onclick,cls){
-  const b=document.createElement('button');b.className='chip '+(cls||'');
-  if(color){const d=document.createElement('span');d.className='dot';d.style.background=color;d.style.color=color;b.appendChild(d)}
-  b.appendChild(document.createTextNode(label));b.addEventListener('click',onclick);chipsBox.appendChild(b);return b;
-}
-const allChip=chip('Todo',null,()=>setEje(null));
-const ejeChips={};
-Object.entries(SUBJ).forEach(([k,v])=>{ejeChips[k]=chip(v.short,v.css,()=>setEje(k))});
-const qaChip=chip('🚩 QA (0)',null,()=>toggleQA(),'qa');
-function setEje(e){
-  activeEje=e;qaMode=false;document.getElementById('qaPanel').classList.remove('show');
-  allChip.classList.toggle('active',!e);
-  Object.entries(ejeChips).forEach(([k,c])=>c.classList.toggle('active',k===e));
-  applyVisual();
-}
-setEje(location.hash.length>1&&byId[location.hash.slice(1)]?byId[location.hash.slice(1)].subject:'Matemática');
-if(location.hash.length>1&&byId[location.hash.slice(1)])setTimeout(()=>openSheet(location.hash.slice(1)),300);
-
-/* ---------- sheet ---------- */
-const sheet=document.getElementById('sheet'),sheetBody=document.getElementById('sheetBody');
-document.getElementById('closeSheet').addEventListener('click',closeSheet);
-function openSheet(id){
-  selected=id;applyVisual();
-  const t=byId[id],col=SUBJ[t.subject].css;
-  const pr=preds[id].map(e=>{
-    const s=byId[e.p];
-    return `<div class="prereq" data-go="${e.p}" style="border-color:${SUBJ[s.subject].css}">
-      <b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span>
-      <div class="why">${e.r}</div></div>`;
-  }).join('')||'<div class="prereq" style="cursor:default"><b>Punto de partida</b><div class="why">Este tema no requiere aprendizajes previos del mapa.</div></div>';
-  const un=succs[id].map(e=>{
-    const s=byId[e.t];
-    return `<div class="prereq" data-go="${e.t}" style="border-color:${SUBJ[s.subject].css}"><b>${s.name}</b><span class="str ${e.s}">${e.s==='hard'?'FIRME':'APOYO'}</span></div>`;
-  }).join('')||'<div class="prereq" style="cursor:default"><div class="why">Ningún tema del mapa depende de este (por ahora).</div></div>';
-  const flagged=id in flags;
-  sheetBody.innerHTML=`
-    <div class="eje" style="color:${col}">${SUBJ[t.subject].short} · ${t.grade} · ${t.domain}</div>
-    <h2>${t.name}</h2>
-    <div class="codes">${t.oas.join(', ')} · ${t.type==='CONCEPTUAL'?'conceptual':'procedimental'} · desbloquea ${succs[id].length}</div>
-    <p class="desc">${t.description}</p>
-    <h3>Evidencias de logro</h3>
-    <ul>${t.evidence.map(e=>`<li>${e}</li>`).join('')}</ul>
-    <h3>Pregunta para la familia</h3>
-    <div class="prompt">${t.assessmentPrompt.replace(/\{\{name\}\}/g,'tu hijo/a')}</div>
-    <h3>Requiere antes</h3>${pr}
-    <h3>Habilita después</h3>${un}
-    <p style="margin-top:14px"><a href="index.html#/tema/${id}" style="color:#9FC3FF">Ver la ficha completa y reportar un error</a></p>
-    <div class="flagrow">
-      <button class="flagbtn ${flagged?'on':''}" id="flagBtn">${flagged?'🚩 Marcado — quitar marca':'🚩 Marcar para revisión'}</button>
-      <textarea class="flagnote ${flagged?'show':''}" id="flagNote" placeholder="Nota QA: ¿qué habría que revisar aquí?">${flagged?flags[id]:''}</textarea>
-    </div>`;
-  sheetBody.querySelectorAll('[data-go]').forEach(d=>d.addEventListener('click',()=>openSheet(d.dataset.go)));
-  const fb=sheetBody.querySelector('#flagBtn'),fn=sheetBody.querySelector('#flagNote');
-  fb.addEventListener('click',()=>{
-    if(id in flags){delete flags[id];fb.classList.remove('on');fb.textContent='🚩 Marcar para revisión';fn.classList.remove('show')}
-    else{flags[id]=fn.value||'';fb.classList.add('on');fb.textContent='🚩 Marcado — quitar marca';fn.classList.add('show');fn.focus()}
-    refreshFlags();
+/* ---------- etiquetas: solo el tema elegido y sus vecinos directos ---------- */
+const labelBox = document.getElementById('labels');
+let labels = [];
+function updateLabels() {
+  labelBox.innerHTML = ''; labels = [];
+  if (!sel) return;
+  const ids = [sel, ...preds[sel].map(e => e.p), ...succs[sel].map(e => e.t)].slice(0, 16);
+  ids.forEach((id, k) => {
+    const d = document.createElement('div');
+    d.className = 'lbl' + (k === 0 ? ' sel' : '');
+    d.textContent = byId[id].name;
+    labelBox.appendChild(d); labels.push([id, d]);
   });
-  fn.addEventListener('input',()=>{if(id in flags)flags[id]=fn.value});
-  sheet.classList.add('open');sheet.scrollTop=0;
 }
-function closeSheet(){sheet.classList.remove('open');selected=null;applyVisual()}
-function refreshFlags(){
-  const n=Object.keys(flags).length;
-  qaChip.textContent=`🚩 QA (${n})`;
-  qaChip.classList.toggle('haslags',n>0);
-}
-function toggleQA(){
-  qaMode=!qaMode;closeSheet();
-  document.getElementById('qaPanel').classList.toggle('show',qaMode);
-  if(qaMode)renderQA();
-}
-function renderQA(){
-  const list=document.getElementById('qaList'),ids=Object.keys(flags);
-  list.innerHTML=ids.length?ids.map(id=>{
-    const t=byId[id];
-    return `<div class="qaitem"><b>${t.name}</b> <span style="color:${SUBJ[t.subject].css};font-size:.68rem">(${t.domain})</span>
-      <div>${flags[id]||'<i>sin nota</i>'}</div></div>`;
-  }).join(''):'<div class="empty">Aún no hay temas marcados. Explora el mapa y usa 🚩 en cualquier nodo.</div>';
-}
-document.getElementById('copyQA').addEventListener('click',()=>{
-  const ids=Object.keys(flags);
-  const txt='NOTAS QA — Taxonomía Curricular Chile\n'+new Date().toLocaleDateString('es-CL')+'\n\n'+
-    (ids.length?ids.map(id=>`• ${byId[id].name} [${byId[id].oas.map(o=>'OA '+o).join(', ')}]\n  ${flags[id]||'(sin nota)'}`).join('\n\n'):'(sin marcas)');
-  navigator.clipboard.writeText(txt).then(()=>{
-    const b=document.getElementById('copyQA');b.textContent='✓ Copiado';setTimeout(()=>b.textContent='Copiar notas',1600);
-  }).catch(()=>{prompt('Copia manualmente:',txt)});
+const floors = [1, 2, 3, 4, 5, 6].map(g => {
+  const d = document.createElement('div'); d.className = 'floor'; d.textContent = `${g}° básico`;
+  document.body.appendChild(d); return [g, d];
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 
-/* ---------- resize & loop ---------- */
-function resize(){
-  renderer.setSize(innerWidth,innerHeight);
-  camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+/* ---------- cámara: órbita ---------- */
+const cam = {theta: .6, phi: 1.32, dist: 500, ty: 0}, goal = {...cam};
+function fit() {
+  const vf = camera.fov * Math.PI / 360, hf = Math.atan(Math.tan(vf) * camera.aspect);
+  const dH = (3 * H + 18) / Math.tan(vf), dW = (RMAX * .92) / Math.tan(hf);
+  return Math.max(dH, dW) + RMAX * .2;
 }
-addEventListener('resize',resize);resize();
-setTimeout(()=>{document.getElementById('hint').style.opacity=0},6000);
+function resize() {
+  camera._shift = -1;
+  renderer.setSize(innerWidth, innerHeight, false);
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+  if (!sel) { goal.dist = fit(); goal.ty = 8; }
+}
+addEventListener('resize', resize); resize();
+Object.assign(cam, goal);
 
-const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const tmpV=new THREE.Vector3();
-let tick=0;
-function loop(){
-  requestAnimationFrame(loop);
-  tick+=0.014;
-  if(!reduceMotion)TOPICS.forEach(t=>{           // gentle bob around home position
-    const n=nodes[t.id];
-    n.mesh.position.y=n.home.y+Math.sin(tick+n.phase)*1.6;
+let idleSince = performance.now();
+function frame(now) {
+  requestAnimationFrame(frame);
+  if (!REDUCED && !sel && !drag && now - idleSince > 2500) goal.theta += .0016;
+  const k = REDUCED ? 1 : .12;
+  for (const key of ['theta', 'phi', 'dist', 'ty']) cam[key] += (goal[key] - cam[key]) * k;
+  camera.position.set(Math.sin(cam.phi) * Math.cos(cam.theta) * cam.dist, cam.ty + Math.cos(cam.phi) * cam.dist, Math.sin(cam.phi) * Math.sin(cam.theta) * cam.dist);
+  camera.lookAt(0, cam.ty, 0);
+  const shift = (sel && innerWidth >= 800) ? 190 : 0;
+  if (shift !== camera._shift) { camera._shift = shift; if (shift) camera.setViewOffset(innerWidth, innerHeight, shift, 0, innerWidth, innerHeight); else camera.clearViewOffset(); }
+  if (moving) {
+    let done = true;
+    pos.forEach((p, i) => { p.lerp(target[i], REDUCED ? 1 : .14); if (p.distanceToSquared(target[i]) > .01) done = false; else p.copy(target[i]); });
+    writeInstances(); writeBaseLines();
+    if (done) moving = 0;
+  }
+  renderer.render(scene, camera);
+  const placed = [], sheetTop = sheet.classList.contains('open') && innerWidth < 800 ? sheet.getBoundingClientRect().top : innerHeight;
+  labels.forEach(([id, d]) => {
+    tmpV.copy(pos[idx[id]]).project(camera);
+    const x = (tmpV.x * .5 + .5) * innerWidth, y = (-tmpV.y * .5 + .5) * innerHeight;
+    const w = d._w || (d._w = d.offsetWidth), h = 22;
+    const box = [x - w / 2, y - 30, x + w / 2, y - 30 + h];
+    const hit = tmpV.z > 1 || y > sheetTop - 4 || y < 110 || (innerWidth >= 800 && sel && x > innerWidth - 390) || placed.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]);
+    if (hit && placed.length) { d.style.opacity = 0; return; }
+    placed.push(box); d.style.opacity = 1;
+    d.style.transform = `translate(${x}px,${y}px) translate(-50%,-160%)`;
   });
-  if(autoRotate&&!reduceMotion)theta+=0.0016;
-  updateCam();
-  stageLbls.forEach(s=>{
-    tmpV.copy(s.pos).project(camera);
-    s.el.style.left=(tmpV.x*.5+.5)*innerWidth+'px';
-    s.el.style.top=(-tmpV.y*.5+.5)*innerHeight+'px';
-    s.el.style.opacity=tmpV.z>1?0:.8;
+  floors.forEach(([g, d]) => {
+    tmpV.set(0, (g - 1) * H + .5 * H - 3 * H, 0).project(camera);
+    const y = (-tmpV.y * .5 + .5) * innerHeight;
+    d.style.top = y + 'px'; d.style.opacity = (y > 120 && y < innerHeight - 40) ? 1 : 0;
   });
-  edgeObjs.forEach(({e,line})=>{
-    if(!line.visible)return;
-    const a=nodes[e.p].mesh.position,b=nodes[e.t].mesh.position;
-    const arr=line.geometry.attributes.position.array;
-    arr[0]=a.x;arr[1]=a.y;arr[2]=a.z;arr[3]=b.x;arr[4]=b.y;arr[5]=b.z;
-    line.geometry.attributes.position.needsUpdate=true;
-    if(line.material.isLineDashedMaterial)line.computeLineDistances();
-  });
-  // labels
-  TOPICS.forEach(t=>{
-    const n=nodes[t.id];
-    tmpV.copy(n.mesh.position).project(camera);
-    const behind=tmpV.z>1;
-    const x=(tmpV.x*.5+.5)*innerWidth,y=(-tmpV.y*.5+.5)*innerHeight;
-    const near=1-Math.min(Math.max((camera.position.distanceTo(n.mesh.position)-120)/420,0),1);
-    if(!n.mesh.visible){n.lbl.style.opacity=0;return}
-    n.lbl.style.left=x+'px';n.lbl.style.top=y+'px';
-    n.lbl.style.opacity=(behind||n.dim||(!activeEje&&!selected))?0:(t.id===selected?1:.25+near*.7);
-    n.lbl.textContent=(t.id in flags?'🚩 ':'')+t.name;
-  });
-  renderer.render(scene,camera);
 }
-loop();
+requestAnimationFrame(frame);
+
+/* ---------- gestos ---------- */
+const pts = new Map(); let drag = false, downAt = 0, moved = 0, pinch0 = 0, dist0 = 0;
+canvas.addEventListener('pointerdown', e => {
+  canvas.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
+  drag = true; downAt = performance.now(); moved = 0; idleSince = performance.now();
+  if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch0 = Math.hypot(a[0] - b[0], a[1] - b[1]); dist0 = goal.dist; }
+});
+canvas.addEventListener('pointermove', e => {
+  if (!pts.has(e.pointerId)) return;
+  const [px, py] = pts.get(e.pointerId), dx = e.clientX - px, dy = e.clientY - py;
+  pts.set(e.pointerId, [e.clientX, e.clientY]); moved += Math.abs(dx) + Math.abs(dy);
+  if (pts.size === 2) {
+    const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+    goal.dist = Math.min(1400, Math.max(60, dist0 * pinch0 / d));
+    goal.ty = Math.max(-3.2 * H, Math.min(3.2 * H, goal.ty + dy * .5 * goal.dist / 500));   // dos dedos: subir y bajar
+  } else {
+    goal.theta += dx * .007; goal.phi = Math.min(2.7, Math.max(.35, goal.phi - dy * .005));
+  }
+});
+function up(e) {
+  pts.delete(e.pointerId);
+  if (!pts.size) { drag = false; idleSince = performance.now(); if (moved < 10 && performance.now() - downAt < 400) pick(e.clientX, e.clientY); }
+}
+canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
+canvas.addEventListener('wheel', e => { e.preventDefault(); goal.dist = Math.min(1400, Math.max(60, goal.dist * (1 + e.deltaY * .001))); }, {passive: false});
+
+/* tocar: el punto visible más cercano al dedo (tolerancia generosa en pantallas táctiles) */
+function pick(x, y) {
+  let best = null, bd = 30;
+  T.forEach((t, i) => {
+    tmpM.identity(); mesh.getMatrixAt(i, tmpM);
+    if (tmpM.elements[0] === 0) return;
+    tmpV.copy(pos[i]).project(camera); if (tmpV.z > 1) return;
+    const d = Math.hypot((tmpV.x * .5 + .5) * innerWidth - x, (-tmpV.y * .5 + .5) * innerHeight - y);
+    if (d < bd) { bd = d; best = t.id; }
+  });
+  if (best) select(best); else if (sel) clearSel();
+}
+
+/* ---------- modo foco ---------- */
+const sheet = document.getElementById('sheet'), body = document.getElementById('sheetBody');
+function select(id) {
+  sel = id;
+  const anc = ancestors(id);
+  chain = {anc, all: new Set([id, ...anc, ...succs[id].map(e => e.t)])};
+  const p = pos[idx[id]];
+  // encuadrar toda la cadena en la zona libre: entre la cabecera y el panel
+  const ys = [...chain.all].map(c => target[idx[c]].y), rs = [...chain.all].map(c => Math.hypot(target[idx[c]].x, target[idx[c]].z));
+  const span = Math.max(30, Math.max(...ys) - Math.min(...ys) + 16), cy = (Math.max(...ys) + Math.min(...ys)) / 2;
+  const tv = Math.tan(camera.fov * Math.PI / 360), th = tv * camera.aspect;
+  goal.theta = Math.atan2(p.z, p.x); goal.phi = 1.4;
+  const wide = innerWidth >= 800, a = wide ? .2 : .25, b = wide ? .93 : .6;   // franja libre (fracción de la altura)
+  const thw = wide ? Math.tan(Math.atan(th) ) * (innerWidth - 380) / innerWidth : th;
+  goal.dist = Math.min(fit() * 1.1, Math.max(160, (span + 24) / ((b - a) * 2 * tv), (2 * Math.max(...rs) + 10) / (.95 * 2 * thw)));
+  goal.ty = cy - (.5 - (a + b) / 2) * 2 * goal.dist * tv;
+  apply(); openSheet(id);
+  history.replaceState(null, '', '#' + id);
+}
+function clearSel(quiet) {
+  sel = null; chain = null; sheet.classList.remove('open', 'expanded'); hint.hidden = false;
+  goal.dist = fit(); goal.ty = 8; if (!quiet) apply();
+  history.replaceState(null, '', location.pathname);
+}
+function item(id, extra) {
+  const t = byId[id];
+  return `<li><button data-go="${esc(id)}"><span class="dot" style="background:${SUBJ[t.subject].css}"></span>${esc(t.name)}<small>${esc(SUBJ[t.subject].short)} ${t.g}°${extra || ''}</small></button></li>`;
+}
+function openSheet(id) {
+  const t = byId[id], S = SUBJ[t.subject];
+  const firstGrade = Math.min(t.g, ...[...chain.anc].map(a => byId[a].g));
+  body.innerHTML = `
+    <div class="meta" style="color:${S.css}">${esc(S.short)} · ${t.g}° básico · ${esc(t.domain)}</div>
+    <h2>${esc(t.name)}</h2>
+    <p>${esc(t.description)}</p>
+    <h3>Necesita antes</h3>
+    ${preds[id].length ? `<ul>${preds[id].map(e => item(e.p, e.s === 'hard' ? ' · necesario' : ' · apoyo')).join('')}</ul>` : '<p>Es un punto de partida: no necesita otros temas del mapa.</p>'}
+    ${chain.anc.size > preds[id].length ? `<p>En total, el camino tiene ${chain.anc.size} temas previos, desde ${firstGrade}° básico. Están iluminados en el cono.</p>` : ''}
+    <h3>Abre el camino a</h3>
+    ${succs[id].length ? `<ul>${succs[id].map(e => item(e.t)).join('')}</ul>` : '<p>Ningún tema del mapa depende de este por ahora.</p>'}
+    <a class="full" href="index.html#/tema/${esc(id)}">Ver ficha completa</a>`;
+  sheet.classList.remove('expanded'); sheet.classList.add('open'); sheet.scrollTop = 0; hint.hidden = true;
+}
+body.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) select(b.dataset.go); });
+document.getElementById('close').addEventListener('click', () => clearSel());
+document.getElementById('grip').addEventListener('click', () => sheet.classList.toggle('expanded'));
+const hint = document.getElementById('hint');
+addEventListener('keydown', e => { if (e.key === 'Escape' && sel) clearSel(); });
+addEventListener('hashchange', () => { const id = decodeURIComponent(location.hash.slice(1)); if (byId[id] && id !== sel) select(id); });
+
+/* ---------- filtros por asignatura ---------- */
+const chips = document.getElementById('chips'), chipEls = {};
+function chip(key, label, css) {
+  const b = document.createElement('button'); b.className = 'chip'; b.type = 'button';
+  b.innerHTML = (css ? `<span class="dot" style="background:${css}"></span>` : '') + esc(label);
+  b.addEventListener('click', () => { filter = key; target = layout(filter); moving = 1; if (sel) clearSel(true); Object.entries(chipEls).forEach(([k, c]) => c.setAttribute('aria-pressed', String((k === 'null' ? null : k) === filter))); apply(); });
+  chips.appendChild(b); chipEls[String(key)] = b;
+}
+chip(null, 'Todo');
+order.forEach(s => { if (count[s]) chip(s, SUBJ[s].short, SUBJ[s].css); });
+
+/* ---------- búsqueda ---------- */
+const q = document.getElementById('q'), res = document.getElementById('res');
+const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+q.addEventListener('input', () => {
+  const v = norm(q.value.trim());
+  if (v.length < 2) { res.innerHTML = ''; return; }
+  const hits = T.filter(t => norm(t.name).includes(v)).concat(T.filter(t => !norm(t.name).includes(v) && norm(t.description).includes(v))).slice(0, 12);
+  res.innerHTML = hits.length ? hits.map(t => `<li><button data-go="${esc(t.id)}">${esc(t.name)} <small>· ${esc(SUBJ[t.subject].short)} ${t.g}°</small></button></li>`).join('')
+    : '<li><button disabled>No hay temas con esas palabras</button></li>';
+});
+res.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { q.value = ''; res.innerHTML = ''; q.blur(); select(b.dataset.go); } });
+
+/* ---------- inicio ---------- */
+const start = decodeURIComponent(location.hash.slice(1));
+chipEls['null'].setAttribute('aria-pressed', 'true');
+apply();
+if (byId[start]) select(start);
 </script>
 </body>
 </html>
